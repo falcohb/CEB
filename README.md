@@ -37,27 +37,24 @@ The official CEB covers French, mathematics and "éveil" (history/geography + sc
 
 | Subject | Included | Note |
 |---------|----------|------|
-| 🔢 Mathematics | ✅ | Numbers, Operations, Solids & Shapes, Measurements, Data handling |
-| 🏛️ Awareness — History & Geography | ✅ | |
-| 🔬 Awareness — Science (Scientific initiation) | ✅ | |
-| 🇫🇷 French — Reading & Writing | ⏳ | Not yet imported |
-| 👂 French — Listening | ❌ | No audio available |
+| Mathematics | Yes | Numbers, Operations, Solids & Shapes, Measurements, Data handling |
+| Awareness — History & Geography | Yes | |
+| Awareness — Science (Scientific initiation) | Yes | |
 
 ### ❓ Question types
 
 | Type | Description | Interaction |
 |------|-------------|-------------|
-| 🔘 Single-choice MCQ | One correct answer | Radio buttons |
-| ☑️ Multiple-choice MCQ | Several correct answers | Checkboxes |
-| ✅❌ True/False | Sometimes with "Can't tell" | Radio buttons |
-| 📊 Table/Grid | Grid with checkboxes per row | Interactive table, feedback on the whole |
-| 🔀 Chronological order | Reorder items | Drag & Drop |
-| 📝 Open answer | — | ❌ Excluded (auto-grading impossible) |
+| Single-choice MCQ | One correct answer | Radio buttons |
+| Multiple-choice MCQ | Several correct answers | Checkboxes |
+| True/False | Sometimes with "Can't tell" | Radio buttons |
+| Table/Grid | Grid with checkboxes per row | Interactive table, feedback on the whole |
+| Chronological order | Reorder items | Drag & Drop |
 
 ### 📁 Question encoding
 
 - Format: **YAML**
-- Source: CEB 2022, 2023, 2024, 2025 (questionnaires + portfolios in `/docs`)
+- Source: CEB 2022, 2023, 2024, 2025 (questionnaires in `/docs`)
 - Years are mixed — no per-year selection
 - Encoding done by AI from the official PDFs
 
@@ -65,9 +62,9 @@ The official CEB covers French, mathematics and "éveil" (history/geography + sc
 
 | Subject | File | Questions |
 |---------|------|-----------|
-| 🔢 Mathematics | `data/questions/mathematiques.yaml` | 132 |
-| 🔬 Science | `data/questions/sciences.yaml` | 120 |
-| 🏛️ Awareness History/Geo | `data/questions/eveil_histoire_geo.yaml` | 82 |
+| Mathematics | `data/questions/mathematiques.yaml` | 132 |
+| Science | `data/questions/sciences.yaml` | 120 |
+| Awareness History/Geo | `data/questions/eveil_histoire_geo.yaml` | 82 |
 
 Distribution per exam year: **2022** (55), **2023** (72), **2024** (45), **2025** (162).
 
@@ -109,12 +106,12 @@ questions:
 
 | Action | XP |
 |--------|----|
-| ✅ Correct answer | +10 XP |
-| ❌ Wrong answer | 0 XP |
-| 🔥 Streak 5 bonus | +20 XP |
-| 🔥 Streak 10 bonus | +50 XP |
-| 🏁 Session completed | +30 XP |
-| 💯 Flawless (20/20) | +100 XP |
+| Correct answer | +10 XP |
+| Wrong answer | 0 XP |
+| Streak 5 bonus | +20 XP |
+| Streak 10 bonus | +50 XP |
+| Session completed | +30 XP |
+| Flawless (20/20) | +100 XP |
 
 **Level tiers:**
 
@@ -208,21 +205,21 @@ Hidden nods to the kids' favorite games:
 
 | Component | Technology |
 |-----------|------------|
-| 🖥️ Framework | Symfony 8.1 |
-| 🐘 Language | PHP 8.4 |
-| 📝 Quiz | Symfony UX Live Components |
-| 🗄️ Database | MySQL 8.4 (Docker) + Doctrine ORM |
-| 🎨 CSS | Tailwind CSS v4 |
-| ⚡ JS | Stimulus + Turbo |
-| 📦 Question data | YAML files |
+| Framework | Symfony 8.1 |
+| Language | PHP 8.4 |
+| Quiz | Symfony UX Live Components |
+| Database | MySQL 8.4 (Docker) + Doctrine ORM |
+| CSS | Tailwind CSS v4 |
+| JS | Stimulus + Turbo |
+| Question data | YAML files |
 
 ### 📂 Question sources
 
 Files in `/docs`:
-- `questionnaires-ceb-2022.pdf` + `portfolio-ceb-2022.pdf`
-- `questionnaires-ceb-2023.pdf` + `portfolio-ceb-2023.pdf`
-- `questionnaires-ceb-2024.pdf` + `portfolio-ceb-2024.pdf`
-- `questionnaires-ceb-2025.pdf` + `portfolio-ceb-2025.pdf`
+- `questionnaires-ceb-2022.pdf`
+- `questionnaires-ceb-2023.pdf`
+- `questionnaires-ceb-2024.pdf`
+- `questionnaires-ceb-2025.pdf`
 
 ### ⚙️ Setup
 

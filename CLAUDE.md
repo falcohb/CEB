@@ -32,7 +32,6 @@ php bin/console app:init-game --reset  # Remet tout à zéro
 - **Questions** : fichiers YAML dans `data/questions/` (3 fichiers, 334 questions : maths 132, sciences 120, éveil 82)
 - **Types de questions** : `qcm_single`, `qcm_multiple`, `true_false`, `grid`, `ordering`
 - **Live Component** : `QuizPlay` gère tout le flux de quiz (pas de FormFlow)
-- **Images portfolio** : extraites des PDFs dans `public/images/portfolio/{year}/`
 
 ## Tests
 
