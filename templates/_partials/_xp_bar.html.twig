@@ -1,0 +1,24 @@
+{# Expects: player, xpProgress #}
+<div>
+    <div class="flex justify-between items-center mb-2">
+        <span class="font-heading text-sm uppercase tracking-[0.2em] text-ceb-cyan">
+            Nv. {{ player.level }} — {{ player.levelTitle }}
+        </span>
+        <span class="font-mono text-base text-ceb-gold">
+            {{ player.totalXp }} / {{ xpProgress.nextLevelXp }} XP
+        </span>
+    </div>
+
+    <div class="power-gauge">
+        <div class="power-gauge-ticks">
+            <div></div><div></div><div></div><div></div>
+        </div>
+        <div class="power-gauge-fill" style="width: {{ xpProgress.progress }}%"></div>
+    </div>
+
+    {% if xpProgress.xpNeeded > 0 %}
+        <p class="text-[13px] text-white/25 mt-1.5 font-mono uppercase">{{ xpProgress.xpNeeded }} XP remaining</p>
+    {% else %}
+        <p class="text-[13px] text-ceb-gold mt-1.5 font-mono uppercase">Max level reached</p>
+    {% endif %}
+</div>

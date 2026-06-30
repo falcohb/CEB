@@ -1,0 +1,41 @@
+{# Expects: feedback = {correct, xpGained, streak, killstreak, encouragement, explanation} #}
+<div data-controller="feedback streak"
+     data-feedback-correct-value="{{ feedback.correct ? 'true' : 'false' }}"
+     data-streak-count-value="{{ feedback.streak }}">
+    <div class="rounded-2xl p-6 border
+        {{ feedback.correct ? 'bg-ceb-success/10 border-ceb-success/30' : 'bg-ceb-danger/10 border-ceb-danger/30' }}">
+
+        <div class="flex items-center gap-3 mb-3">
+            <span class="text-3xl" data-feedback-target="icon">
+                {{ feedback.correct ? '✅' : '❌' }}
+            </span>
+            <div>
+                <h3 class="text-xl font-bold {{ feedback.correct ? 'text-ceb-success-light' : 'text-ceb-danger-light' }}">
+                    {{ feedback.correct ? 'Bonne réponse !' : 'Pas cette fois...' }}
+                </h3>
+                <p class="text-sm text-white/60">{{ feedback.encouragement }}</p>
+            </div>
+        </div>
+
+        {% if feedback.correct and feedback.xpGained > 0 %}
+            <div class="inline-flex items-center gap-1 px-3 py-1 bg-ceb-gold/20 rounded-full text-ceb-gold text-sm font-bold mb-3">
+                +{{ feedback.xpGained }} XP
+            </div>
+        {% endif %}
+
+        {% if feedback.killstreak %}
+            <div class="mt-3 p-3 bg-black/30 rounded-xl text-center" data-streak-target="killstreak">
+                <span class="text-2xl">{{ feedback.killstreak.icon }}</span>
+                <p class="text-lg font-bold text-ceb-gold mt-1">{{ feedback.killstreak.message }}</p>
+            </div>
+        {% endif %}
+
+        {% if feedback.explanation %}
+            <div class="mt-4 p-3 bg-white/5 rounded-lg">
+                <p class="text-sm text-white/70">
+                    <strong class="text-white/90">Explication :</strong> {{ feedback.explanation }}
+                </p>
+            </div>
+        {% endif %}
+    </div>
+</div>

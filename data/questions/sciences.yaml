@@ -1,0 +1,2173 @@
+questions:
+  # ============================================
+  # CEB 2024 — ÉVEIL INITIATION SCIENTIFIQUE
+  # ============================================
+
+  # --- Les cinq sens ---
+  - id: sci_2024_01
+    year: 2024
+    subject: sciences
+    type: qcm_multiple
+    points: 2
+    question: "Parmi les propositions suivantes, lesquelles sont des sens de l'être humain ? (Plusieurs réponses)"
+    choices:
+      - label: "Odorat"
+        correct: true
+      - label: "Respiration"
+        correct: false
+      - label: "Vue"
+        correct: true
+      - label: "Gentillesse"
+        correct: false
+    explanation: "Les cinq sens sont : la vue, l'ouïe, l'odorat, le goût et le toucher. La respiration et la gentillesse ne sont pas des sens."
+
+  # --- Le cycle de l'eau ---
+  - id: sci_2024_02
+    year: 2024
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Associe chaque description à l'étape correcte du cycle de l'eau."
+    gridColumns:
+      - "Ruissellement"
+      - "Précipitations"
+      - "Condensation"
+    gridRows:
+      - label: "L'eau de la fonte des glaces forme des cours d'eau."
+        correctColumns: [0]
+      - label: "L'eau des nuages tombe sur terre sous forme de pluie, de neige ou de grêle."
+        correctColumns: [1]
+      - label: "La vapeur d'eau se transforme en gouttelettes d'eau pour former des nuages."
+        correctColumns: [2]
+    explanation: "Le ruissellement est l'écoulement de l'eau au sol. Les précipitations tombent des nuages. La condensation transforme la vapeur en gouttelettes."
+
+  # --- Le corps humain ---
+  - id: sci_2024_03
+    year: 2024
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel appareil du corps humain est responsable de la circulation du sang dans tout l'organisme ?"
+    choices:
+      - label: "L'appareil circulatoire"
+        correct: true
+      - label: "L'appareil locomoteur"
+        correct: false
+      - label: "L'appareil respiratoire"
+        correct: false
+      - label: "L'appareil digestif"
+        correct: false
+    explanation: "L'appareil circulatoire (cœur, artères, veines) assure le transport du sang dans tout le corps."
+
+  - id: sci_2024_04
+    year: 2024
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel appareil du corps humain transforme les aliments en éléments assimilables par l'organisme ?"
+    choices:
+      - label: "L'appareil locomoteur"
+        correct: false
+      - label: "L'appareil digestif"
+        correct: true
+      - label: "L'appareil circulatoire"
+        correct: false
+      - label: "L'appareil respiratoire"
+        correct: false
+    explanation: "L'appareil digestif transforme les aliments en nutriments que l'organisme peut utiliser."
+
+  # --- Des squelettes ---
+  - id: sci_2024_05
+    year: 2024
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Quel os protège chaque organe ?"
+    gridColumns:
+      - "Le crâne"
+      - "La cage thoracique"
+      - "Les vertèbres"
+    gridRows:
+      - label: "La moelle épinière est protégée par..."
+        correctColumns: [2]
+      - label: "Les poumons sont protégés par..."
+        correctColumns: [1]
+      - label: "Le cerveau est protégé par..."
+        correctColumns: [0]
+    explanation: "La moelle épinière est protégée par les vertèbres. Les poumons sont protégés par la cage thoracique (côtes). Le cerveau est protégé par le crâne."
+
+  # --- La santé de l'humain ---
+  - id: sci_2024_08
+    year: 2024
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Voici les dépenses pour 60 min d'activité : handball 748 kcal, judo 612 kcal, natation crawl 680 kcal, tennis 408 kcal, yoga 102 kcal. Quel sport dépense le plus ?"
+    choices:
+      - label: "Le tennis"
+        correct: false
+      - label: "Le judo"
+        correct: false
+      - label: "Le handball"
+        correct: true
+      - label: "Le yoga"
+        correct: false
+    explanation: "Le handball dépense 748 kcal en 60 minutes, c'est le sport le plus énergivore de la liste."
+
+  - id: sci_2024_09
+    year: 2024
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "À quel moment de la vie les besoins énergétiques de l'être humain sont-ils les plus élevés ?"
+    choices:
+      - label: "Chez les personnes de plus de 70 ans"
+        correct: false
+      - label: "À l'âge adulte"
+        correct: false
+      - label: "Chez l'enfant de 3 ans"
+        correct: false
+      - label: "À l'adolescence"
+        correct: true
+    explanation: "Les besoins énergétiques sont les plus élevés à l'adolescence, période de forte croissance du corps."
+
+  - id: sci_2024_10
+    year: 2024
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Que montrent les données sur les besoins énergétiques selon l'âge ?"
+    choices:
+      - label: "Les besoins augmentent entre 3 ans et l'adolescence puis diminuent."
+        correct: true
+      - label: "Les besoins augmentent tout au long de la vie."
+        correct: false
+      - label: "Les besoins diminuent tout au long de la vie."
+        correct: false
+      - label: "Les besoins restent les mêmes à tout âge."
+        correct: false
+    explanation: "Les besoins énergétiques augmentent jusqu'à l'adolescence (croissance) puis diminuent progressivement avec l'âge."
+
+  # --- Les dents et le régime alimentaire ---
+  - id: sci_2024_11
+    year: 2024
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Classe chaque animal selon son régime alimentaire d'après la forme de ses dents."
+    gridColumns:
+      - "Carnivore"
+      - "Herbivore"
+      - "Omnivore"
+    gridRows:
+      - label: "Hérisson (incisives tranchantes, molaires en scie)"
+        correctColumns: [2]
+      - label: "Furet (canines longues et recourbées, molaires pointues)"
+        correctColumns: [0]
+      - label: "Cerf (incisives larges et plates, molaires aplaties)"
+        correctColumns: [1]
+    explanation: "Le hérisson est omnivore. Le furet est carnivore (canines développées pour déchirer). Le cerf est herbivore (dents plates pour broyer l'herbe)."
+
+  # --- Des fleurs dans un vase ---
+  - id: sci_2024_12
+    year: 2024
+    subject: sciences
+    type: qcm_multiple
+    points: 2
+    question: "Pour comparer deux expériences sur la diminution d'eau dans un vase de tulipes, quelles conditions faut-il respecter ? (Plusieurs réponses)"
+    choices:
+      - label: "Réaliser chaque expérience dans un même endroit"
+        correct: true
+      - label: "Utiliser une même quantité d'eau dans chaque éprouvette"
+        correct: true
+      - label: "Respecter la même durée pour les deux expériences"
+        correct: true
+      - label: "Arroser la tulipe chaque jour pour qu'elle ne fane pas"
+        correct: false
+    explanation: "Pour comparer des expériences, il faut garder les mêmes conditions (lieu, quantité d'eau, durée) et ne faire varier qu'un seul facteur à la fois."
+
+  # ============================================
+  # CEB 2023 — ÉVEIL INITIATION SCIENTIFIQUE
+  # ============================================
+
+  # --- Des êtres vivants ---
+  - id: sci_2023_01
+    year: 2023
+    subject: sciences
+    type: true_false
+    points: 1
+    question: "Tous les êtres vivants respirent."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "Tous les êtres vivants respirent pour produire l'énergie nécessaire à leur survie, même les plantes et les bactéries."
+
+  - id: sci_2023_02
+    year: 2023
+    subject: sciences
+    type: true_false
+    points: 1
+    question: "Tous les êtres vivants se déplacent."
+    choices:
+      - label: "Vrai"
+        correct: false
+      - label: "Faux"
+        correct: true
+    explanation: "Les plantes, les champignons et certains animaux fixés (coraux, éponges) ne se déplacent pas, mais ils sont bien vivants."
+
+  # --- Les 5 sens ---
+  - id: sci_2023_03
+    year: 2023
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Quel sens utilises-tu pour chaque action ?"
+    gridColumns:
+      - "Odorat"
+      - "Ouïe"
+      - "Goût"
+    gridRows:
+      - label: "Détecter une odeur de brûlé"
+        correctColumns: [0]
+      - label: "Remarquer qu'un moteur est très bruyant"
+        correctColumns: [1]
+      - label: "Déterminer si une soupe est assez salée"
+        correctColumns: [2]
+    explanation: "L'odorat détecte les odeurs, l'ouïe perçoit les sons, le goût identifie les saveurs."
+
+  - id: sci_2023_04
+    year: 2023
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Associe chaque sens à l'organe qui lui correspond."
+    gridColumns:
+      - "Les oreilles"
+      - "La langue"
+      - "Le nez"
+    gridRows:
+      - label: "Ouïe"
+        correctColumns: [0]
+      - label: "Goût"
+        correctColumns: [1]
+      - label: "Odorat"
+        correctColumns: [2]
+    explanation: "L'ouïe → les oreilles. Le goût → la langue. L'odorat → le nez. La vue → les yeux. Le toucher → la peau."
+
+  # --- Le corps humain ---
+  - id: sci_2023_05
+    year: 2023
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Associe chaque appareil du corps humain à sa fonction principale."
+    gridColumns:
+      - "Transport dans l'organisme"
+      - "Échanges gazeux"
+      - "Support, protection et mobilité"
+    gridRows:
+      - label: "Appareil locomoteur"
+        correctColumns: [2]
+      - label: "Appareil circulatoire"
+        correctColumns: [0]
+      - label: "Appareil respiratoire"
+        correctColumns: [1]
+    explanation: "L'appareil locomoteur assure le support et la mobilité. L'appareil circulatoire transporte le sang. L'appareil respiratoire permet les échanges gazeux."
+
+  # --- La fréquence cardiaque ---
+  - id: sci_2023_06
+    year: 2023
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Voici la fréquence cardiaque de mammifères : souris (0,04 kg) = 500 bpm, chat (4 kg) = 130 bpm, homme (78 kg) = 70 bpm, éléphant (3000 kg) = 35 bpm. Quelle affirmation est correcte ?"
+    choices:
+      - label: "Plus la masse du mammifère est grande, plus la fréquence cardiaque est élevée."
+        correct: false
+      - label: "Plus la masse du mammifère est petite, plus la fréquence cardiaque est élevée."
+        correct: true
+      - label: "La masse du mammifère n'influence pas la fréquence cardiaque."
+        correct: false
+      - label: "Tous les mammifères ont la même fréquence cardiaque."
+        correct: false
+    explanation: "La souris (0,04 kg) a 500 bpm, l'éléphant (3000 kg) a 35 bpm. Plus le mammifère est petit, plus son cœur bat vite."
+
+  # --- La respiration ---
+  - id: sci_2023_07
+    year: 2023
+    subject: sciences
+    type: qcm_multiple
+    points: 2
+    question: "Selon les êtres vivants, où le sang peut-il échanger l'oxygène et le gaz carbonique ? (Plusieurs réponses)"
+    choices:
+      - label: "Les branchies"
+        correct: true
+      - label: "La peau"
+        correct: true
+      - label: "Les poumons"
+        correct: true
+      - label: "Le cœur"
+        correct: false
+    explanation: "Les échanges gazeux se font dans les poumons (mammifères), les branchies (poissons) ou la peau (grenouilles). Le cœur pompe le sang mais ne fait pas d'échanges gazeux."
+
+  # --- Le débit expiratoire de pointe ---
+  - id: sci_2023_08
+    year: 2023
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Les mesures du débit expiratoire de pointe (quantité d'air expiré par minute) sont liées à quel appareil du corps humain ?"
+    choices:
+      - label: "Appareil circulatoire"
+        correct: false
+      - label: "Appareil digestif"
+        correct: false
+      - label: "Appareil respiratoire"
+        correct: true
+      - label: "Appareil locomoteur"
+        correct: false
+    explanation: "Le débit expiratoire mesure la quantité d'air expiré par minute, il est lié à l'appareil respiratoire (poumons, bronches, trachée)."
+
+  # --- Le cinquième sens ---
+  - id: sci_2023_09
+    year: 2023
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "L'être humain possède cinq sens : l'odorat, l'ouïe, la vue et le goût. Quel est le cinquième sens ?"
+    choices:
+      - label: "L'équilibre"
+        correct: false
+      - label: "L'intuition"
+        correct: false
+      - label: "La mémoire"
+        correct: false
+      - label: "Le toucher"
+        correct: true
+    explanation: "Les cinq sens sont : la vue, l'ouïe, l'odorat, le goût et le toucher."
+
+  # ============================================
+  # QUESTIONS COMPLÉMENTAIRES SCIENCES
+  # ============================================
+
+  - id: sci_2025_01
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Combien de planètes composent notre système solaire ?"
+    choices:
+      - label: "8"
+        correct: true
+      - label: "7"
+        correct: false
+      - label: "9"
+        correct: false
+      - label: "10"
+        correct: false
+    explanation: "Notre système solaire compte 8 planètes : Mercure, Vénus, Terre, Mars, Jupiter, Saturne, Uranus et Neptune."
+
+  - id: sci_2025_02
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Classe chaque aliment dans le bon groupe alimentaire."
+    gridColumns:
+      - "Glucides"
+      - "Protéines"
+      - "Lipides"
+    gridRows:
+      - label: "Pain"
+        correctColumns: [0]
+      - label: "Poulet"
+        correctColumns: [1]
+      - label: "Beurre"
+        correctColumns: [2]
+      - label: "Riz"
+        correctColumns: [0]
+    explanation: "Pain et riz = glucides (féculents), poulet = protéines, beurre = lipides (graisses)."
+
+  - id: sci_2024_13
+    year: 2024
+    subject: sciences
+    type: ordering
+    points: 2
+    question: "Replace les étapes du cycle de l'eau dans le bon ordre."
+    choices:
+      - label: "Évaporation"
+        correct: false
+      - label: "Condensation"
+        correct: false
+      - label: "Précipitations"
+        correct: false
+      - label: "Ruissellement"
+        correct: false
+    correctOrder: [0, 1, 2, 3]
+    explanation: "Le cycle de l'eau : évaporation (l'eau s'évapore) → condensation (formation des nuages) → précipitations (pluie/neige) → ruissellement (l'eau retourne vers les cours d'eau)."
+
+  # ============================================
+  # CEB 2023 — SCIENCES (compléments Livret 9)
+  # ============================================
+
+  # --- Le débit expiratoire de pointe (Q7d) ---
+  - id: sci_2023_10
+    year: 2023
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "D'après le tableau du débit expiratoire de pointe moyen, chez l'homme, le débit expiratoire de pointe moyen..."
+    choices:
+      - label: "diminue quand l'âge augmente"
+        correct: true
+      - label: "augmente quand l'âge augmente"
+        correct: false
+      - label: "ne change pas quand l'âge augmente"
+        correct: false
+    explanation: "Le tableau montre que chez l'homme, le débit expiratoire moyen diminue avec l'âge (les valeurs baissent pour les hommes plus âgés)."
+
+  - id: sci_2023_11
+    year: 2023
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "D'après le tableau du débit expiratoire de pointe moyen, chez la femme, le débit expiratoire de pointe moyen..."
+    choices:
+      - label: "diminue quand la taille augmente"
+        correct: false
+      - label: "augmente quand la taille augmente"
+        correct: true
+      - label: "ne change pas quand la taille augmente"
+        correct: false
+    explanation: "Le tableau montre que chez la femme, le débit expiratoire moyen augmente avec la taille (les femmes plus grandes ont un débit plus élevé)."
+
+  - id: sci_2023_12
+    year: 2023
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Si on compare le débit expiratoire moyen de la femme et de l'homme à âge et taille moyenne identiques, on peut affirmer que..."
+    choices:
+      - label: "la femme et l'homme ont une capacité d'expiration moyenne identique"
+        correct: false
+      - label: "la femme a une plus grande capacité d'expiration moyenne que l'homme"
+        correct: false
+      - label: "l'homme a une plus grande capacité d'expiration moyenne que la femme"
+        correct: true
+    explanation: "À âge et taille identiques, les hommes ont en moyenne un débit expiratoire de pointe plus élevé que les femmes."
+
+  # --- Le cycle de l'eau (Q9b) ---
+  - id: sci_2023_15
+    year: 2023
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "On place un entonnoir avec un filtre en papier et un mélange de terre et gravier au-dessus d'un récipient, puis on y verse de l'eau. Quelle étape du cycle de l'eau cette expérience illustre-t-elle ?"
+    choices:
+      - label: "Infiltration"
+        correct: true
+      - label: "Évaporation"
+        correct: false
+      - label: "Condensation"
+        correct: false
+      - label: "Précipitations"
+        correct: false
+    explanation: "L'eau qui traverse la terre et le gravier puis s'écoule dans le récipient illustre l'infiltration : l'eau pénètre dans le sol."
+
+  - id: sci_2023_16
+    year: 2023
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "On remplit deux récipients identiques de la même quantité d'eau. L'un est fermé, l'autre est ouvert. Après deux jours, le récipient ouvert contient moins d'eau. Quelle étape du cycle de l'eau cette expérience illustre-t-elle ?"
+    choices:
+      - label: "Infiltration"
+        correct: false
+      - label: "Évaporation"
+        correct: true
+      - label: "Ruissellement"
+        correct: false
+      - label: "Condensation"
+        correct: false
+    explanation: "L'eau du récipient ouvert s'est évaporée dans l'air. C'est l'étape d'évaporation du cycle de l'eau."
+
+  # --- Deux phénomènes naturels (Q10a) ---
+  - id: sci_2023_17
+    year: 2023
+    subject: sciences
+    type: qcm_multiple
+    points: 2
+    question: "Lors d'une expérience sur les effets de la température sur un liquide, quelles propositions sont correctes ? (Deux réponses)"
+    choices:
+      - label: "Le liquide augmente de volume quand il est chauffé"
+        correct: true
+      - label: "Le liquide s'évapore en passant par le petit tuyau"
+        correct: false
+      - label: "Le liquide diminue de volume quand il est refroidi"
+        correct: true
+      - label: "La température du liquide n'a pas d'influence sur le volume"
+        correct: false
+    explanation: "Quand on chauffe un liquide, il se dilate (augmente de volume). Quand on le refroidit, il se contracte (diminue de volume)."
+
+  # --- Deux phénomènes naturels (Q10b) ---
+  - id: sci_2023_18
+    year: 2023
+    subject: sciences
+    type: qcm_multiple
+    points: 2
+    question: "Quand on chauffe un liquide, son volume augmente. Quand on le refroidit, son volume diminue. Comment appelle-t-on ces deux phénomènes ? (Deux réponses)"
+    choices:
+      - label: "Évaporation"
+        correct: false
+      - label: "Dilatation"
+        correct: true
+      - label: "Compensation"
+        correct: false
+      - label: "Contraction"
+        correct: true
+      - label: "Dissolution"
+        correct: false
+      - label: "Condensation"
+        correct: false
+    explanation: "La dilatation est l'augmentation de volume sous l'effet de la chaleur. La contraction est la diminution de volume sous l'effet du froid."
+
+  # --- Deux phénomènes naturels (Q10c) ---
+  - id: sci_2023_19
+    year: 2023
+    subject: sciences
+    type: qcm_multiple
+    points: 2
+    question: "La dilatation et la contraction sont liées aux variations de température. Dans quelles situations peut-on observer ces phénomènes ? (Deux réponses)"
+    choices:
+      - label: "Une éponge mouillée mise à sécher"
+        correct: false
+      - label: "Une route qui se déforme et se soulève lors d'un été chaud"
+        correct: true
+      - label: "Les peignes d'un joint de chaussée plus écartés en hiver qu'en été"
+        correct: true
+      - label: "Un champignon déshydraté trempé dans l'eau"
+        correct: false
+    explanation: "La route se déforme en été à cause de la dilatation due à la chaleur. Les joints de chaussée sont plus écartés en hiver car le matériau se contracte avec le froid."
+
+  # --- Des êtres vivants (Q1 - complément) ---
+  - id: sci_2023_21
+    year: 2023
+    subject: sciences
+    type: true_false
+    points: 1
+    question: "Tous les êtres vivants dorment."
+    choices:
+      - label: "Vrai"
+        correct: false
+      - label: "Faux"
+        correct: true
+    explanation: "Les plantes, les champignons et de nombreux micro-organismes ne dorment pas au sens propre. Le sommeil est lié au système nerveux, que tous les êtres vivants ne possèdent pas."
+
+  # --- Le corps humain (Q3 - appareil tégumentaire) ---
+  - id: sci_2023_22
+    year: 2023
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quelle est la fonction principale de l'appareil tégumentaire (peau, poils, ongles) ?"
+    choices:
+      - label: "Transport dans tout l'organisme"
+        correct: false
+      - label: "Échanges gazeux"
+        correct: false
+      - label: "Protection et toucher"
+        correct: true
+      - label: "Support et mobilité"
+        correct: false
+    explanation: "L'appareil tégumentaire (peau, poils, ongles) protège le corps contre les agressions extérieures et permet le sens du toucher."
+
+  # ============================================
+  # CEB 2025 — ÉVEIL INITIATION SCIENTIFIQUE
+  # Livret 10
+  # ============================================
+
+  # --- Des cycles de vie (Q2) ---
+  - id: sci_2025_03
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel est l'ordre correct des étapes du cycle de vie de la poule, après la croissance ?"
+    choices:
+      - label: "Accouplement → Fécondation → Ponte → Incubation"
+        correct: true
+      - label: "Fécondation → Accouplement → Incubation (pas de Ponte)"
+        correct: false
+      - label: "Accouplement → Ponte → Fécondation → Incubation"
+        correct: false
+    explanation: "Chez la poule : accouplement avec le coq, fécondation interne de l'œuf, ponte de l'œuf, puis incubation (la poule couve) jusqu'à l'éclosion."
+
+  - id: sci_2025_04
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Trois élèves s'expriment sur la reproduction de la poule. Qui a raison ? Emma : « Tous les œufs de la poule vont donner des poussins lorsqu'elle est accompagnée d'un coq. » Lucas : « Pour avoir un poussin, il faut que la poule soit fécondée par un coq et, après 21 jours, elle pond un œuf qui contient un poussin. » Élise : « Pour qu'un œuf donne un poussin, il faut que la poule soit fécondée par un coq et qu'elle couve l'œuf durant 21 jours. »"
+    choices:
+      - label: "Emma"
+        correct: false
+      - label: "Élise"
+        correct: true
+      - label: "Lucas"
+        correct: false
+    explanation: "Élise a raison : l'œuf doit être fécondé ET couvé 21 jours. Emma a tort car tous les œufs ne donnent pas des poussins. Lucas a tort car le poussin ne se forme pas avant la ponte mais pendant l'incubation."
+
+  - id: sci_2025_05
+    year: 2025
+    subject: sciences
+    type: true_false
+    points: 1
+    question: "Tous les animaux sont ovipares (ils pondent des œufs)."
+    choices:
+      - label: "Vrai"
+        correct: false
+      - label: "Faux"
+        correct: true
+    explanation: "Certains animaux sont vivipares (le petit se développe dans le ventre de la mère) : les mammifères comme le chat, le chien ou l'être humain."
+
+  - id: sci_2025_06
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans le cycle de vie d'un oiseau (comme le geai des chênes), quelle étape suit directement la ponte ?"
+    choices:
+      - label: "l'accouplement"
+        correct: false
+      - label: "l'incubation"
+        correct: true
+      - label: "l'éclosion"
+        correct: false
+      - label: "la croissance"
+        correct: false
+    explanation: "Après la ponte, l'oiseau couve ses œufs : c'est l'incubation. Vient ensuite l'éclosion."
+
+  - id: sci_2025_07
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans le cycle de vie d'un oiseau, quelle étape suit directement l'incubation ?"
+    choices:
+      - label: "l'accouplement"
+        correct: false
+      - label: "la ponte"
+        correct: false
+      - label: "l'éclosion"
+        correct: true
+      - label: "la fécondation"
+        correct: false
+    explanation: "Après l'incubation (la couvaison), l'œuf éclot et le poussin sort : c'est l'éclosion."
+
+  # --- Le corps humain (Q4) ---
+  - id: sci_2025_08
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans quelle proposition tous les éléments cités font-ils partie de l'appareil digestif ?"
+    choices:
+      - label: "L'œsophage, les alvéoles pulmonaires, les intestins"
+        correct: false
+      - label: "L'artère aorte, les veines pulmonaires, les ventricules"
+        correct: false
+      - label: "La trachée-artère, les bronches, le diaphragme"
+        correct: false
+      - label: "Le foie, la vésicule biliaire, le pancréas"
+        correct: true
+    explanation: "Le foie, la vésicule biliaire et le pancréas font tous partie de l'appareil digestif. Les autres propositions mélangent des organes de différents appareils."
+
+  - id: sci_2025_09
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans quelle proposition tous les éléments cités font-ils partie de l'appareil respiratoire ?"
+    choices:
+      - label: "La trachée-artère, les bronches, le diaphragme"
+        correct: true
+      - label: "L'œsophage, les alvéoles pulmonaires, les intestins"
+        correct: false
+      - label: "Le foie, la vésicule biliaire, le pancréas"
+        correct: false
+      - label: "L'artère aorte, les veines pulmonaires, les ventricules"
+        correct: false
+    explanation: "La trachée-artère, les bronches et le diaphragme font tous partie de l'appareil respiratoire."
+
+  - id: sci_2025_10
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Les alvéoles pulmonaires interviennent lors..."
+    choices:
+      - label: "du support, de la protection et de la mobilité du corps"
+        correct: false
+      - label: "des échanges gazeux"
+        correct: true
+      - label: "de l'absorption, de la dégradation, de l'assimilation des aliments"
+        correct: false
+      - label: "du transport dans tout l'organisme des nutriments et des déchets"
+        correct: false
+    explanation: "Les alvéoles pulmonaires sont de petits sacs situés dans les poumons où se font les échanges gazeux (oxygène et gaz carbonique) entre l'air et le sang."
+
+  - id: sci_2025_11
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Les vertèbres interviennent lors..."
+    choices:
+      - label: "des échanges gazeux"
+        correct: false
+      - label: "de l'absorption, de la dégradation, de l'assimilation des aliments"
+        correct: false
+      - label: "du support, de la protection et de la mobilité du corps"
+        correct: true
+      - label: "du transport dans tout l'organisme des nutriments et des déchets"
+        correct: false
+    explanation: "Les vertèbres font partie de l'appareil locomoteur. Elles assurent le support du corps, protègent la moelle épinière et permettent la mobilité."
+
+  - id: sci_2025_12
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Les intestins interviennent lors..."
+    choices:
+      - label: "des échanges gazeux"
+        correct: false
+      - label: "du support, de la protection et de la mobilité du corps"
+        correct: false
+      - label: "du transport dans tout l'organisme des nutriments et des déchets"
+        correct: false
+      - label: "de l'absorption, de la dégradation, de l'assimilation des aliments"
+        correct: true
+    explanation: "Les intestins font partie de l'appareil digestif. Ils assurent l'absorption des nutriments et la dégradation des aliments."
+
+  # --- Vivants / Non vivants (Q5) ---
+  - id: sci_2025_13
+    year: 2025
+    subject: sciences
+    type: qcm_multiple
+    points: 2
+    question: "Dans cette liste, deux mots ne se rapportent pas à TOUS les êtres vivants. Lesquels ? Respiration, Vue, Mort, Reproduction, Locomotion, Nutrition, Croissance, Naissance."
+    choices:
+      - label: "Vue"
+        correct: true
+      - label: "Locomotion"
+        correct: true
+      - label: "Respiration"
+        correct: false
+      - label: "Reproduction"
+        correct: false
+    explanation: "La vue ne concerne pas tous les êtres vivants (les plantes ne voient pas). La locomotion non plus (les plantes et certains animaux fixés ne se déplacent pas). Tous les êtres vivants respirent, se reproduisent, se nourrissent, croissent, naissent et meurent."
+
+  # ============================================
+  # CEB 2022 — ÉVEIL INITIATION SCIENTIFIQUE
+  # Livret 9 — /60 pts
+  # ============================================
+
+  # ── Question 2a : Fonctions du corps humain ────────────────────────
+  - id: sci_2022_01
+    year: 2022
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel mot, organe et maladie sont associés à la fonction de DIGESTION ?"
+    choices:
+      - label: "Suc gastrique — Estomac — Indigestion"
+        correct: true
+      - label: "Oxygène — Poumons — Bronchite"
+        correct: false
+      - label: "Artère — Cœur — Infarctus"
+        correct: false
+    explanation: "La digestion utilise le suc gastrique dans l'estomac. L'indigestion est un trouble digestif."
+
+  - id: sci_2022_02
+    year: 2022
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel mot, organe et maladie sont associés à la fonction de CIRCULATION ?"
+    choices:
+      - label: "Suc gastrique — Estomac — Indigestion"
+        correct: false
+      - label: "Artère — Cœur — Infarctus"
+        correct: true
+      - label: "Oxygène — Poumons — Bronchite"
+        correct: false
+    explanation: "La circulation sanguine passe par les artères et le cœur. L'infarctus est une maladie circulatoire."
+
+  - id: sci_2022_03
+    year: 2022
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel mot, organe et maladie sont associés à la fonction de RESPIRATION ?"
+    choices:
+      - label: "Suc gastrique — Estomac — Indigestion"
+        correct: false
+      - label: "Artère — Cœur — Infarctus"
+        correct: false
+      - label: "Oxygène — Poumons — Bronchite"
+        correct: true
+    explanation: "La respiration utilise l'oxygène et se fait dans les poumons. La bronchite est une maladie respiratoire."
+
+  # ── Question 4b : Faune du littoral belge ──────────────────────────
+  - id: sci_2022_04
+    year: 2022
+    subject: sciences
+    type: grid
+    points: 1
+    question: "Trois animaux marins sont présentés : un oursin, une troque et une coque. Associe chaque description à l'animal correspondant."
+    gridColumns:
+      - "Oursin"
+      - "Troque"
+      - "Coque"
+    gridRows:
+      - label: "Animal avec une coquille à 2 valves"
+        correctColumns: [2]
+      - label: "Animal avec des piquants et des pieds à ventouses"
+        correctColumns: [0]
+      - label: "Animal avec une coquille spiralée (enroulée)"
+        correctColumns: [1]
+    explanation: "La coque a une coquille à 2 valves. L'oursin a un squelette dans la peau et des pieds à ventouses. La troque a une coquille spiralée."
+
+  # ── Question 7e : Changement d'état de l'eau ───────────────────────
+  - id: sci_2022_09
+    year: 2022
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Après une averse, une table de jardin est recouverte d'eau. Plus tard, elle est sèche sans avoir été essuyée. L'eau est passée de l'état liquide à l'état gazeux. Comment appelle-t-on ce changement d'état ?"
+    choices:
+      - label: "Solidification"
+        correct: false
+      - label: "Condensation"
+        correct: false
+      - label: "Évaporation"
+        correct: true
+    explanation: "L'évaporation est le passage de l'état liquide à l'état gazeux."
+
+  # ============================================
+  # SCIENCES — L'ÉLECTRICITÉ (format CEB)
+  # Pile · ampoules · conducteurs/isolants · circuits · volts
+  # ============================================
+
+  # --- La pile (générateur) ---
+  - id: sci_elec_01
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans un circuit électrique simple, quel est le rôle de la pile ?"
+    choices:
+      - label: "Elle empêche le courant de passer"
+        correct: false
+      - label: "Elle transforme le courant en son"
+        correct: false
+      - label: "Elle fournit l'énergie (le courant) au circuit"
+        correct: true
+      - label: "Elle mesure la tension du circuit"
+        correct: false
+    explanation: "La pile est le générateur du circuit : elle fournit l'énergie électrique qui fait circuler le courant et permet, par exemple, d'allumer une ampoule."
+
+  # --- Les volts (unité de tension) ---
+  - id: sci_elec_02
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "En quelle unité mesure-t-on la tension électrique ?"
+    choices:
+      - label: "Le litre (L)"
+        correct: false
+      - label: "Le watt (W)"
+        correct: false
+      - label: "Le degré (°C)"
+        correct: false
+      - label: "Le volt (V)"
+        correct: true
+    explanation: "La tension électrique se mesure en volts (V), à l'aide d'un voltmètre. Le watt mesure la puissance et le degré la température."
+
+  - id: sci_elec_03
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quelle est environ la tension d'une pile cylindrique ordinaire (type bâton AA / LR6) ?"
+    choices:
+      - label: "1,5 volt"
+        correct: true
+      - label: "230 volts"
+        correct: false
+      - label: "100 volts"
+        correct: false
+      - label: "0 volt"
+        correct: false
+    explanation: "Une pile bâton ordinaire fournit 1,5 V. À titre de comparaison, une prise électrique de la maison délivre 230 V, beaucoup plus dangereux."
+
+  - id: sci_elec_04
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "On branche deux piles de 1,5 V l'une à la suite de l'autre (en série). Quelle est la tension totale obtenue ?"
+    choices:
+      - label: "1,5 volt"
+        correct: false
+      - label: "3 volts"
+        correct: true
+      - label: "0,75 volt"
+        correct: false
+      - label: "6 volts"
+        correct: false
+    explanation: "Quand on branche des piles en série, leurs tensions s'additionnent : 1,5 V + 1,5 V = 3 V. C'est pourquoi certains appareils demandent plusieurs piles."
+
+  # --- L'ampoule ---
+  - id: sci_elec_05
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans une ampoule à incandescence, quelle partie produit la lumière lorsqu'elle est traversée par le courant ?"
+    choices:
+      - label: "Le culot (la partie métallique vissée)"
+        correct: false
+      - label: "Le verre"
+        correct: false
+      - label: "Le filament"
+        correct: true
+      - label: "L'interrupteur"
+        correct: false
+    explanation: "Le courant chauffe le filament jusqu'à le rendre incandescent : il devient brûlant et émet de la lumière. Le culot sert à relier l'ampoule au circuit."
+
+  - id: sci_elec_06
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Pour qu'une ampoule s'allume, le circuit électrique doit être..."
+    choices:
+      - label: "ouvert (le courant est coupé)"
+        correct: false
+      - label: "débranché de la pile"
+        correct: false
+      - label: "rempli d'eau"
+        correct: false
+      - label: "fermé (le courant peut circuler en boucle)"
+        correct: true
+    explanation: "Le courant ne circule que dans un circuit fermé, formant une boucle complète entre les bornes de la pile. Si le circuit est ouvert, l'ampoule reste éteinte."
+
+  # --- L'interrupteur ---
+  - id: sci_elec_07
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "À quoi sert un interrupteur dans un circuit électrique ?"
+    choices:
+      - label: "À ouvrir ou fermer le circuit pour éteindre ou allumer"
+        correct: true
+      - label: "À produire le courant électrique"
+        correct: false
+      - label: "À mesurer la tension"
+        correct: false
+      - label: "À transformer le courant en chaleur"
+        correct: false
+    explanation: "L'interrupteur permet d'ouvrir le circuit (courant coupé) ou de le fermer (courant qui passe). C'est lui qui commande l'allumage."
+
+  # --- Conducteurs et isolants ---
+  - id: sci_elec_08
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 3
+    question: "Pour chaque objet, indique s'il est un bon conducteur ou un isolant (mauvais conducteur) d'électricité."
+    gridColumns:
+      - "Conducteur"
+      - "Isolant"
+    gridRows:
+      - label: "Un fil de cuivre"
+        correctColumns: [0]
+      - label: "Une cuillère en aluminium"
+        correctColumns: [0]
+      - label: "Une règle en plastique"
+        correctColumns: [1]
+      - label: "Un morceau de verre"
+        correctColumns: [1]
+      - label: "Un clou en fer"
+        correctColumns: [0]
+    explanation: "Les métaux (cuivre, aluminium, fer) sont de bons conducteurs : ils laissent passer le courant. Le plastique et le verre sont des isolants : ils ne le laissent pas passer."
+
+  - id: sci_elec_09
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Pourquoi entoure-t-on les fils électriques d'une gaine en plastique ?"
+    choices:
+      - label: "Parce que le plastique conduit mieux le courant que le métal"
+        correct: false
+      - label: "Parce que le plastique est un isolant qui empêche de toucher le courant"
+        correct: true
+      - label: "Pour rendre le fil plus lourd"
+        correct: false
+      - label: "Pour que le fil produise de la lumière"
+        correct: false
+    explanation: "Le plastique est un isolant : il entoure le fil de cuivre (conducteur) pour empêcher le courant de s'échapper et protéger des chocs électriques."
+
+  # --- Types de circuits : série et parallèle ---
+  - id: sci_elec_10
+    year: 2025
+    subject: sciences
+    type: true_false
+    points: 1
+    question: "Dans un circuit en série, si une ampoule grille, les autres ampoules s'éteignent aussi."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "Dans un circuit en série, le courant ne suit qu'un seul chemin. Si une ampoule grille, la boucle est coupée et toutes les autres s'éteignent."
+
+  - id: sci_elec_11
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Associe chaque description au bon type de circuit."
+    gridColumns:
+      - "Circuit en série"
+      - "Circuit en parallèle"
+    gridRows:
+      - label: "Les ampoules sont branchées les unes à la suite des autres, sur un seul chemin."
+        correctColumns: [0]
+      - label: "Chaque ampoule est sur sa propre branche ; si l'une grille, les autres restent allumées."
+        correctColumns: [1]
+      - label: "Plus on ajoute d'ampoules, moins elles brillent."
+        correctColumns: [0]
+    explanation: "En série, tout est sur un seul chemin et la tension se partage entre les ampoules (elles brillent moins). En parallèle, chaque ampoule a sa branche et reste indépendante des autres."
+
+  - id: sci_elec_12
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans un circuit en série, que se passe-t-il pour les ampoules si on en ajoute une de plus ?"
+    choices:
+      - label: "Toutes les ampoules brillent plus fort"
+        correct: false
+      - label: "Rien ne change"
+        correct: false
+      - label: "Toutes les ampoules brillent moins fort"
+        correct: true
+      - label: "Les ampoules clignotent"
+        correct: false
+    explanation: "En série, la tension de la pile se répartit entre toutes les ampoules. Plus il y a d'ampoules, moins chacune reçoit de tension : elles brillent donc moins fort."
+
+  # ============================================
+  # SCIENCES — LES ÉTATS ET CHANGEMENTS D'ÉTAT DE L'EAU (format CEB)
+  # ============================================
+
+  # --- Les états de l'eau ---
+  - id: sci_eau_01
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Sous combien d'états peut-on trouver l'eau dans la nature, et lesquels ?"
+    choices:
+      - label: "Deux états : solide et liquide"
+        correct: false
+      - label: "Un seul état : liquide"
+        correct: false
+      - label: "Quatre états : solide, liquide, gazeux et mou"
+        correct: false
+      - label: "Trois états : solide, liquide et gazeux"
+        correct: true
+    explanation: "L'eau existe sous trois états : solide (la glace), liquide (l'eau du robinet, des rivières) et gazeux (la vapeur d'eau)."
+
+  - id: sci_eau_02
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 3
+    question: "Classe chaque exemple selon l'état de l'eau qu'il représente."
+    gridColumns:
+      - "Solide"
+      - "Liquide"
+      - "Gazeux"
+    gridRows:
+      - label: "Un glaçon"
+        correctColumns: [0]
+      - label: "L'eau d'une rivière"
+        correctColumns: [1]
+      - label: "La vapeur au-dessus d'une casserole qui bout"
+        correctColumns: [2]
+      - label: "La neige"
+        correctColumns: [0]
+      - label: "La pluie"
+        correctColumns: [1]
+    explanation: "État solide : le glaçon et la neige (l'eau est dure et garde sa forme). État liquide : l'eau de la rivière et la pluie (l'eau coule). État gazeux : la vapeur d'eau (invisible, dans l'air)."
+
+  - id: sci_eau_03
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "À quelle température l'eau gèle-t-elle (passe de liquide à solide) ?"
+    choices:
+      - label: "0 °C"
+        correct: true
+      - label: "100 °C"
+        correct: false
+      - label: "37 °C"
+        correct: false
+      - label: "10 °C"
+        correct: false
+    explanation: "L'eau gèle à 0 °C : c'est la température à laquelle elle se transforme en glace."
+
+  - id: sci_eau_04
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "À quelle température l'eau bout-elle (passe de liquide à vapeur) ?"
+    choices:
+      - label: "0 °C"
+        correct: false
+      - label: "100 °C"
+        correct: true
+      - label: "50 °C"
+        correct: false
+      - label: "200 °C"
+        correct: false
+    explanation: "L'eau bout à 100 °C : à cette température, elle se transforme rapidement en vapeur (ébullition)."
+
+  # --- Les changements d'état de l'eau ---
+  - id: sci_eau_05
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Un glaçon laissé sur la table devient de l'eau liquide. Il passe de l'état solide à l'état liquide. Comment appelle-t-on ce changement d'état ?"
+    choices:
+      - label: "La solidification"
+        correct: false
+      - label: "L'évaporation"
+        correct: false
+      - label: "La fusion"
+        correct: true
+      - label: "La condensation"
+        correct: false
+    explanation: "La fusion est le passage de l'état solide à l'état liquide (la glace qui fond)."
+
+  - id: sci_eau_06
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "On place de l'eau au congélateur et elle se transforme en glace. Elle passe de l'état liquide à l'état solide. Comment appelle-t-on ce changement d'état ?"
+    choices:
+      - label: "La fusion"
+        correct: false
+      - label: "L'évaporation"
+        correct: false
+      - label: "La condensation"
+        correct: false
+      - label: "La solidification"
+        correct: true
+    explanation: "La solidification est le passage de l'état liquide à l'état solide (l'eau qui gèle)."
+
+  - id: sci_eau_07
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "De la vapeur d'eau touche une vitre froide et forme des gouttelettes. Elle passe de l'état gazeux à l'état liquide. Comment appelle-t-on ce changement d'état ?"
+    choices:
+      - label: "La condensation"
+        correct: true
+      - label: "L'évaporation"
+        correct: false
+      - label: "La fusion"
+        correct: false
+      - label: "La solidification"
+        correct: false
+    explanation: "La condensation (ou liquéfaction) est le passage de l'état gazeux à l'état liquide (la vapeur qui redevient de l'eau sur une surface froide)."
+
+  - id: sci_eau_08
+    year: 2025
+    subject: sciences
+    type: true_false
+    points: 1
+    question: "Quand l'eau d'une casserole bout et se transforme en vapeur, on appelle ce changement d'état la vaporisation (ou évaporation)."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "La vaporisation est le passage de l'état liquide à l'état gazeux. L'évaporation (lente, à l'air libre) et l'ébullition (rapide, en chauffant) en sont les deux formes."
+
+  - id: sci_eau_09
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 3
+    question: "Associe chaque transformation au nom du changement d'état correspondant."
+    gridColumns:
+      - "Fusion"
+      - "Solidification"
+      - "Évaporation"
+      - "Condensation"
+    gridRows:
+      - label: "Solide → liquide (la glace fond)"
+        correctColumns: [0]
+      - label: "Liquide → solide (l'eau gèle)"
+        correctColumns: [1]
+      - label: "Liquide → gazeux (l'eau d'une flaque disparaît dans l'air)"
+        correctColumns: [2]
+      - label: "Gazeux → liquide (la vapeur forme des gouttelettes)"
+        correctColumns: [3]
+    explanation: "Fusion = solide → liquide. Solidification = liquide → solide. Évaporation (vaporisation) = liquide → gazeux. Condensation = gazeux → liquide."
+
+  # ============================================
+  # SCIENCES — L'APPAREIL DIGESTIF (format CEB)
+  # Étapes · trajet · duodénum · organes · sucs digestifs · troubles
+  # ============================================
+
+  # --- Les étapes / le trajet de la digestion ---
+  - id: sci_dig_01
+    year: 2025
+    subject: sciences
+    type: ordering
+    points: 2
+    question: "Replace dans le bon ordre le trajet des aliments à travers le tube digestif."
+    choices:
+      - label: "La bouche"
+        correct: false
+      - label: "L'œsophage"
+        correct: false
+      - label: "L'estomac"
+        correct: false
+      - label: "L'intestin grêle"
+        correct: false
+      - label: "Le gros intestin"
+        correct: false
+    correctOrder: [0, 1, 2, 3, 4]
+    explanation: "Les aliments suivent ce trajet : bouche (mastication) → œsophage → estomac → intestin grêle (absorption des nutriments) → gros intestin (récupération de l'eau et évacuation des déchets)."
+
+  - id: sci_dig_02
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Que se passe-t-il dans la bouche, première étape de la digestion ?"
+    choices:
+      - label: "Les aliments sont transformés directement en sang"
+        correct: false
+      - label: "Les aliments sont broyés par les dents et mélangés à la salive"
+        correct: true
+      - label: "Les aliments passent dans l'estomac sans aucun changement"
+        correct: false
+      - label: "Les aliments sont transformés en air"
+        correct: false
+    explanation: "Dans la bouche, les dents broient les aliments (mastication) et la salive commence à les transformer : c'est le début de la digestion."
+
+  - id: sci_dig_03
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans quel organe la majorité des nutriments passent-ils dans le sang (absorption) ?"
+    choices:
+      - label: "L'œsophage"
+        correct: false
+      - label: "La bouche"
+        correct: false
+      - label: "L'intestin grêle"
+        correct: true
+      - label: "Le gros intestin"
+        correct: false
+    explanation: "C'est dans l'intestin grêle que les nutriments traversent la paroi pour passer dans le sang : c'est l'absorption."
+
+  - id: sci_dig_04
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel est le rôle principal du gros intestin dans la digestion ?"
+    choices:
+      - label: "Produire la salive"
+        correct: false
+      - label: "Faire circuler le sang dans le corps"
+        correct: false
+      - label: "Broyer les aliments avec les dents"
+        correct: false
+      - label: "Récupérer l'eau et évacuer les déchets non digérés"
+        correct: true
+    explanation: "Le gros intestin récupère l'eau des aliments non digérés et forme les déchets (selles) qui seront évacués."
+
+  # --- Le duodénum ---
+  - id: sci_dig_05
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Le duodénum fait partie de quel organe de l'appareil digestif ?"
+    choices:
+      - label: "L'intestin grêle (c'en est la première partie)"
+        correct: true
+      - label: "L'estomac"
+        correct: false
+      - label: "Le gros intestin"
+        correct: false
+      - label: "Le foie"
+        correct: false
+    explanation: "Le duodénum est la première partie de l'intestin grêle, juste après l'estomac."
+
+  - id: sci_dig_06
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans le duodénum, quels liquides arrivent pour poursuivre la digestion des aliments ?"
+    choices:
+      - label: "De l'air venant des poumons"
+        correct: false
+      - label: "La bile (du foie) et le suc pancréatique (du pancréas)"
+        correct: true
+      - label: "Du sang venant du cœur"
+        correct: false
+      - label: "De l'urine venant des reins"
+        correct: false
+    explanation: "Dans le duodénum se déversent la bile (fabriquée par le foie) et le suc pancréatique (fabriqué par le pancréas), qui aident à digérer les aliments."
+
+  # --- Les sucs digestifs ---
+  - id: sci_dig_07
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "À quoi servent les sucs digestifs (salive, suc gastrique, bile...) ?"
+    choices:
+      - label: "À transporter l'oxygène dans le sang"
+        correct: false
+      - label: "À faire battre le cœur"
+        correct: false
+      - label: "À découper les aliments en très petits morceaux que le corps peut absorber"
+        correct: true
+      - label: "À refroidir le corps quand il fait chaud"
+        correct: false
+    explanation: "Les sucs digestifs transforment chimiquement les aliments en éléments très simples (les nutriments) que l'organisme peut ensuite absorber."
+
+  - id: sci_dig_08
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 3
+    question: "Associe chaque suc digestif à l'organe qui le produit."
+    gridColumns:
+      - "Glandes salivaires"
+      - "Estomac"
+      - "Foie"
+    gridRows:
+      - label: "La salive"
+        correctColumns: [0]
+      - label: "Le suc gastrique"
+        correctColumns: [1]
+      - label: "La bile"
+        correctColumns: [2]
+    explanation: "La salive est produite par les glandes salivaires (bouche), le suc gastrique par l'estomac, et la bile par le foie (puis stockée dans la vésicule biliaire)."
+
+  - id: sci_dig_09
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "La bile, qui aide à digérer les graisses, est produite par quel organe ?"
+    choices:
+      - label: "L'estomac"
+        correct: false
+      - label: "Les poumons"
+        correct: false
+      - label: "Le cœur"
+        correct: false
+      - label: "Le foie"
+        correct: true
+    explanation: "La bile est fabriquée par le foie, puis stockée dans la vésicule biliaire avant d'être déversée dans le duodénum pour digérer les graisses."
+
+  # --- Les problèmes de digestion ---
+  - id: sci_dig_10
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Parmi ces troubles, lequel est un problème de digestion ?"
+    choices:
+      - label: "La constipation"
+        correct: true
+      - label: "La bronchite"
+        correct: false
+      - label: "L'infarctus"
+        correct: false
+      - label: "La fracture"
+        correct: false
+    explanation: "La constipation (difficulté à évacuer les selles) est un trouble digestif. La bronchite touche la respiration, l'infarctus la circulation et la fracture les os."
+
+  - id: sci_dig_11
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Que peut-on faire pour limiter les problèmes de digestion ?"
+    choices:
+      - label: "Avaler très vite sans mâcher"
+        correct: false
+      - label: "Manger lentement, bien mâcher et avoir une alimentation équilibrée"
+        correct: true
+      - label: "Sauter tous les repas de la journée"
+        correct: false
+      - label: "Ne boire que des boissons sucrées"
+        correct: false
+    explanation: "Bien mâcher, manger lentement et avoir une alimentation équilibrée aident l'appareil digestif à bien fonctionner et évitent les troubles comme l'indigestion."
+
+  # ============================================
+  # SCIENCES — L'APPAREIL RESPIRATOIRE (format CEB)
+  # Trajet de l'air · inspiration/expiration · diaphragme
+  # ============================================
+
+  # --- Le trajet de l'air ---
+  - id: sci_resp_01
+    year: 2025
+    subject: sciences
+    type: ordering
+    points: 2
+    question: "Replace dans le bon ordre le trajet de l'air lorsqu'on respire."
+    choices:
+      - label: "Le nez"
+        correct: false
+      - label: "La trachée"
+        correct: false
+      - label: "Les bronches"
+        correct: false
+      - label: "Les alvéoles des poumons"
+        correct: false
+    correctOrder: [0, 1, 2, 3]
+    explanation: "L'air entre par le nez, descend dans la trachée, se sépare dans les deux bronches, puis arrive dans les alvéoles des poumons où se font les échanges gazeux."
+
+  - id: sci_resp_02
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel est le rôle du nez lorsque l'air y passe avant d'aller vers les poumons ?"
+    choices:
+      - label: "Il transforme l'air en sang"
+        correct: false
+      - label: "Il digère l'air comme un aliment"
+        correct: false
+      - label: "Il filtre, réchauffe et humidifie l'air"
+        correct: true
+      - label: "Il refroidit l'air avant les poumons"
+        correct: false
+    explanation: "Le nez prépare l'air avant qu'il atteigne les poumons : il le filtre (poussières), le réchauffe et l'humidifie."
+
+  # --- Les échanges gazeux : air inspiré / air expiré ---
+  - id: sci_resp_03
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel gaz, contenu dans l'air que l'on inspire, est utilisé par le corps ?"
+    choices:
+      - label: "Le gaz carbonique"
+        correct: false
+      - label: "L'azote"
+        correct: false
+      - label: "La vapeur d'eau"
+        correct: false
+      - label: "L'oxygène"
+        correct: true
+    explanation: "Lorsqu'on inspire, le corps prélève l'oxygène de l'air. C'est ce gaz qui passe dans le sang au niveau des alvéoles pulmonaires."
+
+  - id: sci_resp_04
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel gaz, rejeté par le corps, sort des poumons lorsqu'on expire ?"
+    choices:
+      - label: "Le gaz carbonique"
+        correct: true
+      - label: "L'oxygène pur"
+        correct: false
+      - label: "L'hydrogène"
+        correct: false
+      - label: "Le dioxygène uniquement"
+        correct: false
+    explanation: "Lorsqu'on expire, le corps rejette le gaz carbonique (CO₂), un déchet produit par l'organisme et évacué par les poumons."
+
+  # --- Inspiration et expiration / le diaphragme ---
+  - id: sci_resp_05
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Indique si chaque phénomène se produit lors de l'inspiration ou de l'expiration."
+    gridColumns:
+      - "Inspiration"
+      - "Expiration"
+    gridRows:
+      - label: "L'air entre dans les poumons"
+        correctColumns: [0]
+      - label: "L'air sort des poumons"
+        correctColumns: [1]
+      - label: "Le diaphragme se contracte et s'abaisse"
+        correctColumns: [0]
+      - label: "Le diaphragme se relâche et remonte"
+        correctColumns: [1]
+    explanation: "À l'inspiration, le diaphragme se contracte et s'abaisse, ce qui fait entrer l'air. À l'expiration, il se relâche et remonte, ce qui fait sortir l'air des poumons."
+
+  - id: sci_resp_06
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Qu'est-ce que le diaphragme ?"
+    choices:
+      - label: "Un os de la cage thoracique"
+        correct: false
+      - label: "Un muscle situé sous les poumons"
+        correct: true
+      - label: "Un organe de l'appareil digestif"
+        correct: false
+      - label: "Une partie du cœur"
+        correct: false
+    explanation: "Le diaphragme est un muscle large et plat situé sous les poumons, qui sépare le thorax de l'abdomen."
+
+  - id: sci_resp_07
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel est le rôle du diaphragme lors de la respiration ?"
+    choices:
+      - label: "Il transporte le sang dans tout le corps"
+        correct: false
+      - label: "Il digère les aliments avalés"
+        correct: false
+      - label: "En se contractant et en se relâchant, il fait entrer et sortir l'air des poumons"
+        correct: true
+      - label: "Il produit les sons de la voix"
+        correct: false
+    explanation: "Le diaphragme est le principal muscle de la respiration : sa contraction agrandit le thorax (inspiration) et son relâchement le réduit (expiration), faisant ainsi circuler l'air."
+
+  # ============================================
+  # SCIENCES — L'APPAREIL CIRCULATOIRE (format CEB)
+  # Fonction · cœur · sang · vaisseaux
+  # ============================================
+
+  - id: sci_circ_01
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "À quoi sert principalement l'appareil circulatoire ?"
+    choices:
+      - label: "À transformer les aliments en nutriments"
+        correct: false
+      - label: "À faire entrer l'air dans le corps"
+        correct: false
+      - label: "À soutenir le corps et permettre les mouvements"
+        correct: false
+      - label: "À transporter le sang dans tout le corps (oxygène, nutriments, déchets)"
+        correct: true
+    explanation: "L'appareil circulatoire fait circuler le sang dans tout l'organisme : il apporte l'oxygène et les nutriments aux organes et emporte les déchets."
+
+  - id: sci_circ_02
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel organe joue le rôle de pompe pour faire circuler le sang ?"
+    choices:
+      - label: "Le cœur"
+        correct: true
+      - label: "Le foie"
+        correct: false
+      - label: "Les poumons"
+        correct: false
+      - label: "L'estomac"
+        correct: false
+    explanation: "Le cœur est un muscle qui se contracte sans arrêt : il pousse le sang dans les vaisseaux pour le faire circuler dans tout le corps."
+
+  - id: sci_circ_03
+    year: 2025
+    subject: sciences
+    type: true_false
+    points: 1
+    question: "Le cœur est un muscle."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "Le cœur est un muscle creux : en se contractant et en se relâchant, il pompe le sang. Au repos, il bat environ 70 fois par minute chez l'adulte."
+
+  - id: sci_circ_04
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Associe chaque vaisseau sanguin à son rôle."
+    gridColumns:
+      - "Les artères"
+      - "Les veines"
+    gridRows:
+      - label: "Transportent le sang du cœur vers les organes"
+        correctColumns: [0]
+      - label: "Ramènent le sang des organes vers le cœur"
+        correctColumns: [1]
+    explanation: "Les artères partent du cœur et apportent le sang aux organes. Les veines font le chemin inverse et ramènent le sang vers le cœur."
+
+  - id: sci_circ_05
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Que transporte le sang, en plus des nutriments, pour faire fonctionner les organes ?"
+    choices:
+      - label: "De l'air liquide"
+        correct: false
+      - label: "L'oxygène (capté dans les poumons)"
+        correct: true
+      - label: "Du suc gastrique"
+        correct: false
+      - label: "De la salive"
+        correct: false
+    explanation: "Le sang se charge en oxygène dans les poumons, puis le distribue à tous les organes. Il transporte aussi les nutriments venus de la digestion."
+
+  # ============================================
+  # SCIENCES — LES CHAÎNES ALIMENTAIRES (format CEB)
+  # ============================================
+
+  - id: sci_chaine_01
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans une chaîne alimentaire, qui sont les producteurs (les êtres vivants qui fabriquent eux-mêmes leur matière) ?"
+    choices:
+      - label: "Les carnivores"
+        correct: false
+      - label: "Les herbivores"
+        correct: false
+      - label: "Les plantes vertes"
+        correct: true
+      - label: "Les champignons"
+        correct: false
+    explanation: "Les plantes vertes sont les producteurs : grâce à la lumière du soleil, elles fabriquent leur propre matière. Les animaux, eux, sont des consommateurs : ils doivent manger d'autres êtres vivants."
+
+  - id: sci_chaine_02
+    year: 2025
+    subject: sciences
+    type: ordering
+    points: 2
+    question: "Remets cette chaîne alimentaire dans le bon ordre (chaque flèche signifie « est mangé par »)."
+    choices:
+      - label: "L'herbe"
+        correct: false
+      - label: "La sauterelle"
+        correct: false
+      - label: "La grenouille"
+        correct: false
+      - label: "La couleuvre"
+        correct: false
+    correctOrder: [0, 1, 2, 3]
+    explanation: "L'herbe (producteur) est mangée par la sauterelle, mangée par la grenouille, mangée par la couleuvre. Une chaîne alimentaire commence toujours par un végétal."
+
+  - id: sci_chaine_03
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Dans une prairie, classe chaque être vivant comme producteur ou consommateur."
+    gridColumns:
+      - "Producteur"
+      - "Consommateur"
+    gridRows:
+      - label: "Le trèfle (une plante)"
+        correctColumns: [0]
+      - label: "Le lapin (qui mange l'herbe)"
+        correctColumns: [1]
+      - label: "Le renard (qui mange le lapin)"
+        correctColumns: [1]
+      - label: "Le pissenlit (une plante)"
+        correctColumns: [0]
+    explanation: "Les plantes (trèfle, pissenlit) sont des producteurs. Les animaux (lapin, renard) sont des consommateurs car ils se nourrissent d'autres êtres vivants."
+
+  - id: sci_chaine_04
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans la relation entre le renard et le lapin, lequel est le prédateur et lequel est la proie ?"
+    choices:
+      - label: "Le lapin est le prédateur, le renard est la proie"
+        correct: false
+      - label: "Les deux sont des prédateurs"
+        correct: false
+      - label: "Les deux sont des proies"
+        correct: false
+      - label: "Le renard est le prédateur, le lapin est la proie"
+        correct: true
+    explanation: "Le prédateur est celui qui chasse et mange : c'est le renard. La proie est celle qui est mangée : c'est le lapin."
+
+  - id: sci_chaine_05
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Dans la chaîne « herbe → lapin → renard », que risque-t-il de se passer si tous les lapins disparaissent ?"
+    choices:
+      - label: "Les renards manqueront de nourriture et l'herbe poussera davantage"
+        correct: true
+      - label: "Rien ne change dans la prairie"
+        correct: false
+      - label: "L'herbe disparaîtra immédiatement"
+        correct: false
+      - label: "Les renards mangeront de l'herbe à la place"
+        correct: false
+    explanation: "Si les lapins disparaissent, les renards (qui s'en nourrissent) manquent de nourriture, et l'herbe, qui n'est plus broutée, pousse davantage. Tous les maillons d'une chaîne sont liés."
+
+  # ============================================
+  # SCIENCES — LA CLASSIFICATION DES ANIMAUX (format CEB)
+  # ============================================
+
+  - id: sci_class_01
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Qu'est-ce qui distingue un animal vertébré d'un animal invertébré ?"
+    choices:
+      - label: "Le vertébré vit toujours dans l'eau"
+        correct: false
+      - label: "Le vertébré possède une colonne vertébrale (un squelette interne)"
+        correct: true
+      - label: "Le vertébré n'a jamais de pattes"
+        correct: false
+      - label: "Le vertébré est toujours plus grand"
+        correct: false
+    explanation: "Les vertébrés (poissons, amphibiens, reptiles, oiseaux, mammifères) possèdent une colonne vertébrale. Les invertébrés (insectes, vers, mollusques...) n'en ont pas."
+
+  - id: sci_class_02
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 3
+    question: "Classe chaque animal dans la bonne catégorie de vertébrés."
+    gridColumns:
+      - "Mammifère"
+      - "Oiseau"
+      - "Poisson"
+    gridRows:
+      - label: "La vache"
+        correctColumns: [0]
+      - label: "Le moineau"
+        correctColumns: [1]
+      - label: "La truite"
+        correctColumns: [2]
+      - label: "La chauve-souris"
+        correctColumns: [0]
+      - label: "Le manchot"
+        correctColumns: [1]
+    explanation: "La chauve-souris est un mammifère (elle allaite ses petits) même si elle vole. Le manchot est un oiseau (il a des plumes) même s'il ne vole pas. La truite est un poisson."
+
+  - id: sci_class_03
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quelle caractéristique permet de reconnaître un mammifère ?"
+    choices:
+      - label: "Il a toujours des plumes"
+        correct: false
+      - label: "Il pond toujours des œufs"
+        correct: false
+      - label: "Il allaite ses petits (les nourrit avec du lait)"
+        correct: true
+      - label: "Il respire toujours par des branchies"
+        correct: false
+    explanation: "Les mammifères allaitent leurs petits et ont des poils. Le plus souvent, ils sont vivipares (les petits naissent vivants)."
+
+  - id: sci_class_04
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Combien de pattes possède un insecte adulte ?"
+    choices:
+      - label: "8 pattes"
+        correct: false
+      - label: "4 pattes"
+        correct: false
+      - label: "2 pattes"
+        correct: false
+      - label: "6 pattes"
+        correct: true
+    explanation: "Un insecte adulte (mouche, fourmi, papillon...) possède 6 pattes et un corps en trois parties : tête, thorax et abdomen."
+
+  - id: sci_class_05
+    year: 2025
+    subject: sciences
+    type: true_false
+    points: 1
+    question: "L'araignée est un insecte."
+    choices:
+      - label: "Vrai"
+        correct: false
+      - label: "Faux"
+        correct: true
+    explanation: "L'araignée n'est pas un insecte : elle possède 8 pattes (et non 6) et fait partie des arachnides. C'est un invertébré, comme les insectes, mais d'un autre groupe."
+
+  # ============================================
+  # SCIENCES — LE MONDE VÉGÉTAL (format CEB)
+  # Parties de la plante · germination · pollinisation
+  # ============================================
+
+  - id: sci_veg_01
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 3
+    question: "Associe chaque partie de la plante à son rôle."
+    gridColumns:
+      - "Les racines"
+      - "La tige"
+      - "Les feuilles"
+    gridRows:
+      - label: "Puisent l'eau et les sels minéraux dans le sol"
+        correctColumns: [0]
+      - label: "Transporte la sève et soutient la plante"
+        correctColumns: [1]
+      - label: "Captent la lumière pour fabriquer la matière de la plante"
+        correctColumns: [2]
+    explanation: "Les racines absorbent l'eau et les sels minéraux et fixent la plante. La tige soutient la plante et transporte la sève. Les feuilles captent la lumière (photosynthèse)."
+
+  - id: sci_veg_02
+    year: 2025
+    subject: sciences
+    type: qcm_multiple
+    points: 2
+    question: "De quoi une graine a-t-elle besoin pour germer ? (Plusieurs réponses)"
+    choices:
+      - label: "De l'eau"
+        correct: true
+      - label: "De la chaleur"
+        correct: true
+      - label: "De l'air"
+        correct: true
+      - label: "De sucre"
+        correct: false
+    explanation: "Pour germer, une graine a besoin d'eau, de chaleur et d'air. La lumière n'est pas indispensable au tout début : la graine contient des réserves pour démarrer."
+
+  - id: sci_veg_03
+    year: 2025
+    subject: sciences
+    type: ordering
+    points: 2
+    question: "Remets dans l'ordre les étapes de la germination d'une graine."
+    choices:
+      - label: "La graine gonfle avec l'eau"
+        correct: false
+      - label: "Une racine sort de la graine et s'enfonce dans le sol"
+        correct: false
+      - label: "Une petite tige pousse vers le haut"
+        correct: false
+      - label: "Les premières feuilles apparaissent"
+        correct: false
+    correctOrder: [0, 1, 2, 3]
+    explanation: "La graine absorbe l'eau et gonfle, puis une racine apparaît et s'enfonce dans le sol, ensuite une tige monte vers la lumière, et enfin les premières feuilles se déploient."
+
+  - id: sci_veg_04
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel est le rôle des abeilles qui passent de fleur en fleur ?"
+    choices:
+      - label: "Elles transportent le pollen d'une fleur à l'autre (pollinisation)"
+        correct: true
+      - label: "Elles arrosent les fleurs"
+        correct: false
+      - label: "Elles coupent les tiges des fleurs"
+        correct: false
+      - label: "Elles donnent de la lumière aux fleurs"
+        correct: false
+    explanation: "En butinant, les abeilles transportent le pollen d'une fleur à une autre : c'est la pollinisation, qui permet à la plante de produire des graines et des fruits."
+
+  - id: sci_veg_05
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Après la pollinisation, en quoi la fleur se transforme-t-elle ?"
+    choices:
+      - label: "En racine"
+        correct: false
+      - label: "En fruit, qui contient les graines"
+        correct: true
+      - label: "En feuille"
+        correct: false
+      - label: "En caillou"
+        correct: false
+    explanation: "Une fois la fleur pollinisée, elle se transforme en fruit. Le fruit protège les graines, qui pourront à leur tour germer et donner de nouvelles plantes."
+
+  - id: sci_veg_06
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "De quoi une plante verte a-t-elle besoin pour fabriquer elle-même sa matière ?"
+    choices:
+      - label: "De viande"
+        correct: false
+      - label: "Uniquement d'obscurité"
+        correct: false
+      - label: "De lumière, d'eau et d'air"
+        correct: true
+      - label: "De sel et de sucre seulement"
+        correct: false
+    explanation: "Grâce à la lumière du soleil, à l'eau et à l'air, les feuilles d'une plante verte fabriquent sa propre matière. C'est pourquoi les plantes sont des producteurs."
+
+  # ============================================
+  # SCIENCES — L'ÉNERGIE : AIMANTS, FORCES, LUMIÈRE (format CEB)
+  # ============================================
+
+  # --- Les aimants ---
+  - id: sci_aim_01
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 3
+    question: "Indique si chaque objet est attiré ou non par un aimant."
+    gridColumns:
+      - "Attiré par l'aimant"
+      - "Non attiré"
+    gridRows:
+      - label: "Un trombone en fer"
+        correctColumns: [0]
+      - label: "Une gomme en plastique"
+        correctColumns: [1]
+      - label: "Un clou en acier"
+        correctColumns: [0]
+      - label: "Une cuillère en bois"
+        correctColumns: [1]
+      - label: "Une feuille de papier"
+        correctColumns: [1]
+    explanation: "Un aimant attire les objets en fer ou en acier. Il n'attire pas le plastique, le bois ni le papier."
+
+  - id: sci_aim_02
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Que se passe-t-il quand on approche deux pôles identiques (par exemple deux pôles Nord) de deux aimants ?"
+    choices:
+      - label: "Ils s'attirent"
+        correct: false
+      - label: "Ils ne se passe rien"
+        correct: false
+      - label: "Ils fondent"
+        correct: false
+      - label: "Ils se repoussent"
+        correct: true
+    explanation: "Deux pôles identiques (Nord-Nord ou Sud-Sud) se repoussent. Deux pôles différents (Nord-Sud) s'attirent."
+
+  # --- Les forces et les leviers ---
+  - id: sci_force_01
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "À quoi sert un levier (comme un pied-de-biche ou une brouette) ?"
+    choices:
+      - label: "À soulever ou déplacer une charge lourde plus facilement"
+        correct: true
+      - label: "À produire de l'électricité"
+        correct: false
+      - label: "À éclairer une pièce"
+        correct: false
+      - label: "À refroidir un objet"
+        correct: false
+    explanation: "Un levier, qui s'appuie sur un point d'appui (le pivot), permet de soulever une charge lourde en fournissant moins d'effort."
+
+  - id: sci_force_02
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Sur une balançoire à bascule, comment deux enfants de poids différents peuvent-ils s'équilibrer ?"
+    choices:
+      - label: "Le plus léger se rapproche du centre"
+        correct: false
+      - label: "Le plus lourd se rapproche du centre (du point d'appui)"
+        correct: true
+      - label: "Les deux se mettent tout au bout"
+        correct: false
+      - label: "C'est impossible de s'équilibrer"
+        correct: false
+    explanation: "La balançoire est un levier. Pour s'équilibrer, l'enfant le plus lourd doit se rapprocher du point d'appui, et le plus léger s'éloigner."
+
+  # --- La lumière et les ombres ---
+  - id: sci_lum_01
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Comment se forme une ombre ?"
+    choices:
+      - label: "Quand il fait très chaud"
+        correct: false
+      - label: "Quand un objet est transparent"
+        correct: false
+      - label: "Quand un objet opaque arrête la lumière"
+        correct: true
+      - label: "Quand il n'y a aucune lumière du tout"
+        correct: false
+    explanation: "Une ombre apparaît lorsqu'un objet opaque (qui ne laisse pas passer la lumière) se trouve entre la source de lumière et une surface."
+
+  - id: sci_lum_02
+    year: 2025
+    subject: sciences
+    type: grid
+    points: 2
+    question: "Classe chaque élément : produit-il sa propre lumière (source) ou est-il seulement éclairé ?"
+    gridColumns:
+      - "Source de lumière"
+      - "Objet éclairé"
+    gridRows:
+      - label: "Le Soleil"
+        correctColumns: [0]
+      - label: "Une lampe allumée"
+        correctColumns: [0]
+      - label: "La Lune"
+        correctColumns: [1]
+      - label: "Un miroir"
+        correctColumns: [1]
+    explanation: "Le Soleil et une lampe produisent leur propre lumière : ce sont des sources. La Lune et un miroir ne font que renvoyer la lumière qu'ils reçoivent : ce sont des objets éclairés."
+
+  - id: sci_lum_03
+    year: 2025
+    subject: sciences
+    type: true_false
+    points: 1
+    question: "La Lune produit sa propre lumière."
+    choices:
+      - label: "Vrai"
+        correct: false
+      - label: "Faux"
+        correct: true
+    explanation: "La Lune ne produit pas de lumière : elle renvoie vers la Terre la lumière qu'elle reçoit du Soleil."
+
+  # ============================================
+  # SCIENCES — LA TERRE ET L'ESPACE (format CEB)
+  # Jour/nuit · saisons · Terre · Lune
+  # ============================================
+
+  - id: sci_terre_01
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Pourquoi y a-t-il une alternance du jour et de la nuit ?"
+    choices:
+      - label: "Parce que le Soleil s'éteint la nuit"
+        correct: false
+      - label: "Parce que la Lune cache le Soleil chaque nuit"
+        correct: false
+      - label: "Parce que la Terre s'arrête de tourner"
+        correct: false
+      - label: "Parce que la Terre tourne sur elle-même"
+        correct: true
+    explanation: "La Terre tourne sur elle-même (rotation). La face tournée vers le Soleil vit le jour, l'autre face vit la nuit."
+
+  - id: sci_terre_02
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "En combien de temps la Terre fait-elle un tour complet sur elle-même ?"
+    choices:
+      - label: "En 24 heures (un jour)"
+        correct: true
+      - label: "En une heure"
+        correct: false
+      - label: "En un mois"
+        correct: false
+      - label: "En un an"
+        correct: false
+    explanation: "La Terre tourne sur elle-même en 24 heures : c'est ce qui donne un jour et une nuit."
+
+  - id: sci_terre_03
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "En combien de temps la Terre fait-elle le tour du Soleil ?"
+    choices:
+      - label: "En 24 heures"
+        correct: false
+      - label: "En un an (environ 365 jours)"
+        correct: true
+      - label: "En une semaine"
+        correct: false
+      - label: "En un mois"
+        correct: false
+    explanation: "La Terre tourne autour du Soleil en un an (365 jours). Ce mouvement, avec l'inclinaison de la Terre, explique les saisons."
+
+  - id: sci_terre_04
+    year: 2025
+    subject: sciences
+    type: ordering
+    points: 2
+    question: "Remets les saisons dans l'ordre de l'année, en commençant par le printemps."
+    choices:
+      - label: "Le printemps"
+        correct: false
+      - label: "L'été"
+        correct: false
+      - label: "L'automne"
+        correct: false
+      - label: "L'hiver"
+        correct: false
+    correctOrder: [0, 1, 2, 3]
+    explanation: "Les saisons se succèdent dans cet ordre : printemps, été, automne, hiver, puis le cycle recommence."
+
+  - id: sci_terre_05
+    year: 2025
+    subject: sciences
+    type: qcm_single
+    points: 1
+    question: "Quel astre tourne autour de la Terre et est son satellite naturel ?"
+    choices:
+      - label: "Le Soleil"
+        correct: false
+      - label: "Mars"
+        correct: false
+      - label: "La Lune"
+        correct: true
+      - label: "Le Soleil et la Lune ensemble"
+        correct: false
+    explanation: "La Lune est le satellite naturel de la Terre : elle tourne autour d'elle. Le Soleil, lui, est une étoile autour de laquelle la Terre tourne."

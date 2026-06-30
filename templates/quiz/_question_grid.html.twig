@@ -1,0 +1,50 @@
+<div class="overflow-x-auto">
+    <table class="w-full text-sm">
+        <thead>
+            <tr>
+                <th class="text-left p-3 text-white/60"></th>
+                {% for col in question.gridColumns %}
+                    <th class="text-center p-3 text-white/80 font-semibold">{{ col }}</th>
+                {% endfor %}
+            </tr>
+        </thead>
+        <tbody>
+            {% for rowIdx, row in question.gridRows %}
+            <tr class="border-t border-white/10">
+                <td class="p-3 font-medium">{{ row.label }}</td>
+                {% for colIdx, col in question.gridColumns %}
+                    <td class="text-center p-3">
+                        {% set isSelected = answer.gridSelections[rowIdx] is defined and colIdx in answer.gridSelections[rowIdx] %}
+                        {% set isCorrectCol = colIdx in row.correctColumns %}
+                        <label class="inline-flex cursor-pointer {{ feedback is not null ? 'pointer-events-none' : '' }}">
+                            <input type="{{ question.gridMultiple ? 'checkbox' : 'radio' }}"
+                                   {% if not question.gridMultiple %}name="grid[{{ rowIdx }}]"{% endif %}
+                                   data-row="{{ rowIdx }}" value="{{ colIdx }}"
+                                   class="peer hidden"
+                                   {{ isSelected ? 'checked' : '' }}>
+                            <span class="w-8 h-8 rounded-full border-2 flex items-center justify-center transition-all
+                                {% if feedback is not null %}
+                                    {% if isCorrectCol %}
+                                        border-ceb-success bg-ceb-success/30 text-ceb-success-light
+                                    {% elseif isSelected and not isCorrectCol %}
+                                        border-ceb-danger bg-ceb-danger/30 text-ceb-danger-light
+                                    {% else %}
+                                        border-white/20
+                                    {% endif %}
+                                {% else %}
+                                    border-white/30 hover:border-white/50
+                                    peer-checked:border-ceb-primary peer-checked:bg-ceb-primary/30
+                                {% endif %}
+                            ">
+                                {% if feedback is not null and isCorrectCol %}✓
+                                {% elseif feedback is not null and isSelected and not isCorrectCol %}✗
+                                {% endif %}
+                            </span>
+                        </label>
+                    </td>
+                {% endfor %}
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+</div>

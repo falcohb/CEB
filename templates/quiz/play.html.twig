@@ -1,0 +1,11 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Quiz{% endblock %}
+
+{% block body %}
+<div data-controller="modal">
+    {{ component('QuizPlay') }}
+
+    {% include '_partials/_modal.html.twig' %}
+</div>
+{% endblock %}

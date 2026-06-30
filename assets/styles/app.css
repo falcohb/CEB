@@ -1,3 +1,426 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;500;600;700&family=Exo+2:wght@300;400;500;600;700&family=Share+Tech+Mono&display=swap');
+/* noinspection CssUnknownTarget */
+@import "tailwindcss";
+
+@theme {
+    --color-ceb-primary: #4f7cff;
+    --color-ceb-primary-light: #6b93ff;
+    --color-ceb-primary-dark: #3a5fd6;
+    --color-ceb-secondary: #a855f7;
+    --color-ceb-secondary-light: #c084fc;
+    --color-ceb-secondary-dark: #9333ea;
+    --color-ceb-success: #00ff88;
+    --color-ceb-success-light: #33ffaa;
+    --color-ceb-success-dark: #00cc6a;
+    --color-ceb-danger: #ff3b3b;
+    --color-ceb-danger-light: #ff6b6b;
+    --color-ceb-danger-dark: #cc2f2f;
+    --color-ceb-gold: #ffaa00;
+    --color-ceb-dark: #0a0e1a;
+    --color-ceb-darker: #060810;
+    --color-ceb-cyan: #00d4ff;
+    --color-ceb-cyber: #00ff88;
+
+    --font-sans: 'Exo 2', system-ui, sans-serif;
+    --font-heading: 'Chakra Petch', system-ui, sans-serif;
+    --font-mono: 'Share Tech Mono', ui-monospace, monospace;
+}
+
+/* ═══════════════════════════════════════════
+   TACTICAL GRID BACKGROUND
+   ═══════════════════════════════════════════ */
+
 body {
-    background-color: skyblue;
+    background-color: var(--color-ceb-darker);
+    background-image:
+        radial-gradient(ellipse at 50% 0%, rgba(0, 212, 255, 0.04) 0%, transparent 50%),
+        repeating-linear-gradient(0deg, transparent, transparent 39px, rgba(0, 212, 255, 0.025) 39px, rgba(0, 212, 255, 0.025) 40px),
+        repeating-linear-gradient(90deg, transparent, transparent 39px, rgba(0, 212, 255, 0.025) 39px, rgba(0, 212, 255, 0.025) 40px);
+    background-attachment: fixed;
+}
+
+/* Subtle scan lines — use a real element, not body::after (breaks body scroll) */
+.scan-lines {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    background: repeating-linear-gradient(
+        0deg,
+        transparent,
+        transparent 3px,
+        rgba(0, 0, 0, 0.02) 3px,
+        rgba(0, 0, 0, 0.02) 4px
+    );
+    z-index: 9999;
+}
+
+/* ═══════════════════════════════════════════
+   TACTICAL CARD SYSTEM
+   ═══════════════════════════════════════════ */
+
+.tac-card {
+    position: relative;
+    background: linear-gradient(135deg, rgba(8, 16, 32, 0.9), rgba(6, 10, 24, 0.95));
+    border: 1px solid rgba(0, 212, 255, 0.08);
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.tac-card:hover {
+    border-color: rgba(0, 212, 255, 0.2);
+}
+
+/* Corner bracket decorations */
+.tac-corners {
+    position: relative;
+}
+
+.tac-corners::before,
+.tac-corners::after {
+    content: '';
+    position: absolute;
+    width: 14px;
+    height: 14px;
+    pointer-events: none;
+    z-index: 2;
+}
+
+.tac-corners::before {
+    top: -1px;
+    left: -1px;
+    border-top: 2px solid var(--color-ceb-cyan);
+    border-left: 2px solid var(--color-ceb-cyan);
+}
+
+.tac-corners::after {
+    bottom: -1px;
+    right: -1px;
+    border-bottom: 2px solid var(--color-ceb-cyan);
+    border-right: 2px solid var(--color-ceb-cyan);
+}
+
+/* Gold accent corners */
+.tac-corners-gold::before {
+    border-top-color: var(--color-ceb-gold);
+    border-left-color: var(--color-ceb-gold);
+}
+
+.tac-corners-gold::after {
+    border-bottom-color: var(--color-ceb-gold);
+    border-right-color: var(--color-ceb-gold);
+}
+
+/* Green accent corners */
+.tac-corners-green::before {
+    border-top-color: var(--color-ceb-cyber);
+    border-left-color: var(--color-ceb-cyber);
+}
+
+.tac-corners-green::after {
+    border-bottom-color: var(--color-ceb-cyber);
+    border-right-color: var(--color-ceb-cyber);
+}
+
+/* ═══════════════════════════════════════════
+   TACTICAL BUTTONS
+   ═══════════════════════════════════════════ */
+
+.tac-btn {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.75rem 2.5rem;
+    background: transparent;
+    border: 1px solid var(--color-ceb-cyan);
+    color: var(--color-ceb-cyan);
+    font-family: var(--font-heading);
+    font-size: 0.9375rem;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: all 0.25s;
+}
+
+.tac-btn:hover {
+    background: rgba(0, 212, 255, 0.08);
+    box-shadow: 0 0 25px rgba(0, 212, 255, 0.15), inset 0 0 25px rgba(0, 212, 255, 0.03);
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5);
+}
+
+.tac-btn-gold {
+    border-color: var(--color-ceb-gold);
+    color: var(--color-ceb-gold);
+}
+
+.tac-btn-gold:hover {
+    background: rgba(255, 170, 0, 0.08);
+    box-shadow: 0 0 25px rgba(255, 170, 0, 0.15), inset 0 0 25px rgba(255, 170, 0, 0.03);
+    text-shadow: 0 0 10px rgba(255, 170, 0, 0.5);
+}
+
+.tac-btn-filled {
+    background: rgba(0, 212, 255, 0.1);
+    border-color: var(--color-ceb-cyan);
+    color: white;
+}
+
+.tac-btn-filled:hover {
+    background: rgba(0, 212, 255, 0.2);
+    box-shadow: 0 0 30px rgba(0, 212, 255, 0.2);
+}
+
+/* ═══════════════════════════════════════════
+   NAV LINK
+   ═══════════════════════════════════════════ */
+
+.nav-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    padding: 0 1.25rem;
+    height: 56px;
+    font-family: var(--font-heading);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.35);
+    transition: color 0.2s;
+}
+
+.nav-link:hover {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.nav-link-active {
+    color: var(--color-ceb-cyan);
+}
+
+.nav-link-active::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 1.25rem;
+    right: 1.25rem;
+    height: 2px;
+    background: var(--color-ceb-cyan);
+    box-shadow: 0 0 8px rgba(0, 212, 255, 0.5);
+}
+
+/* ═══════════════════════════════════════════
+   POWER GAUGE (XP BAR)
+   ═══════════════════════════════════════════ */
+
+.power-gauge {
+    position: relative;
+    height: 16px;
+    background: rgba(0, 10, 20, 0.8);
+    border: 1px solid rgba(0, 212, 255, 0.15);
+    overflow: hidden;
+}
+
+.power-gauge-ticks {
+    position: absolute;
+    inset: 0;
+    display: flex;
+}
+
+.power-gauge-ticks > div {
+    flex: 1;
+    border-right: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.power-gauge-ticks > div:last-child {
+    border-right: none;
+}
+
+.power-gauge-fill {
+    position: absolute;
+    inset: 2px;
+    right: auto;
+    background: linear-gradient(90deg, var(--color-ceb-cyan), var(--color-ceb-cyber));
+    animation: xp-fill 1.2s ease-out 0.3s both;
+}
+
+.power-gauge-fill::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background: white;
+    box-shadow: 0 0 8px rgba(0, 255, 136, 0.8), 0 0 20px rgba(0, 255, 136, 0.4);
+}
+
+/* ═══════════════════════════════════════════
+   MISSION SELECT (subject cards)
+   ═══════════════════════════════════════════ */
+
+.mission-card:has(input:checked) .mission-panel {
+    border-color: var(--color-ceb-cyan);
+    background: rgba(0, 212, 255, 0.06);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.1), inset 0 0 30px rgba(0, 212, 255, 0.02);
+}
+
+.mission-card:has(input:checked) .mission-label {
+    color: var(--color-ceb-cyan);
+}
+
+.mission-card:has(input:checked) .mission-indicator {
+    background: var(--color-ceb-cyan);
+    box-shadow: 0 0 6px rgba(0, 212, 255, 0.6);
+}
+
+/* ═══════════════════════════════════════════
+   ACHIEVEMENT / BADGE CARDS
+   ═══════════════════════════════════════════ */
+
+.achievement-unlocked {
+    position: relative;
+    background: linear-gradient(135deg, rgba(0, 212, 255, 0.04), rgba(0, 255, 136, 0.02));
+    border: 1px solid rgba(0, 212, 255, 0.12);
+    transition: all 0.3s;
+}
+
+.achievement-unlocked:hover {
+    border-color: rgba(0, 212, 255, 0.3);
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.08);
+    transform: translateY(-2px);
+}
+
+.achievement-locked {
+    background: rgba(6, 8, 16, 0.6);
+    border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+/* ═══════════════════════════════════════════
+   CHOICE SELECTION (quiz — pure CSS)
+   ═══════════════════════════════════════════ */
+
+.quiz-choice:has(input:checked) .choice-card {
+    background: rgba(0, 212, 255, 0.08);
+    border-color: var(--color-ceb-cyan);
+    box-shadow: 0 0 15px rgba(0, 212, 255, 0.1);
+    transform: scale(1.01);
+}
+
+.quiz-choice:has(input:checked) .choice-bullet {
+    border-color: var(--color-ceb-cyan);
+    background: rgba(0, 212, 255, 0.2);
+}
+
+/* ═══════════════════════════════════════════
+   GRID CELL SELECTION (pure CSS)
+   ═══════════════════════════════════════════ */
+
+.grid-cell:has(input:checked) .grid-bullet {
+    border-color: var(--color-ceb-cyan);
+    background: rgba(0, 212, 255, 0.2);
+}
+
+/* ═══════════════════════════════════════════
+   ANIMATIONS
+   ═══════════════════════════════════════════ */
+
+@keyframes xp-fill {
+    from { width: 0%; }
+}
+
+@keyframes bounce-in {
+    0% { transform: scale(0) rotate(-15deg); opacity: 0; }
+    60% { transform: scale(1.2) rotate(5deg); opacity: 1; }
+    100% { transform: scale(1) rotate(0); opacity: 1; }
+}
+
+.feedback-icon {
+    animation: bounce-in 0.5s ease-out;
+}
+
+@keyframes streak-pop {
+    0% { transform: scale(1.8); opacity: 0; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.streak-pop {
+    animation: streak-pop 0.4s ease-out;
+}
+
+@keyframes slide-glow {
+    0% { transform: translateY(30px); opacity: 0; }
+    50% { transform: translateY(0); opacity: 1; box-shadow: 0 0 30px rgba(255, 170, 0, 0.4); }
+    100% { transform: translateY(0); opacity: 1; box-shadow: none; }
+}
+
+.killstreak-msg {
+    animation: slide-glow 1s ease-out;
+}
+
+@keyframes pulse-glow {
+    0%, 100% { box-shadow: 0 0 5px rgba(0, 212, 255, 0.3); }
+    50% { box-shadow: 0 0 15px rgba(0, 212, 255, 0.5); }
+}
+
+.pulse-glow {
+    animation: pulse-glow 2s ease-in-out infinite;
+}
+
+@keyframes flicker {
+    0%, 100% { opacity: 1; }
+    92% { opacity: 1; }
+    93% { opacity: 0.8; }
+    94% { opacity: 1; }
+    96% { opacity: 0.9; }
+    97% { opacity: 1; }
+}
+
+.hud-flicker {
+    animation: flicker 4s ease-in-out infinite;
+}
+
+/* ═══════════════════════════════════════════
+   DRAG & DROP
+   ═══════════════════════════════════════════ */
+
+.sortable-chosen {
+    transform: scale(1.03);
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.3);
+    border-color: var(--color-ceb-cyan) !important;
+    z-index: 10;
+}
+
+.sortable-ghost {
+    opacity: 0.3;
+}
+
+.sortable-drag {
+    opacity: 0.9;
+}
+
+/* ═══════════════════════════════════════════
+   UTILITY OVERRIDES
+   ═══════════════════════════════════════════ */
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--color-ceb-darker);
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(0, 212, 255, 0.2);
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 212, 255, 0.4);
+}
+
+/* Selection color */
+::selection {
+    background: rgba(0, 212, 255, 0.3);
+    color: white;
 }

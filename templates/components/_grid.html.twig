@@ -1,0 +1,58 @@
+<div data-controller="grid" class="{{ showFeedback ? 'pointer-events-none' : '' }}">
+    <input type="hidden" data-model="on(change)|norender|gridData" data-grid-target="output" value="{{ gridData }}">
+
+    <div class="overflow-x-auto">
+        <table class="w-full text-sm">
+            <thead>
+                <tr>
+                    <th class="text-left p-3 font-heading text-[13px] uppercase tracking-[0.15em] text-white/30"></th>
+                    {% for col in question.gridColumns %}
+                        <th class="text-center p-3 font-heading text-sm uppercase tracking-[0.1em] text-white/60">{{ col }}</th>
+                    {% endfor %}
+                </tr>
+            </thead>
+            <tbody>
+                {% set parsedGrid = this.parsedGrid %}
+                {% for rowIdx, row in question.gridRows %}
+                <tr class="border-t border-white/5">
+                    <td class="p-3 text-base">{{ row.label }}</td>
+                    {% for colIdx, col in question.gridColumns %}
+                        {% set isSelected = parsedGrid[rowIdx] is defined and colIdx in parsedGrid[rowIdx] %}
+                        {% set isCorrectCol = colIdx in row.correctColumns %}
+                        <td class="text-center p-3">
+                            <label class="grid-cell inline-flex cursor-pointer">
+                                <input type="{{ question.gridMultiple ? 'checkbox' : 'radio' }}"
+                                       {% if not question.gridMultiple %}name="grid_row_{{ rowIdx }}"{% endif %}
+                                       data-row="{{ rowIdx }}"
+                                       value="{{ colIdx }}"
+                                       data-action="change->grid#update"
+                                       class="hidden"
+                                       {{ isSelected ? 'checked' : '' }}>
+                                <span class="grid-bullet w-7 h-7 rotate-45 border flex items-center justify-center transition-all
+                                    {% if showFeedback %}
+                                        {% if isCorrectCol %}
+                                            border-ceb-cyber bg-ceb-cyber/20
+                                        {% elseif isSelected and not isCorrectCol %}
+                                            border-ceb-danger bg-ceb-danger/20
+                                        {% else %}
+                                            border-white/10
+                                        {% endif %}
+                                    {% else %}
+                                        border-white/20 hover:border-ceb-cyan/40
+                                    {% endif %}
+                                ">
+                                    <span class="-rotate-45 text-[13px]">
+                                    {% if showFeedback and isCorrectCol %}✓
+                                    {% elseif showFeedback and isSelected and not isCorrectCol %}✗
+                                    {% endif %}
+                                    </span>
+                                </span>
+                            </label>
+                        </td>
+                    {% endfor %}
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</div>

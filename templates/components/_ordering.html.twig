@@ -1,0 +1,63 @@
+<div data-controller="drag-drop" class="{{ showFeedback ? 'pointer-events-none' : '' }}">
+    <input type="hidden" data-model="on(change)|norender|orderingData" data-drag-drop-target="input" value="{{ orderingData }}">
+
+    {% set indices = orderingData ? orderingData|split(',') : range(0, question.choices|length - 1) %}
+
+    <ul data-drag-drop-target="list" class="space-y-2">
+        {% for rawIdx in indices %}
+            {% set i = rawIdx + 0 %}
+            <li id="ordering-item-{{ i }}"
+                data-index="{{ i }}"
+                class="flex items-center gap-3 p-4 border transition-all
+                    {% if showFeedback %}
+                        {% if question.correctOrder[loop.index0] is defined and question.correctOrder[loop.index0] == i %}
+                            bg-ceb-cyber/10 border-ceb-cyber/30
+                        {% else %}
+                            bg-ceb-danger/10 border-ceb-danger/30
+                        {% endif %}
+                    {% else %}
+                        bg-white/[0.02] border-white/5 hover:bg-ceb-cyan/5 hover:border-ceb-cyan/15 cursor-grab active:cursor-grabbing
+                    {% endif %}
+                ">
+                <span class="w-7 h-7 rotate-45 border flex items-center justify-center text-[13px] font-bold shrink-0
+                    {% if showFeedback %}
+                        {% if question.correctOrder[loop.index0] is defined and question.correctOrder[loop.index0] == i %}
+                            border-ceb-cyber bg-ceb-cyber/20
+                        {% else %}
+                            border-ceb-danger bg-ceb-danger/20
+                        {% endif %}
+                    {% else %}
+                        border-white/20 bg-white/5
+                    {% endif %}
+                ">
+                    <span class="-rotate-45">
+                    {% if showFeedback %}
+                        {% if question.correctOrder[loop.index0] is defined and question.correctOrder[loop.index0] == i %}
+                            <span class="text-ceb-cyber">✓</span>
+                        {% else %}
+                            <span class="text-ceb-danger">✗</span>
+                        {% endif %}
+                    {% else %}
+                        <span class="text-white/30">⠿</span>
+                    {% endif %}
+                    </span>
+                </span>
+                <span class="text-base flex-1">{{ question.choices[i].label }}</span>
+                {% if not showFeedback %}
+                    <span class="text-white/15 text-[13px] font-mono uppercase">glisser</span>
+                {% endif %}
+            </li>
+        {% endfor %}
+    </ul>
+
+    {% if showFeedback %}
+        <div class="mt-4 p-3 border border-white/5 bg-white/[0.02]">
+            <p class="text-sm text-white/40 font-mono">
+                <strong class="text-white/60 font-heading text-[13px] uppercase tracking-wider">Ordre correct :</strong>
+                {% for idx in question.correctOrder %}
+                    {{ loop.index }}. {{ question.choices[idx].label }}{{ not loop.last ? ' → ' : '' }}
+                {% endfor %}
+            </p>
+        </div>
+    {% endif %}
+</div>

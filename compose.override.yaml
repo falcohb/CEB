@@ -1,18 +1,23 @@
-
 services:
-###> doctrine/doctrine-bundle ###
+  ###> doctrine/doctrine-bundle ###
   database:
     ports:
-      - "5432"
-###< doctrine/doctrine-bundle ###
+      - "6033:3306"
+    healthcheck:
+      test: [ "CMD", "mysqladmin" ,"ping", "-h", "localhost" ]
+      timeout: 20s
+      retries: 10
+    volumes:
+      - ./docker/db/data:/var/lib/mysql:rw
+  ###< doctrine/doctrine-bundle ###
 
-###> symfony/mailer ###
-  mailer:
-    image: axllent/mailpit
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
     ports:
-      - "1025"
-      - "8025"
+      - "80"
+    depends_on:
+      - database
     environment:
-      MP_SMTP_AUTH_ACCEPT_ANY: 1
-      MP_SMTP_AUTH_ALLOW_INSECURE: 1
-###< symfony/mailer ###
+      PMA_HOST: database
+      PMA_USER: root
+      UPLOAD_LIMIT: 500M

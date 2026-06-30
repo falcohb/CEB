@@ -1,0 +1,119 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Profil{% endblock %}
+
+{% block body %}
+{# Player header #}
+<div class="mb-10" data-controller="dashboard">
+    <div class="flex items-center gap-3 mb-1">
+        <div data-dashboard-target="bullet" class="w-1.5 h-1.5 bg-ceb-cyan shadow-[0_0_6px_rgba(0,212,255,0.6)] rotate-45"></div>
+        <span class="font-mono text-[13px] uppercase text-ceb-cyan/60 tracking-[0.2em]">Dossier opérateur</span>
+    </div>
+    <h1 class="font-heading text-3xl font-bold uppercase tracking-[0.08em]">{{ player.name }}</h1>
+    <p data-dashboard-target="typewriter" class="text-ceb-gold font-heading text-base uppercase tracking-[0.15em] mt-1">{{ player.levelTitle }} — Niveau {{ player.level }}</p>
+</div>
+
+{# XP Bar #}
+<div class="tac-card tac-corners p-5 mb-8">
+    {% include '_partials/_xp_bar.html.twig' with {player: player, xpProgress: xpProgress} %}
+</div>
+
+{# Stats HUD #}
+<div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
+    <div class="tac-card p-4 text-center">
+        <div class="font-mono text-3xl font-bold text-ceb-gold">{{ player.totalXp }}</div>
+        <div class="font-heading text-[13px] uppercase tracking-[0.2em] text-white/50 mt-1">XP Total</div>
+    </div>
+    <div class="tac-card p-4 text-center">
+        <div class="font-mono text-3xl font-bold text-ceb-cyber">{{ player.bestStreak }}</div>
+        <div class="font-heading text-[13px] uppercase tracking-[0.2em] text-white/50 mt-1">Meilleur streak</div>
+    </div>
+    <div class="tac-card p-4 text-center">
+        <div class="font-mono text-3xl font-bold text-ceb-secondary-light">{{ player.totalSessions }}</div>
+        <div class="font-heading text-[13px] uppercase tracking-[0.2em] text-white/50 mt-1">Sessions</div>
+    </div>
+    <div class="tac-card p-4 text-center">
+        <div class="font-mono text-3xl font-bold text-ceb-cyan">{{ player.currentStreak }}</div>
+        <div class="font-heading text-[13px] uppercase tracking-[0.2em] text-white/50 mt-1">Streak actuel</div>
+    </div>
+</div>
+
+{# Subject stats #}
+<div class="mb-8">
+    <div class="flex items-center gap-3 mb-4">
+        <div class="h-px flex-1 bg-gradient-to-r from-ceb-cyan/20 to-transparent"></div>
+        <h2 class="font-heading text-sm uppercase tracking-[0.2em] text-ceb-cyan">Intel par matière</h2>
+        <div class="h-px flex-1 bg-gradient-to-l from-ceb-cyan/20 to-transparent"></div>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+        {% for subject, stats in subjectStats %}
+        <div class="tac-card p-4">
+            <div class="flex items-center justify-between mb-3">
+                <span class="font-heading text-sm uppercase tracking-[0.1em]">{{ stats.icon }} {{ stats.label }}</span>
+                <span class="font-mono text-base font-bold {{ stats.percentage >= 90 ? 'text-ceb-cyber' : (stats.percentage >= 60 ? 'text-ceb-gold' : 'text-white/40') }}">
+                    {{ stats.percentage }}%
+                </span>
+            </div>
+            <div class="power-gauge" style="height: 10px">
+                <div class="power-gauge-fill" style="width: {{ stats.percentage }}%;
+                    background: {{ stats.percentage >= 90 ? 'linear-gradient(90deg, var(--color-ceb-cyber), var(--color-ceb-success))' : (stats.percentage >= 60 ? 'linear-gradient(90deg, var(--color-ceb-gold), #ffcc44)' : 'linear-gradient(90deg, var(--color-ceb-cyan), var(--color-ceb-primary))') }}">
+                </div>
+            </div>
+            <p class="text-sm text-white/40 mt-2 font-mono">{{ stats.correct }}/{{ stats.total }} réponses correctes</p>
+        </div>
+        {% endfor %}
+    </div>
+</div>
+
+{# Badges #}
+<div class="mb-8">
+    <div class="flex items-center gap-3 mb-4">
+        <div class="h-px flex-1 bg-gradient-to-r from-ceb-gold/20 to-transparent"></div>
+        <h2 class="font-heading text-sm uppercase tracking-[0.2em] text-ceb-gold">
+            Achievements ({{ unlockedBadges|length }}/{{ unlockedBadges|length + lockedBadges|length }})
+        </h2>
+        <div class="h-px flex-1 bg-gradient-to-l from-ceb-gold/20 to-transparent"></div>
+    </div>
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+        {% for badge in unlockedBadges %}
+            {% include '_partials/_badge_card.html.twig' with {badge: badge} %}
+        {% endfor %}
+        {% for badge in lockedBadges %}
+            {% include '_partials/_badge_card.html.twig' with {badge: badge} %}
+        {% endfor %}
+    </div>
+</div>
+
+{# Session history #}
+<div>
+    <div class="flex items-center gap-3 mb-4">
+        <div class="h-px flex-1 bg-gradient-to-r from-ceb-cyan/20 to-transparent"></div>
+        <h2 class="font-heading text-sm uppercase tracking-[0.2em] text-ceb-cyan">Journal de missions</h2>
+        <div class="h-px flex-1 bg-gradient-to-l from-ceb-cyan/20 to-transparent"></div>
+    </div>
+    {% if sessions is empty %}
+        <div class="tac-card p-8 text-center">
+            <p class="text-white/40 font-heading text-base uppercase tracking-[0.15em]">Aucune mission terminée</p>
+        </div>
+    {% else %}
+        <div class="space-y-2">
+            {% for session in sessions %}
+            <a href="{{ path('quiz_results', {id: session.id}) }}"
+               class="tac-card flex items-center justify-between p-4 group hover:border-ceb-cyan/20">
+                <div class="flex items-center gap-3">
+                    <div class="w-1 h-1 bg-ceb-cyan/40 rotate-45 group-hover:bg-ceb-cyan transition-colors"></div>
+                    <span class="font-heading text-sm uppercase tracking-[0.1em]">{{ session.subject }}</span>
+                    <span class="text-white/40 text-sm font-mono">{{ session.completedAt|date('d/m/Y H:i') }}</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span class="font-mono text-base font-bold {{ session.score >= 18 ? 'text-ceb-cyber' : (session.score >= 14 ? 'text-ceb-gold' : 'text-ceb-danger') }}">
+                        {{ session.score }}/{{ session.totalQuestions }}
+                    </span>
+                    <span class="font-mono text-sm text-ceb-gold">+{{ session.xpEarned }} XP</span>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+    {% endif %}
+</div>
+{% endblock %}

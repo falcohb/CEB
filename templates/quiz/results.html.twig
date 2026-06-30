@@ -1,0 +1,117 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Rapport de mission{% endblock %}
+
+{% block body %}
+<div data-controller="level-up" data-level-up-active-value="{{ levelUp and levelUp.leveledUp is defined and levelUp.leveledUp ? 'true' : 'false' }}"
+     {% if levelUp and levelUp.leveledUp is defined and levelUp.leveledUp %}
+     data-level-up-level-value="{{ levelUp.newLevel }}"
+     data-level-up-title-value="{{ levelUp.title }}"
+     data-level-up-message-value="{{ easterEggs.getLevelUpMessage(levelUp.newLevel) }}"
+     {% endif %}>
+
+    {# Score hero section #}
+    <div class="text-center mb-10">
+        <div class="flex items-center justify-center gap-3 mb-4">
+            <div class="w-1.5 h-1.5 bg-ceb-gold shadow-[0_0_6px_rgba(255,170,0,0.6)] rotate-45"></div>
+            <span class="font-mono text-sm uppercase text-ceb-gold/70 tracking-[0.2em]">Rapport de mission</span>
+            <div class="w-1.5 h-1.5 bg-ceb-gold shadow-[0_0_6px_rgba(255,170,0,0.6)] rotate-45"></div>
+        </div>
+
+        <div class="text-5xl mb-4 feedback-icon">
+            {% if session.score == session.totalQuestions %}
+                ☢️
+            {% elseif session.score >= 18 %}
+                🎯
+            {% elseif session.score >= 14 %}
+                ✅
+            {% elseif session.score >= 10 %}
+                💪
+            {% else %}
+                📡
+            {% endif %}
+        </div>
+
+        <h1 class="font-heading text-4xl font-bold uppercase tracking-[0.05em]">
+            <span class="font-mono {{ session.score >= 18 ? 'text-ceb-cyber' : (session.score >= 14 ? 'text-ceb-gold' : 'text-ceb-danger') }}">{{ session.score }}</span>
+            <span class="text-white/30">/</span>
+            <span class="font-mono text-white/50">{{ session.totalQuestions }}</span>
+        </h1>
+
+        <p class="font-heading text-base uppercase tracking-[0.15em] mt-2
+            {{ session.score == session.totalQuestions ? 'text-ceb-gold' : (session.score >= 18 ? 'text-ceb-cyber' : (session.score >= 14 ? 'text-ceb-gold/70' : 'text-white/40')) }}">
+            {% if session.score == session.totalQuestions %}
+                TACTICAL NUKE — MISSION PARFAITE
+            {% elseif session.score >= 18 %}
+                Mission accomplie — Excellent
+            {% elseif session.score >= 14 %}
+                Objectif atteint — Bien joué
+            {% elseif session.score >= 10 %}
+                Résultats acceptables — Continue
+            {% else %}
+                Retour au camp — Entraîne-toi
+            {% endif %}
+        </p>
+    </div>
+
+    {# Stats cards #}
+    <div class="grid grid-cols-3 gap-3 mb-8">
+        <div class="tac-card p-4 text-center">
+            <div class="font-mono text-3xl font-bold text-ceb-gold">+{{ session.xpEarned }}</div>
+            <div class="font-heading text-sm uppercase tracking-[0.2em] text-white/60 mt-1">XP gagné</div>
+        </div>
+        <div class="tac-card p-4 text-center">
+            <div class="font-mono text-3xl font-bold text-ceb-cyber">{{ session.bestStreakInSession }}</div>
+            <div class="font-heading text-sm uppercase tracking-[0.2em] text-white/60 mt-1">Meilleur streak</div>
+        </div>
+        <div class="tac-card p-4 text-center">
+            <div class="font-mono text-3xl font-bold text-ceb-cyan">{{ (session.score / session.totalQuestions * 100)|round }}%</div>
+            <div class="font-heading text-sm uppercase tracking-[0.2em] text-white/60 mt-1">Réussite</div>
+        </div>
+    </div>
+
+    {# XP Bar #}
+    <div class="tac-card tac-corners p-5 mb-8">
+        {% include '_partials/_xp_bar.html.twig' with {player: player, xpProgress: xpProgress} %}
+    </div>
+
+    {# Answers detail #}
+    <div class="mb-8">
+        <div class="flex items-center gap-3 mb-4">
+            <div class="h-px flex-1 bg-gradient-to-r from-ceb-cyan/20 to-transparent"></div>
+            <h2 class="font-heading text-sm uppercase tracking-[0.2em] text-ceb-cyan">Détail des réponses</h2>
+            <div class="h-px flex-1 bg-gradient-to-l from-ceb-cyan/20 to-transparent"></div>
+        </div>
+        <div class="space-y-1.5">
+            {% for answer in session.answers %}
+            <div class="tac-card flex items-center gap-3 p-3
+                {{ answer.correct ? 'border-ceb-cyber/15' : 'border-ceb-danger/15' }}">
+                <div class="w-1.5 h-1.5 rotate-45 shrink-0
+                    {{ answer.correct ? 'bg-ceb-cyber shadow-[0_0_4px_rgba(0,255,136,0.5)]' : 'bg-ceb-danger shadow-[0_0_4px_rgba(255,59,59,0.5)]' }}">
+                </div>
+                <span class="font-heading text-sm uppercase tracking-[0.1em] {{ answer.correct ? 'text-ceb-cyber/80' : 'text-ceb-danger/80' }}">
+                    Q{{ answer.stepNumber + 1 }}
+                </span>
+                <span class="text-base text-white/50 font-mono flex-1">{{ answer.subject }}</span>
+                {% if answer.explanation %}
+                    <span class="text-sm text-white/40 max-w-xs truncate hidden md:inline font-mono">{{ answer.explanation }}</span>
+                {% endif %}
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+
+    {# Actions #}
+    <div class="flex gap-4 justify-center">
+        <a href="{{ path('quiz_start') }}" class="tac-btn tac-btn-gold">
+            Nouvelle mission
+        </a>
+        <a href="{{ path('dashboard') }}" class="tac-btn">
+            Base d'opérations
+        </a>
+    </div>
+
+    {# Level up overlay target #}
+    <div data-level-up-target="overlay" class="hidden"></div>
+</div>
+{% endblock %}

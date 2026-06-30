@@ -1,0 +1,11 @@
+{# Expects: streak #}
+{% if streak > 0 %}
+<div class="inline-flex items-center gap-1 px-3 py-1 rounded-full text-sm font-bold
+    {{ streak >= 10 ? 'bg-ceb-danger/30 text-ceb-danger-light animate-pulse' : (streak >= 5 ? 'bg-ceb-gold/30 text-ceb-gold' : 'bg-ceb-success/30 text-ceb-success-light') }}"
+     data-controller="streak"
+     data-streak-count-value="{{ streak }}">
+    <span>🔥</span>
+    <span data-streak-target="count">{{ streak }}</span>
+    <span class="text-[13px]">combo</span>
+</div>
+{% endif %}

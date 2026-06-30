@@ -1,0 +1,32 @@
+{# Expects: badge #}
+{% if badge.unlocked %}
+<div class="achievement-unlocked p-4 text-center group">
+    <div class="text-3xl mb-2">{{ badge.icon }}</div>
+    <h4 class="font-heading text-sm uppercase tracking-[0.15em] text-white font-semibold">
+        {{ badge.name }}
+    </h4>
+    <p class="text-sm mt-1 text-white/60 leading-relaxed">
+        {{ badge.description }}
+    </p>
+    {% if badge.easterEgg %}
+        <p class="text-sm mt-2 text-ceb-gold font-mono italic">
+            "{{ badge.easterEgg }}"
+        </p>
+    {% endif %}
+    {% if badge.unlockedAt %}
+        <p class="text-[13px] mt-1.5 text-white/30 font-mono">
+            {{ badge.unlockedAt|date('d/m/Y') }}
+        </p>
+    {% endif %}
+</div>
+{% else %}
+<div class="achievement-locked p-4 text-center">
+    <div class="text-2xl mb-2 opacity-15">🔒</div>
+    <h4 class="font-heading text-sm uppercase tracking-[0.15em] text-white/20 font-semibold">
+        {{ badge.name }}
+    </h4>
+    <p class="text-sm mt-1 text-white/15 leading-relaxed">
+        {{ badge.description }}
+    </p>
+</div>
+{% endif %}

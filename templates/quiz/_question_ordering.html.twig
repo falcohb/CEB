@@ -1,0 +1,36 @@
+<div data-controller="drag-drop" class="{{ feedback is not null ? 'pointer-events-none' : '' }}">
+    <input type="hidden" name="ordering" data-drag-drop-target="input"
+           value="{{ answer.orderingSequence ? answer.orderingSequence|join(',') : '' }}">
+
+    <ul data-drag-drop-target="list" class="space-y-3">
+        {% for i, choice in question.choices %}
+            <li data-index="{{ i }}"
+                class="flex items-center gap-3 p-4 rounded-xl border transition-all cursor-grab active:cursor-grabbing
+                    {% if feedback is not null %}
+                        {% set correctPos = question.correctOrder[loop.index0] is defined ? question.correctOrder[loop.index0] : -1 %}
+                        {% if correctPos == i %}
+                            bg-ceb-success/20 border-ceb-success
+                        {% else %}
+                            bg-ceb-danger/20 border-ceb-danger
+                        {% endif %}
+                    {% else %}
+                        bg-white/5 border-white/10 hover:bg-white/10
+                    {% endif %}
+                ">
+                <span class="w-8 h-8 rounded-lg bg-white/10 flex items-center justify-center text-sm font-bold shrink-0 drag-handle">
+                    ⠿
+                </span>
+                <span class="text-base">{{ choice.label }}</span>
+            </li>
+        {% endfor %}
+    </ul>
+
+    {% if feedback is not null %}
+        <div class="mt-4 p-3 bg-white/5 rounded-lg text-sm text-white/60">
+            <strong>Ordre correct :</strong>
+            {% for idx in question.correctOrder %}
+                {{ loop.index }}. {{ question.choices[idx].label }}{{ not loop.last ? ' → ' : '' }}
+            {% endfor %}
+        </div>
+    {% endif %}
+</div>

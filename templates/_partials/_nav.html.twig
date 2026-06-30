@@ -1,0 +1,30 @@
+<nav class="relative z-50 border-b border-ceb-cyan/10">
+    <div class="absolute inset-0 bg-ceb-dark/90 backdrop-blur-md"></div>
+    <div class="absolute bottom-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-ceb-cyan/25 to-transparent"></div>
+
+    <div class="relative mx-auto px-6 max-w-6xl">
+        <div class="flex items-center justify-between h-14">
+            <a href="{{ path('dashboard') }}" class="flex items-center gap-3 group">
+                <div class="w-2 h-2 bg-ceb-cyan shadow-[0_0_6px_rgba(0,212,255,0.6)] rotate-45"></div>
+                <span class="font-heading font-bold text-[13px] uppercase tracking-[0.25em] text-white/90 group-hover:text-ceb-cyan transition-colors">
+                    CEB Tactical Ops
+                </span>
+            </a>
+
+            <div class="flex items-center">
+                <a href="{{ path('dashboard') }}"
+                   class="nav-link {{ app.request.attributes.get('_route') == 'dashboard' ? 'nav-link-active' : '' }}">
+                    Accueil
+                </a>
+                <a href="{{ path('quiz_start') }}"
+                   class="nav-link {{ app.request.attributes.get('_route') starts with 'quiz' ? 'nav-link-active' : '' }}">
+                    Quiz
+                </a>
+                <a href="{{ path('profile') }}"
+                   class="nav-link {{ app.request.attributes.get('_route') == 'profile' ? 'nav-link-active' : '' }}">
+                    Profil
+                </a>
+            </div>
+        </div>
+    </div>
+</nav>

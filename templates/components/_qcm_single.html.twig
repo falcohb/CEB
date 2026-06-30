@@ -1,0 +1,46 @@
+<div class="space-y-2">
+    {% for i, choice in question.choices %}
+    <label class="quiz-choice block cursor-pointer {{ showFeedback ? 'pointer-events-none' : '' }}">
+        <input type="radio"
+               name="single_choice"
+               data-model="on(change)|norender|selectedChoice"
+               value="{{ i }}"
+               class="hidden"
+               {{ showFeedback and selectedChoice == i ? 'checked' : '' }}>
+        <div class="choice-card flex items-center gap-3 p-4 border transition-all duration-150
+            {% if showFeedback %}
+                {% if choice.correct %}
+                    bg-ceb-cyber/10 border-ceb-cyber/40
+                {% elseif selectedChoice == i and not choice.correct %}
+                    bg-ceb-danger/10 border-ceb-danger/40
+                {% else %}
+                    bg-white/[0.02] border-white/5 opacity-40
+                {% endif %}
+            {% else %}
+                bg-white/[0.02] border-white/5 hover:bg-ceb-cyan/5 hover:border-ceb-cyan/15
+            {% endif %}
+        ">
+            <span class="choice-bullet w-7 h-7 rotate-45 border flex items-center justify-center text-[13px] font-bold shrink-0 transition-all duration-150
+                {% if showFeedback %}
+                    {% if choice.correct %}
+                        border-ceb-cyber bg-ceb-cyber/20
+                    {% elseif selectedChoice == i %}
+                        border-ceb-danger bg-ceb-danger/20
+                    {% else %}
+                        border-white/10
+                    {% endif %}
+                {% else %}
+                    border-white/20
+                {% endif %}
+            ">
+                <span class="-rotate-45">
+                {% if showFeedback and choice.correct %}✓
+                {% elseif showFeedback and selectedChoice == i and not choice.correct %}✗
+                {% else %}{{ ['A','B','C','D','E','F','G','H'][i] }}{% endif %}
+                </span>
+            </span>
+            <span class="text-base">{{ choice.label }}</span>
+        </div>
+    </label>
+    {% endfor %}
+</div>

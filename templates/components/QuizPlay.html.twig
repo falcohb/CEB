@@ -1,0 +1,146 @@
+<div {{ attributes }}>
+    {# Redirect if quiz is finished #}
+    {% if finished and resultSessionId %}
+        <meta http-equiv="refresh" content="0;url={{ path('quiz_results', {id: resultSessionId}) }}">
+        <div class="text-center py-20">
+            <div class="w-3 h-3 bg-ceb-gold shadow-[0_0_8px_rgba(255,170,0,0.6)] rotate-45 mx-auto mb-6"></div>
+            <p class="font-heading text-sm uppercase tracking-[0.15em] text-white/40">Calcul des résultats...</p>
+        </div>
+    {% else %}
+        {% set question = this.question %}
+        {% set data = this.data %}
+        {% set step = this.step %}
+        {% set totalSteps = this.totalSteps %}
+
+        {# Progress bar #}
+        <div class="mb-6">
+            <div class="flex justify-between items-center mb-2">
+                <span class="font-heading text-sm uppercase tracking-[0.15em] text-white/40">
+                    Question {{ step + 1 }} / {{ totalSteps }}
+                </span>
+                <div class="flex items-center gap-3">
+                    {% if data.currentStreak > 0 %}
+                        <div class="inline-flex items-center gap-1.5 px-3 py-1 text-sm font-bold streak-pop
+                            {{ data.currentStreak >= 10 ? 'bg-ceb-danger/15 text-ceb-danger border border-ceb-danger/20' : (data.currentStreak >= 5 ? 'bg-ceb-gold/15 text-ceb-gold border border-ceb-gold/20' : 'bg-ceb-cyber/15 text-ceb-cyber border border-ceb-cyber/20') }}">
+                            <span class="font-mono">{{ data.currentStreak }}</span>
+                            <span class="font-heading text-[13px] uppercase tracking-wider">combo</span>
+                        </div>
+                    {% endif %}
+                    <span class="font-mono text-sm text-ceb-cyan/60">{{ data.score }} correct{{ data.score > 1 ? 'es' : 'e' }}</span>
+                </div>
+            </div>
+            <div class="power-gauge" style="height: 8px">
+                <div class="power-gauge-fill" style="width: {{ ((step + 1) / totalSteps * 100)|round }}%"></div>
+            </div>
+        </div>
+
+        {# Question card #}
+        <div class="tac-card tac-corners p-6 mb-6">
+            {# Images #}
+            {% if question.images is not empty %}
+            <div class="mb-4 flex flex-wrap gap-2">
+                {% for image in question.images %}
+                <img src="{{ image }}" alt="Document"
+                     class="max-h-48 border border-ceb-cyan/10 cursor-pointer hover:border-ceb-cyan/30 transition-colors"
+                     data-action="click->modal#open"
+                     data-modal-src-param="{{ image }}">
+                {% endfor %}
+            </div>
+            {% endif %}
+
+            <div class="flex items-start gap-3 mb-6">
+                <span class="text-xl opacity-60">
+                    {% if question.type == 'qcm_single' or question.type == 'true_false' %}📝
+                    {% elseif question.type == 'qcm_multiple' %}☑️
+                    {% elseif question.type == 'grid' %}📊
+                    {% elseif question.type == 'ordering' %}🔢
+                    {% endif %}
+                </span>
+                <div>
+                    <p class="text-lg font-semibold leading-relaxed">{{ question.question }}</p>
+                    {% if question.type == 'qcm_multiple' %}
+                        <p class="text-sm text-white/30 mt-1 font-mono uppercase">Plusieurs réponses possibles</p>
+                    {% endif %}
+                </div>
+            </div>
+
+            {# Answer area #}
+            {% if question.type == 'qcm_single' or question.type == 'true_false' %}
+                {% include 'components/_qcm_single.html.twig' %}
+            {% elseif question.type == 'qcm_multiple' %}
+                {% include 'components/_qcm_multiple.html.twig' %}
+            {% elseif question.type == 'grid' %}
+                {% include 'components/_grid.html.twig' %}
+            {% elseif question.type == 'ordering' %}
+                {% include 'components/_ordering.html.twig' %}
+            {% endif %}
+
+            {# Buttons #}
+            <div class="mt-6">
+                {% if not showFeedback %}
+                    <button
+                        data-action="live#action"
+                        data-live-action-param="check"
+                        class="tac-btn tac-btn-filled w-full py-3">
+                        Valider ma réponse
+                    </button>
+                {% elseif data.currentStep < data.questions|length - 1 %}
+                    <button
+                        data-action="live#action"
+                        data-live-action-param="next"
+                        class="tac-btn tac-btn-filled w-full py-3">
+                        Question suivante
+                    </button>
+                {% else %}
+                    <button
+                        data-action="live#action"
+                        data-live-action-param="finish"
+                        class="tac-btn tac-btn-gold w-full py-3">
+                        Voir mes résultats
+                    </button>
+                {% endif %}
+            </div>
+        </div>
+
+        {# Feedback #}
+        {% if showFeedback and feedback %}
+            <div class="tac-card p-6
+                {{ feedback.correct ? 'border-ceb-cyber/20' : 'border-ceb-danger/20' }}">
+
+                <div class="flex items-center gap-3 mb-3">
+                    <div class="w-3 h-3 rotate-45 shrink-0 feedback-icon
+                        {{ feedback.correct ? 'bg-ceb-cyber shadow-[0_0_8px_rgba(0,255,136,0.6)]' : 'bg-ceb-danger shadow-[0_0_8px_rgba(255,59,59,0.6)]' }}">
+                    </div>
+                    <div>
+                        <h3 class="font-heading text-base uppercase tracking-[0.1em] font-bold {{ feedback.correct ? 'text-ceb-cyber' : 'text-ceb-danger' }}">
+                            {{ feedback.correct ? 'Bonne réponse !' : 'Pas cette fois...' }}
+                        </h3>
+                        <p class="text-sm text-white/40 font-mono">{{ feedback.encouragement }}</p>
+                    </div>
+                </div>
+
+                {% if feedback.correct and feedback.xpGained > 0 %}
+                    <div class="inline-flex items-center gap-1 px-3 py-1 bg-ceb-gold/10 border border-ceb-gold/20 text-ceb-gold text-sm font-mono font-bold mb-3">
+                        +{{ feedback.xpGained }} XP
+                    </div>
+                {% endif %}
+
+                {% if feedback.killstreak %}
+                    <div class="mt-3 p-3 bg-black/40 border border-ceb-gold/15 text-center killstreak-msg">
+                        <span class="text-2xl">{{ feedback.killstreak.icon }}</span>
+                        <p class="font-heading text-base font-bold text-ceb-gold uppercase tracking-[0.1em] mt-1">{{ feedback.killstreak.message }}</p>
+                    </div>
+                {% endif %}
+
+                {% if feedback.explanation %}
+                    <div class="mt-4 p-3 border border-white/5 bg-white/[0.02]">
+                        <p class="text-sm text-white/50">
+                            <strong class="text-white/70 font-heading text-[13px] uppercase tracking-wider">Explication :</strong>
+                            {{ feedback.explanation }}
+                        </p>
+                    </div>
+                {% endif %}
+            </div>
+        {% endif %}
+    {% endif %}
+</div>

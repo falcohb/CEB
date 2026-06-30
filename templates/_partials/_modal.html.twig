@@ -1,0 +1,13 @@
+{# Image modal — needs data-controller="modal" on a parent #}
+<div data-modal-target="container"
+     data-live-ignore
+     class="hidden fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm"
+     data-action="click->modal#close keydown.escape@window->modal#closeOnEscape">
+    <div class="relative max-w-4xl max-h-[90vh] p-2" data-action="click->modal#stopPropagation">
+        <button data-action="modal#close"
+                class="absolute -top-2 -right-2 z-10 bg-white/20 hover:bg-white/30 rounded-full w-8 h-8 flex items-center justify-center text-white transition-colors cursor-pointer">
+            &times;
+        </button>
+        <img data-modal-target="image" src="" alt="Portfolio" class="max-w-full max-h-[85vh] rounded-lg shadow-2xl">
+    </div>
+</div>

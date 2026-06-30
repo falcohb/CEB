@@ -1,0 +1,43 @@
+<div class="space-y-3" data-controller="choice">
+    {% for i, choice in question.choices %}
+    <label class="block cursor-pointer {{ feedback is not null ? 'pointer-events-none' : '' }}"
+           {% if feedback is null %}data-action="click->choice#select"{% endif %}>
+        <input type="checkbox" name="choices[]" value="{{ i }}"
+               class="peer hidden"
+               {{ feedback is not null and i in answer.selectedChoices ? 'checked' : '' }}>
+        <div data-choice-target="card"
+             class="flex items-center gap-3 p-4 rounded-xl border-2 transition-all duration-150
+            {% if feedback is not null %}
+                {% if choice.correct %}
+                    bg-ceb-success/20 border-ceb-success text-ceb-success-light scale-[1.02]
+                {% elseif i in answer.selectedChoices and not choice.correct %}
+                    bg-ceb-danger/20 border-ceb-danger text-ceb-danger-light
+                {% else %}
+                    bg-white/5 border-white/10 text-white/40
+                {% endif %}
+            {% else %}
+                bg-white/5 border-white/10 hover:bg-white/10 hover:border-white/20
+            {% endif %}
+        ">
+            <span class="w-8 h-8 rounded border-2 flex items-center justify-center text-sm font-bold shrink-0 transition-all duration-150
+                {% if feedback is not null %}
+                    {% if choice.correct %}
+                        border-ceb-success bg-ceb-success/30
+                    {% elseif i in answer.selectedChoices %}
+                        border-ceb-danger bg-ceb-danger/30
+                    {% else %}
+                        border-white/20
+                    {% endif %}
+                {% else %}
+                    border-white/30
+                {% endif %}
+            ">
+                {% if feedback is not null and choice.correct %}✓
+                {% elseif feedback is not null and i in answer.selectedChoices and not choice.correct %}✗
+                {% else %}{{ ['A','B','C','D'][i] }}{% endif %}
+            </span>
+            <span class="text-base">{{ choice.label }}</span>
+        </div>
+    </label>
+    {% endfor %}
+</div>

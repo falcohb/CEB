@@ -1,0 +1,2368 @@
+questions:
+  # ============================================
+  # CEB 2024 — MATHÉMATIQUES (existantes améliorées)
+  # ============================================
+
+  - id: math_2024_01
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quel est le résultat de 3/4 + 1/8 ?"
+    choices:
+      - label: "4/12"
+        correct: false
+      - label: "7/8"
+        correct: true
+      - label: "4/8"
+        correct: false
+      - label: "3/8"
+        correct: false
+    explanation: "3/4 = 6/8, donc 6/8 + 1/8 = 7/8."
+
+  - id: math_2024_02
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Un rectangle a une longueur de 12 cm et une largeur de 5 cm. Quel est son périmètre ?"
+    choices:
+      - label: "34 cm"
+        correct: true
+      - label: "60 cm"
+        correct: false
+      - label: "17 cm"
+        correct: false
+      - label: "24 cm"
+        correct: false
+    explanation: "Le périmètre d'un rectangle = 2 × (longueur + largeur) = 2 × (12 + 5) = 2 × 17 = 34 cm."
+
+  - id: math_2024_03
+    year: 2024
+    subject: mathematiques
+    type: true_false
+    points: 1
+    question: "0,25 est plus grand que 1/3."
+    choices:
+      - label: "Vrai"
+        correct: false
+      - label: "Faux"
+        correct: true
+    explanation: "0,25 = 1/4 et 1/4 < 1/3, donc 0,25 est plus petit que 1/3."
+
+  - id: math_2024_04
+    year: 2024
+    subject: mathematiques
+    type: grid
+    points: 2
+    question: "Indique si chaque nombre est divisible par 2, par 5 ou par les deux."
+    gridColumns:
+      - "Divisible par 2"
+      - "Divisible par 5"
+      - "Divisible par 2 et 5"
+    gridRows:
+      - label: "30"
+        correctColumns: [2]
+      - label: "14"
+        correctColumns: [0]
+      - label: "25"
+        correctColumns: [1]
+      - label: "100"
+        correctColumns: [2]
+    explanation: "30 et 100 sont divisibles par 2 et par 5. 14 est divisible par 2 seulement. 25 est divisible par 5 seulement."
+
+  - id: math_2024_05
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Si un livre coûte 12,50 € et que tu paies avec un billet de 20 €, combien te rend-on ?"
+    choices:
+      - label: "8,50 €"
+        correct: false
+      - label: "7,50 €"
+        correct: true
+      - label: "6,50 €"
+        correct: false
+      - label: "7,00 €"
+        correct: false
+    explanation: "20,00 − 12,50 = 7,50 €."
+
+  # ============================================
+  # CEB 2023 — MATHÉMATIQUES
+  # ============================================
+
+  - id: math_2023_01
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Combien y a-t-il de dizaines dans le nombre 4 527 ?"
+    choices:
+      - label: "2"
+        correct: false
+      - label: "452"
+        correct: true
+      - label: "52"
+        correct: false
+      - label: "27"
+        correct: false
+    explanation: "4 527 ÷ 10 = 452 dizaines (et 7 unités restantes)."
+
+  - id: math_2023_02
+    year: 2023
+    subject: mathematiques
+    type: ordering
+    points: 2
+    question: "Range ces fractions de la plus petite à la plus grande."
+    choices:
+      - label: "1/2"
+        correct: false
+      - label: "1/4"
+        correct: false
+      - label: "3/4"
+        correct: false
+      - label: "1/8"
+        correct: false
+    correctOrder: [3, 1, 0, 2]
+    explanation: "1/8 (0,125) < 1/4 (0,25) < 1/2 (0,5) < 3/4 (0,75)."
+
+  # ============================================
+  # CEB 2025 — MATHÉMATIQUES GRANDEURS
+  # ============================================
+
+  # --- Préfixes d'unités ---
+  - id: math_2025_01
+    year: 2025
+    subject: mathematiques
+    type: grid
+    points: 2
+    question: "Associe chaque conversion au bon préfixe (kilo, hecto, déca, déci, centi, milli)."
+    gridColumns:
+      - "déci"
+      - "déca"
+      - "centi"
+      - "kilo"
+    gridRows:
+      - label: "3 litres ÷ 10 = 3 ___ litres"
+        correctColumns: [0]
+      - label: "3 grammes × 10 = 3 ___ grammes"
+        correctColumns: [1]
+      - label: "2 mètres ÷ 100 = 2 ___ mètres"
+        correctColumns: [2]
+      - label: "5 mètres × 1 000 = 5 ___ mètres"
+        correctColumns: [3]
+    explanation: "÷ 10 → déci, × 10 → déca, ÷ 100 → centi, × 1 000 → kilo."
+
+  # --- Proportionnalité (recette) ---
+  - id: math_2025_02
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Une recette de crumble pour 4 personnes demande : 3 pommes, 50 g de sucre, 100 g de poudre d'amandes, 100 g de beurre. Combien de sucre faut-il pour 2 personnes ?"
+    choices:
+      - label: "100 g"
+        correct: false
+      - label: "25 g"
+        correct: true
+      - label: "50 g"
+        correct: false
+      - label: "75 g"
+        correct: false
+    explanation: "Pour 2 personnes = moitié de 4. Donc 50 g ÷ 2 = 25 g de sucre."
+
+  - id: math_2025_03
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Une recette pour 4 personnes demande 100 g de poudre d'amandes. Si on utilise 300 g de poudre d'amandes, pour combien de personnes cuisine-t-on ?"
+    choices:
+      - label: "8 personnes"
+        correct: false
+      - label: "10 personnes"
+        correct: false
+      - label: "12 personnes"
+        correct: true
+      - label: "16 personnes"
+        correct: false
+    explanation: "300 g ÷ 100 g = 3 fois la recette. 4 × 3 = 12 personnes."
+
+  # --- GPS et itinéraire ---
+  - id: math_2025_04
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Un piéton marche de la Grand-Place au Cinquantenaire à Bruxelles. Le trajet dure 46 minutes. S'il part à 17 h 55, à quelle heure arrive-t-il ?"
+    choices:
+      - label: "18 h 31"
+        correct: false
+      - label: "18 h 41"
+        correct: true
+      - label: "18 h 46"
+        correct: false
+      - label: "18 h 35"
+        correct: false
+    explanation: "17 h 55 + 46 min = 17 h 55 + 5 min (= 18 h 00) + 41 min = 18 h 41."
+
+  # --- Tarif parking ---
+  - id: math_2025_05
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 2
+    question: "Parking de la gare de Liège : voyageur en train le weekend = 1,15 € par heure (toute heure entamée payée). M. Durand se gare un dimanche de 07 h 02 à 11 h 50. Combien paie-t-il ?"
+    choices:
+      - label: "4,60 €"
+        correct: false
+      - label: "5,75 €"
+        correct: true
+      - label: "5,52 €"
+        correct: false
+      - label: "6,90 €"
+        correct: false
+    explanation: "De 07 h 02 à 11 h 50 = 4 h 48 min. Toute heure entamée est payée → 5 heures. 5 × 1,15 € = 5,75 €."
+
+  # --- Contenants avion ---
+  - id: math_2025_06
+    year: 2025
+    subject: mathematiques
+    type: grid
+    points: 2
+    question: "En avion, les liquides en cabine doivent être dans des contenants de 100 ml maximum. Peut-on emporter chaque contenant ?"
+    gridColumns:
+      - "Oui"
+      - "Non"
+    gridRows:
+      - label: "Yaourt à boire de 0,12 l"
+        correctColumns: [1]
+      - label: "Crème solaire de 60 ml"
+        correctColumns: [0]
+      - label: "Dentifrice de 7 cl"
+        correctColumns: [0]
+      - label: "Sirop de 1 dl"
+        correctColumns: [0]
+    explanation: "0,12 l = 120 ml → Non (> 100). 60 ml → Oui. 7 cl = 70 ml → Oui. 1 dl = 100 ml → Oui (= limite)."
+
+  # ============================================
+  # CEB 2025 — MATHÉMATIQUES SOLIDES ET FIGURES
+  # ============================================
+
+  # --- Droites ---
+  - id: math_2025_07
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Deux droites qui se croisent en formant un angle de 90° sont dites..."
+    choices:
+      - label: "parallèles"
+        correct: false
+      - label: "perpendiculaires"
+        correct: true
+      - label: "sécantes"
+        correct: false
+      - label: "obliques"
+        correct: false
+    explanation: "Deux droites qui se croisent à angle droit (90°) sont perpendiculaires. Des droites sécantes se croisent sans nécessairement former un angle droit."
+
+  - id: math_2025_08
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Deux droites qui ne se croisent jamais sont dites..."
+    choices:
+      - label: "perpendiculaires"
+        correct: false
+      - label: "sécantes"
+        correct: false
+      - label: "parallèles"
+        correct: true
+      - label: "confondues"
+        correct: false
+    explanation: "Des droites parallèles ne se croisent jamais : elles gardent toujours la même distance entre elles."
+
+  # --- Caractéristiques des triangles ---
+  - id: math_2025_09
+    year: 2025
+    subject: mathematiques
+    type: grid
+    points: 2
+    question: "Associe chaque triangle à ses caractéristiques."
+    gridColumns:
+      - "3 côtés isométriques + 3 angles aigus"
+      - "3 côtés différents + 1 angle droit"
+      - "2 côtés isométriques + 3 angles aigus"
+    gridRows:
+      - label: "Triangle équilatéral"
+        correctColumns: [0]
+      - label: "Triangle scalène rectangle"
+        correctColumns: [1]
+      - label: "Triangle isocèle acutangle"
+        correctColumns: [2]
+    explanation: "Équilatéral = 3 côtés égaux + 3 angles aigus (60°). Scalène rectangle = 3 côtés différents + 1 angle de 90°. Isocèle acutangle = 2 côtés égaux + tous les angles < 90°."
+
+  # --- Propriétés des solides ---
+  - id: math_2025_10
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Un parallélépipède rectangle (pavé droit) possède 6 faces et 8 sommets. Combien a-t-il d'arêtes ?"
+    choices:
+      - label: "8"
+        correct: false
+      - label: "10"
+        correct: false
+      - label: "12"
+        correct: true
+      - label: "14"
+        correct: false
+    explanation: "Un parallélépipède rectangle possède 6 faces, 12 arêtes et 8 sommets."
+
+  - id: math_2025_11
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Combien de faces, d'arêtes et de sommets possède une pyramide à base carrée ?"
+    choices:
+      - label: "4 faces, 6 arêtes, 4 sommets"
+        correct: false
+      - label: "5 faces, 8 arêtes, 5 sommets"
+        correct: true
+      - label: "6 faces, 10 arêtes, 6 sommets"
+        correct: false
+      - label: "5 faces, 10 arêtes, 6 sommets"
+        correct: false
+    explanation: "Une pyramide à base carrée a : 1 base carrée + 4 faces triangulaires = 5 faces, 8 arêtes et 5 sommets."
+
+  # --- Classification de figures ---
+  - id: math_2025_12
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "On regroupe des figures qui ont toutes au moins un angle droit. Parmi ces figures, laquelle fait partie du groupe ?"
+    choices:
+      - label: "Un triangle équilatéral"
+        correct: false
+      - label: "Un losange"
+        correct: false
+      - label: "Un rectangle"
+        correct: true
+      - label: "Un triangle isocèle acutangle"
+        correct: false
+    explanation: "Le rectangle possède 4 angles droits. Le triangle équilatéral a 3 angles de 60°. Le losange n'a pas forcément d'angle droit."
+
+  # --- Axes de symétrie ---
+  - id: math_2025_13
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Combien d'axes de symétrie possède un carré ?"
+    choices:
+      - label: "2"
+        correct: false
+      - label: "3"
+        correct: false
+      - label: "4"
+        correct: true
+      - label: "8"
+        correct: false
+    explanation: "Un carré possède 4 axes de symétrie : 2 diagonales et 2 médiatrices des côtés."
+
+  # ============================================
+  # QUESTIONS COMPLÉMENTAIRES MATHÉMATIQUES
+  # ============================================
+
+  - id: math_2025_14
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quel est l'aire d'un triangle de base 10 cm et de hauteur 6 cm ?"
+    choices:
+      - label: "60 cm²"
+        correct: false
+      - label: "30 cm²"
+        correct: true
+      - label: "16 cm²"
+        correct: false
+      - label: "32 cm²"
+        correct: false
+    explanation: "Aire d'un triangle = (base × hauteur) ÷ 2 = (10 × 6) ÷ 2 = 30 cm²."
+
+  - id: math_2025_15
+    year: 2025
+    subject: mathematiques
+    type: qcm_multiple
+    points: 2
+    question: "Quels nombres sont des multiples de 6 ? (Plusieurs réponses possibles)"
+    choices:
+      - label: "18"
+        correct: true
+      - label: "15"
+        correct: false
+      - label: "42"
+        correct: true
+      - label: "36"
+        correct: true
+    explanation: "18 = 6×3, 42 = 6×7, 36 = 6×6. 15 n'est pas divisible par 6."
+
+  - id: math_2025_16
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Dans un graphique, la température à 8 h est de 5°C et à 14 h de 17°C. Quelle est la différence de température ?"
+    choices:
+      - label: "22°C"
+        correct: false
+      - label: "12°C"
+        correct: true
+      - label: "10°C"
+        correct: false
+      - label: "15°C"
+        correct: false
+    explanation: "17°C − 5°C = 12°C de différence."
+
+  - id: math_2025_17
+    year: 2025
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quelle unité utilise-t-on pour mesurer la superficie d'un terrain ?"
+    choices:
+      - label: "Le mètre (m)"
+        correct: false
+      - label: "Le mètre carré (m²)"
+        correct: false
+      - label: "L'are (a)"
+        correct: true
+      - label: "Le litre (l)"
+        correct: false
+    explanation: "Pour mesurer la superficie d'un terrain, on utilise l'are (a) ou l'hectare (ha). 1 are = 100 m²."
+
+  - id: math_2025_18
+    year: 2025
+    subject: mathematiques
+    type: true_false
+    points: 1
+    question: "Un prisme droit à base triangulaire possède 5 faces."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "Un prisme droit à base triangulaire a 2 bases triangulaires + 3 faces rectangulaires = 5 faces, 9 arêtes et 6 sommets."
+
+  # ============================================
+  # CEB 2024 — NOMBRES ET OPÉRATIONS (Livrets 6 & 7)
+  # ============================================
+
+  - id: math_2024_06
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "47 × 9,9 donne un nombre..."
+    choices:
+      - label: "plus petit que 470"
+        correct: true
+      - label: "égal à 470"
+        correct: false
+      - label: "plus grand que 470"
+        correct: false
+    explanation: "47 × 9,9 = 47 × (10 − 0,1) = 470 − 4,7 = 465,3. C'est plus petit que 470."
+
+  - id: math_2024_07
+    year: 2024
+    subject: mathematiques
+    type: qcm_multiple
+    points: 2
+    question: "Coche les DEUX décompositions qui donnent le même résultat que 15 × 45."
+    choices:
+      - label: "(5 × 45) + (5 × 45)"
+        correct: false
+      - label: "15 × 9 × 5"
+        correct: true
+      - label: "10 × 5 × 40 × 5"
+        correct: false
+      - label: "(10 × 45) + (5 × 45)"
+        correct: true
+    explanation: "15 × 45 = 675. 15 × 9 × 5 = 675 ✓. (10 × 45) + (5 × 45) = 450 + 225 = 675 ✓. (5 × 45) + (5 × 45) = 450 ✗. 10 × 5 × 40 × 5 = 10 000 ✗."
+
+  - id: math_2024_08
+    year: 2024
+    subject: mathematiques
+    type: qcm_multiple
+    points: 2
+    question: "Coche les DEUX décompositions qui donnent le même résultat que 880 : 20."
+    choices:
+      - label: "(800 : 20) + (80 : 20)"
+        correct: true
+      - label: "(880 : 10) × 2"
+        correct: false
+      - label: "(880 : 2) × 10"
+        correct: false
+      - label: "(880 : 10) : 2"
+        correct: true
+    explanation: "880 : 20 = 44. (800 : 20) + (80 : 20) = 40 + 4 = 44 ✓. (880 : 10) : 2 = 88 : 2 = 44 ✓. (880 : 10) × 2 = 176 ✗. (880 : 2) × 10 = 4 400 ✗."
+
+  - id: math_2024_09
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Voici une division : 886 432 : 4 = 221 608. Quelle opération permet de vérifier ce résultat ?"
+    choices:
+      - label: "886 432 − 221 608"
+        correct: false
+      - label: "221 608 : 4"
+        correct: false
+      - label: "221 608 × 4"
+        correct: true
+      - label: "886 432 × 4"
+        correct: false
+    explanation: "Pour vérifier une division, on multiplie le quotient par le diviseur : 221 608 × 4 = 886 432."
+
+  - id: math_2024_10
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quelle opération donne un résultat le plus proche de 500 ?"
+    choices:
+      - label: "1,5 × 493"
+        correct: false
+      - label: "10 000 − 9 287"
+        correct: false
+      - label: "1 900 : 5"
+        correct: false
+      - label: "207,56 + 291,6"
+        correct: true
+    explanation: "207,56 + 291,6 = 499,16 ≈ 500. Les autres : 1,5 × 493 ≈ 739,5 ; 10 000 − 9 287 = 713 ; 1 900 : 5 = 380."
+
+  - id: math_2024_11
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "25/10, c'est..."
+    choices:
+      - label: "2,05"
+        correct: false
+      - label: "0,25"
+        correct: false
+      - label: "2,5"
+        correct: true
+      - label: "25"
+        correct: false
+    explanation: "25 ÷ 10 = 2,5."
+
+  - id: math_2024_12
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "32/16, c'est..."
+    choices:
+      - label: "32,16"
+        correct: false
+      - label: "16,32"
+        correct: false
+      - label: "0,32"
+        correct: false
+      - label: "2"
+        correct: true
+    explanation: "32 ÷ 16 = 2."
+
+  - id: math_2024_13
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "14,65 c'est..."
+    choices:
+      - label: "1 465/10"
+        correct: false
+      - label: "1 465/100"
+        correct: true
+      - label: "1 465/1 000"
+        correct: false
+    explanation: "14,65 = 1 465/100 (on multiplie par 100 pour enlever la virgule)."
+
+  - id: math_2024_14
+    year: 2024
+    subject: mathematiques
+    type: qcm_multiple
+    points: 3
+    question: "Coche les TROIS opérations qui donnent le même résultat que 12,5 × 48."
+    choices:
+      - label: "25 × 24"
+        correct: true
+      - label: "(15 × 48) − 2,5"
+        correct: false
+      - label: "(12 × 48) + (0,5 × 48)"
+        correct: true
+      - label: "(10 × 48) + (2,5 × 48)"
+        correct: true
+    explanation: "12,5 × 48 = 600. 25 × 24 = 600 ✓. (12 × 48) + (0,5 × 48) = 576 + 24 = 600 ✓. (10 × 48) + (2,5 × 48) = 480 + 120 = 600 ✓. (15 × 48) − 2,5 = 717,5 ✗."
+
+  - id: math_2024_15
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "12 × 8, c'est la même chose que..."
+    choices:
+      - label: "12 × 2 × 2"
+        correct: false
+      - label: "12 × 2 × 2 × 2"
+        correct: true
+      - label: "12 × 2 × 2 × 2 × 2"
+        correct: false
+    explanation: "12 × 8 = 96. 12 × 2 × 2 × 2 = 12 × 8 = 96 ✓ (car 2 × 2 × 2 = 8)."
+
+  - id: math_2024_16
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "3 600 : 40, c'est la même chose que..."
+    choices:
+      - label: "3 600 : 10 × 4"
+        correct: false
+      - label: "3 600 : 10 : 10 : 10 : 10"
+        correct: false
+      - label: "3 600 : 10 : 2 : 2"
+        correct: true
+    explanation: "3 600 : 40 = 90. 3 600 : 10 : 2 : 2 = 360 : 2 : 2 = 90 ✓ (car 10 × 2 × 2 = 40)."
+
+  - id: math_2024_17
+    year: 2024
+    subject: mathematiques
+    type: grid
+    points: 3
+    question: "Compare chaque paire avec le signe qui convient (<, = ou >)."
+    gridColumns:
+      - "<"
+      - "="
+      - ">"
+    gridRows:
+      - label: "5/4 et 1"
+        correctColumns: [2]
+      - label: "5/9 et 5,9"
+        correctColumns: [0]
+      - label: "0,2 et 20 centièmes"
+        correctColumns: [1]
+    explanation: "5/4 = 1,25 > 1. 5/9 ≈ 0,556 < 5,9. 0,2 = 20/100 = 20 centièmes."
+
+  - id: math_2024_18
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "On place une virgule dans 245681 pour que le nombre contienne 245 unités entières. Quel est ce nombre ?"
+    choices:
+      - label: "2 456,81"
+        correct: false
+      - label: "245,681"
+        correct: true
+      - label: "24 568,1"
+        correct: false
+      - label: "2,45681"
+        correct: false
+    explanation: "Pour avoir 245 unités entières, la virgule se place après le 5 : 245,681."
+
+  - id: math_2024_19
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "On place une virgule dans 245681 pour que le « 2 » occupe le rang des dizaines de mille. Quel est ce nombre ?"
+    choices:
+      - label: "245,681"
+        correct: false
+      - label: "2 456,81"
+        correct: false
+      - label: "24 568,1"
+        correct: true
+      - label: "245 681"
+        correct: false
+    explanation: "Pour que le 2 soit aux dizaines de mille, il faut 24 568,1 (2 = 20 000)."
+
+  - id: math_2024_20
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Comment écrit-on en chiffres « quatre millions sept-cent-soixante-neuf-mille-trois-cents » ?"
+    choices:
+      - label: "4 769 300"
+        correct: true
+      - label: "4 769 030"
+        correct: false
+      - label: "4 796 300"
+        correct: false
+      - label: "4 679 300"
+        correct: false
+    explanation: "Quatre millions = 4 000 000, sept-cent-soixante-neuf-mille = 769 000, trois-cents = 300. Total : 4 769 300."
+
+  - id: math_2024_21
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Comment écrit-on en chiffres « sept millions quatre-vingt-mille-vingt-quatre » ?"
+    choices:
+      - label: "7 800 024"
+        correct: false
+      - label: "7 080 024"
+        correct: true
+      - label: "7 080 240"
+        correct: false
+      - label: "7 804 024"
+        correct: false
+    explanation: "Sept millions = 7 000 000, quatre-vingt-mille = 80 000, vingt-quatre = 24. Total : 7 080 024."
+
+  - id: math_2024_22
+    year: 2024
+    subject: mathematiques
+    type: qcm_multiple
+    points: 1
+    question: "Parmi ces nombres, lesquels sont équivalents (ont la même valeur) ?"
+    choices:
+      - label: "75/100"
+        correct: true
+      - label: "0,075"
+        correct: false
+      - label: "trois quarts"
+        correct: true
+      - label: "7,05"
+        correct: false
+    explanation: "75/100 = 0,75 et trois quarts = 3/4 = 0,75. Ces deux nombres sont équivalents."
+
+  - id: math_2024_23
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Dans le nombre 721 546,03, le chiffre « 2 » représente le rang des..."
+    choices:
+      - label: "dizaines"
+        correct: false
+      - label: "unités de mille"
+        correct: false
+      - label: "dizaines de mille"
+        correct: true
+      - label: "centaines"
+        correct: false
+    explanation: "721 546,03 : le 7 est aux centaines de mille, le 2 est aux dizaines de mille (20 000)."
+
+  - id: math_2024_24
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "6,08 millions, c'est combien en unités ?"
+    choices:
+      - label: "608 000"
+        correct: false
+      - label: "6 080 000"
+        correct: true
+      - label: "6 800 000"
+        correct: false
+      - label: "60 800 000"
+        correct: false
+    explanation: "6,08 millions = 6,08 × 1 000 000 = 6 080 000."
+
+  - id: math_2024_25
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Un chocolatier produit une même quantité de pralines de 6 goûts différents. En tout, il a réalisé 1 560 pralines. Combien de pralines à la fraise a-t-il produites ?"
+    choices:
+      - label: "156"
+        correct: false
+      - label: "260"
+        correct: true
+      - label: "312"
+        correct: false
+      - label: "780"
+        correct: false
+    explanation: "1 560 pralines ÷ 6 goûts = 260 pralines par goût, donc 260 pralines à la fraise."
+
+  - id: math_2024_26
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 2
+    question: "7 adultes et 16 enfants participent à un goûter. On prévoit 4 verres de jus par enfant et 3 verres par adulte. Avec une bouteille, on peut remplir 6 verres. Combien de bouteilles faut-il acheter au minimum ?"
+    choices:
+      - label: "14 bouteilles"
+        correct: false
+      - label: "15 bouteilles"
+        correct: true
+      - label: "16 bouteilles"
+        correct: false
+      - label: "85 bouteilles"
+        correct: false
+    explanation: "Enfants : 16 × 4 = 64 verres. Adultes : 7 × 3 = 21 verres. Total : 85 verres. 85 ÷ 6 = 14,16... → il faut 15 bouteilles (toute bouteille entamée compte)."
+
+  - id: math_2024_27
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "L'école a acheté 18 boîtes de 5 paquets de feuilles. Les 2 classes maternelles reçoivent 3 paquets chacune. Les autres paquets sont répartis entre les 6 classes primaires. Combien de paquets reçoit chaque classe primaire ?"
+    choices:
+      - label: "11 paquets"
+        correct: false
+      - label: "10 paquets"
+        correct: false
+      - label: "14 paquets"
+        correct: true
+      - label: "78 paquets"
+        correct: false
+    explanation: "18 × 5 = 90 paquets. Maternelles : 2 × 3 = 6 paquets. Reste : 90 − 6 = 84. Par classe primaire : 84 ÷ 6 = 14 paquets."
+
+  - id: math_2024_28
+    year: 2024
+    subject: mathematiques
+    type: qcm_multiple
+    points: 1
+    question: "Parmi ces nombres, lesquels sont des multiples de 8 ?"
+    choices:
+      - label: "16"
+        correct: true
+      - label: "18"
+        correct: false
+      - label: "24"
+        correct: true
+      - label: "36"
+        correct: false
+    explanation: "16 = 8 × 2 ✓. 24 = 8 × 3 ✓. 18 n'est pas divisible par 8. 36 n'est pas divisible par 8."
+
+  - id: math_2024_29
+    year: 2024
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quel nombre impair est un diviseur de 18 ?"
+    choices:
+      - label: "4"
+        correct: false
+      - label: "3"
+        correct: true
+      - label: "8"
+        correct: false
+      - label: "12"
+        correct: false
+    explanation: "Les diviseurs de 18 sont : 1, 2, 3, 6, 9, 18. Parmi ceux proposés, 3 est le seul diviseur impair de 18."
+
+  # ============================================
+  # CEB 2024 — SOLIDES ET FIGURES (Livret 3)
+  # ============================================
+
+  - id: math_2024_30
+    year: 2024
+    subject: mathematiques
+    type: grid
+    points: 3
+    question: "Associe chaque figure à sa définition."
+    gridColumns:
+      - "Losange"
+      - "Triangle isocèle"
+      - "Rectangle"
+    gridRows:
+      - label: "Polygone à 4 côtés isométriques"
+        correctColumns: [0]
+      - label: "Polygone à 3 côtés dont 2 sont isométriques"
+        correctColumns: [1]
+      - label: "Polygone à 4 côtés avec 4 angles droits"
+        correctColumns: [2]
+    explanation: "Le losange a 4 côtés de même longueur. Le triangle isocèle a 2 côtés égaux. Le rectangle a 4 angles droits."
+
+  # ============================================
+  # CEB 2023 — NOMBRES ET OPÉRATIONS (Livret 8)
+  # ============================================
+
+  # --- Estimation (Q1) ---
+  - id: math_2023_03
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Sans effectuer l'opération, 13,3 + 103,5 + 32,5 c'est à peu près..."
+    choices:
+      - label: "130"
+        correct: false
+      - label: "150"
+        correct: true
+      - label: "170"
+        correct: false
+    explanation: "13 + 104 + 33 ≈ 150. Le résultat exact est 149,3."
+
+  - id: math_2023_04
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Sans effectuer l'opération, 1 003,6 − 257,1 c'est à peu près..."
+    choices:
+      - label: "650"
+        correct: false
+      - label: "750"
+        correct: true
+      - label: "850"
+        correct: false
+    explanation: "1 000 − 257 ≈ 750. Le résultat exact est 746,5."
+
+  - id: math_2023_05
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Sans effectuer l'opération, 703 × 19,7 c'est à peu près..."
+    choices:
+      - label: "1 400"
+        correct: false
+      - label: "14 000"
+        correct: true
+      - label: "140 000"
+        correct: false
+    explanation: "700 × 20 = 14 000. Le résultat exact est 13 849,1."
+
+  - id: math_2023_06
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Sans effectuer l'opération, 203 : 1,9 c'est à peu près..."
+    choices:
+      - label: "100"
+        correct: true
+      - label: "150"
+        correct: false
+      - label: "200"
+        correct: false
+    explanation: "200 : 2 = 100. Le résultat exact est environ 106,8."
+
+  # --- Lire un nombre (Q10) ---
+  - id: math_2023_07
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Comment se lit le nombre 16 983,5 ?"
+    choices:
+      - label: "Mille-six-cent-nonante-huit unités et trente-cinq dixièmes"
+        correct: false
+      - label: "Seize-mille-neuf-cent-quatre-vingt-trois unités et trente-cinq dixièmes"
+        correct: false
+      - label: "Seize-mille-neuf-cent-quatre-vingts unités et trente-cinq centièmes"
+        correct: false
+      - label: "Seize-mille-neuf-cent-quatre-vingt-trois unités et cinq dixièmes"
+        correct: true
+    explanation: "16 983,5 se lit : seize-mille-neuf-cent-quatre-vingt-trois unités et cinq dixièmes (le 5 est au rang des dixièmes)."
+
+  # --- Propriétés des nombres (Q13) — première grille ---
+  - id: math_2023_08
+    year: 2023
+    subject: mathematiques
+    type: grid
+    gridMultiple: true
+    points: 3
+    question: "Pour chaque nombre, coche les propriétés correctes."
+    gridColumns:
+      - "Impair"
+      - "Multiple de 36"
+      - "Diviseur de 36"
+      - "Double de 36"
+    gridRows:
+      - label: "12"
+        correctColumns: [2]
+      - label: "72"
+        correctColumns: [1, 3]
+      - label: "87"
+        correctColumns: [0]
+    explanation: "12 : pair, pas multiple de 36, diviseur de 36 (36÷12=3), pas le double. 72 : pair, multiple de 36 (36×2=72), pas diviseur, et c'est le double de 36. 87 : impair, ni multiple ni diviseur de 36."
+
+  # --- Propriétés des nombres (Q13) — seconde grille ---
+  - id: math_2023_09
+    year: 2023
+    subject: mathematiques
+    type: grid
+    gridMultiple: true
+    points: 2
+    question: "Pour chaque nombre, coche les propriétés correctes."
+    gridColumns:
+      - "Pair"
+      - "Le tiers de 99"
+      - "Multiple de 99"
+      - "Diviseur de 99"
+      - "Premier"
+    gridRows:
+      - label: "33"
+        correctColumns: [1, 3]
+      - label: "17"
+        correctColumns: [4]
+    explanation: "33 : impair, 99÷3=33 donc tiers de 99, 99÷33=3 donc diviseur de 99, pas premier (33=3×11). 17 : impair, pas tiers de 99, pas multiple de 99, pas diviseur de 99, et 17 est premier."
+
+  # --- Divisibilité — 144 stylos (Q16) ---
+  - id: math_2023_10
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Un directeur d'école veut acheter des stylos pour ses 144 élèves (1 par élève). Les stylos sont vendus par boîte de 5, de 22 ou de 36. Quel modèle de boîte permet d'offrir un stylo à chaque élève sans qu'il y en ait de trop ?"
+    choices:
+      - label: "Boîte de 5 stylos"
+        correct: false
+      - label: "Boîte de 22 stylos"
+        correct: false
+      - label: "Boîte de 36 stylos"
+        correct: true
+    explanation: "144 ÷ 36 = 4 (exactement). 144 ÷ 5 = 28,8 (pas entier). 144 ÷ 22 = 6,54... (pas entier). Seule la boîte de 36 donne un nombre entier de boîtes."
+
+  # --- Soustraction commutative (Q17) ---
+  - id: math_2023_11
+    year: 2023
+    subject: mathematiques
+    type: true_false
+    points: 1
+    question: "100 − 12,5 donne le même résultat que 12,5 − 100."
+    choices:
+      - label: "Vrai"
+        correct: false
+      - label: "Faux"
+        correct: true
+    explanation: "La soustraction n'est pas commutative : 100 − 12,5 = 87,5 mais 12,5 − 100 n'est pas du tout la même chose. L'ordre des termes compte dans une soustraction."
+
+  # --- Vérifier transaction boulangerie (Q20b) ---
+  - id: math_2023_12
+    year: 2023
+    subject: mathematiques
+    type: qcm_multiple
+    points: 2
+    question: "Jean-Pierre achète 3 pains au chocolat à 1,25 €, 1 croissant à 1,20 € et 1 tarte à 19,50 €. Le total est 24,45 €. Il donne 25 € et reçoit 0,55 € de monnaie. Quelles opérations permettent de vérifier cette transaction ? (Deux réponses)"
+    choices:
+      - label: "24,45 + 0,55"
+        correct: true
+      - label: "24,45 − 0,55"
+        correct: false
+      - label: "25 − 0,55"
+        correct: true
+      - label: "25 + 0,55"
+        correct: false
+    explanation: "24,45 + 0,55 = 25 (le prix + la monnaie = le montant payé) ✓. 25 − 0,55 = 24,45 (le montant payé − la monnaie = le prix) ✓."
+
+  # --- Fractions entre 0,2 et 0,8 (Q21) ---
+  - id: math_2023_13
+    year: 2023
+    subject: mathematiques
+    type: qcm_multiple
+    points: 2
+    question: "Entoure les deux fractions que tu peux placer entre 0,2 et 0,8."
+    choices:
+      - label: "3/12"
+        correct: true
+      - label: "7/10"
+        correct: true
+      - label: "6/5"
+        correct: false
+      - label: "45/50"
+        correct: false
+      - label: "10/100"
+        correct: false
+    explanation: "3/12 = 0,25 (entre 0,2 et 0,8) ✓. 7/10 = 0,7 (entre 0,2 et 0,8) ✓. 6/5 = 1,2 (trop grand). 45/50 = 0,9 (trop grand). 10/100 = 0,1 (trop petit)."
+
+  # --- Décomposition 56 × 25 (Q25) ---
+  - id: math_2023_14
+    year: 2023
+    subject: mathematiques
+    type: qcm_multiple
+    points: 2
+    question: "Coche les deux opérations dont le résultat est équivalent à celui de 56 × 25."
+    choices:
+      - label: "(50 × 20) + (6 × 5)"
+        correct: false
+      - label: "(56 × 20) + (56 × 5)"
+        correct: true
+      - label: "(56 × 20) + 5"
+        correct: false
+      - label: "(56 × 100) : 4"
+        correct: true
+      - label: "(56 + 20) × 5"
+        correct: false
+    explanation: "56 × 25 = 1 400. (56 × 20) + (56 × 5) = 1 120 + 280 = 1 400 ✓. (56 × 100) : 4 = 5 600 : 4 = 1 400 ✓. Les autres ne donnent pas 1 400."
+
+  # ============================================
+  # CEB 2023 — GRANDEURS (Livret 6)
+  # ============================================
+
+  # --- Valeur d'un chiffre (Q14) ---
+  - id: math_2023_15
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Que représente le « 4 » dans 2,4 cm ?"
+    choices:
+      - label: "4 cm"
+        correct: false
+      - label: "40 cm"
+        correct: false
+      - label: "4 mm"
+        correct: true
+      - label: "40 mm"
+        correct: false
+    explanation: "Dans 2,4 cm, le 4 est au rang des dixièmes de cm. 1 dixième de cm = 1 mm, donc le 4 représente 4 mm."
+
+  - id: math_2023_16
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Que représente le « 2 » dans 12,5 l ?"
+    choices:
+      - label: "2 dl"
+        correct: false
+      - label: "2 dal"
+        correct: false
+      - label: "2 l"
+        correct: true
+      - label: "2 cm³"
+        correct: false
+    explanation: "Dans 12,5 l, le chiffre 2 est au rang des unités de litres. Il représente donc 2 l."
+
+  # --- Plus grande grandeur (Q20) ---
+  - id: math_2023_17
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Parmi ces grandeurs, laquelle est la plus grande ? 6 cl — 6,6 l — 66 ml — 660 dl"
+    choices:
+      - label: "6 cl"
+        correct: false
+      - label: "6,6 l"
+        correct: false
+      - label: "66 ml"
+        correct: false
+      - label: "660 dl"
+        correct: true
+    explanation: "6 cl = 60 ml. 6,6 l = 6 600 ml. 66 ml = 66 ml. 660 dl = 66 l = 66 000 ml. La plus grande est 660 dl."
+
+  - id: math_2023_18
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Parmi ces grandeurs, laquelle est la plus grande ? 12 mm — 120 m — 1,2 dm — 1 200 cm"
+    choices:
+      - label: "12 mm"
+        correct: false
+      - label: "120 m"
+        correct: true
+      - label: "1,2 dm"
+        correct: false
+      - label: "1 200 cm"
+        correct: false
+    explanation: "12 mm = 0,012 m. 120 m = 120 m. 1,2 dm = 0,12 m. 1 200 cm = 12 m. La plus grande est 120 m."
+
+  - id: math_2023_19
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Parmi ces grandeurs, laquelle est la plus grande ? 8,2 m² — 82 dm² — 820 cm² — 0,82 dam²"
+    choices:
+      - label: "8,2 m²"
+        correct: false
+      - label: "82 dm²"
+        correct: false
+      - label: "820 cm²"
+        correct: false
+      - label: "0,82 dam²"
+        correct: true
+    explanation: "8,2 m² = 8,2 m². 82 dm² = 0,82 m². 820 cm² = 0,082 m². 0,82 dam² = 82 m². La plus grande est 0,82 dam²."
+
+  # --- Pourcentages — geocaching Q1 ---
+  - id: math_2023_20
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Un parcours de géocaching fait 78 km. Jules a parcouru 39 km. Quel pourcentage du parcours a-t-il réalisé ?"
+    choices:
+      - label: "25 %"
+        correct: false
+      - label: "39 %"
+        correct: false
+      - label: "50 %"
+        correct: true
+      - label: "75 %"
+        correct: false
+    explanation: "39 km sur 78 km = 39/78 = 1/2 = 50 %."
+
+  - id: math_2023_21
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Un parcours de géocaching fait 78 km. Nora en a réalisé 10 %. Combien de kilomètres a-t-elle parcourus ?"
+    choices:
+      - label: "7,8 km"
+        correct: true
+      - label: "10 km"
+        correct: false
+      - label: "0,78 km"
+        correct: false
+      - label: "78 km"
+        correct: false
+    explanation: "10 % de 78 km = 78 × 10/100 = 7,8 km."
+
+  # --- Calcul de jours — Q2a ---
+  - id: math_2023_22
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Nous sommes le jeudi 29 juin 2023. Une sortie est prévue le mercredi 16 août 2023. Combien de jours séparent ces deux dates ?"
+    choices:
+      - label: "38 jours"
+        correct: false
+      - label: "48 jours"
+        correct: true
+      - label: "58 jours"
+        correct: false
+      - label: "45 jours"
+        correct: false
+    explanation: "Du 29 juin au 30 juin = 1 jour. Juillet = 31 jours. Du 1er au 16 août = 16 jours. Total : 1 + 31 + 16 = 48 jours."
+
+  # --- Classement masses — Q3b ---
+  - id: math_2023_23
+    year: 2023
+    subject: mathematiques
+    type: ordering
+    points: 1
+    question: "Classe ces trois objets du plus léger au plus lourd : sac à dos vide (330 g), carnet (325 g), veste de pluie (380 g)."
+    choices:
+      - label: "Carnet (325 g)"
+        correct: false
+      - label: "Sac à dos vide (330 g)"
+        correct: false
+      - label: "Veste de pluie (380 g)"
+        correct: false
+    correctOrder: [0, 1, 2]
+    explanation: "325 g < 330 g < 380 g. Du plus léger au plus lourd : carnet, sac à dos vide, veste de pluie."
+
+  # --- Durée moyenne — Q4 ---
+  - id: math_2023_24
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Nora a marché pendant une semaine. Voici les durées : lundi 37 min, mardi 0 min, mercredi 25 min, jeudi 9 min, vendredi 0 min, samedi 13 min, dimanche 42 min. Quelle est la durée moyenne de marche journalière ?"
+    choices:
+      - label: "21 minutes"
+        correct: false
+      - label: "18 minutes"
+        correct: true
+      - label: "25 minutes"
+        correct: false
+      - label: "14 minutes"
+        correct: false
+    explanation: "Total : 37 + 0 + 25 + 9 + 0 + 13 + 42 = 126 minutes. Moyenne : 126 ÷ 7 = 18 minutes."
+
+  # --- Proportionnalité pas — Q6 ---
+  - id: math_2023_25
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Pour une même distance, quand le moniteur fait 3 pas, Nora en fait 4. Le podomètre du moniteur indique 480 pas. Combien de pas Nora a-t-elle effectués ?"
+    choices:
+      - label: "360 pas"
+        correct: false
+      - label: "540 pas"
+        correct: false
+      - label: "640 pas"
+        correct: true
+      - label: "720 pas"
+        correct: false
+    explanation: "480 ÷ 3 = 160 groupes de pas. Nora fait 4 pas par groupe : 160 × 4 = 640 pas."
+
+  # --- Prix location vélo — Q7c ---
+  - id: math_2023_26
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "La location d'un vélo électrique coûte 1 € de forfait plus 0,15 € par minute. Axel loue un vélo pendant 45 minutes. Combien paie-t-il au total ?"
+    choices:
+      - label: "6,75 €"
+        correct: false
+      - label: "7,75 €"
+        correct: true
+      - label: "7,50 €"
+        correct: false
+      - label: "8,25 €"
+        correct: false
+    explanation: "Forfait : 1 €. Minutes : 45 × 0,15 = 6,75 €. Total : 1 + 6,75 = 7,75 €."
+
+  # --- Préfixe hecto — Q8a ---
+  - id: math_2023_27
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Que signifie toujours le préfixe « hecto » ?"
+    choices:
+      - label: "5 ×"
+        correct: false
+      - label: "10 ×"
+        correct: false
+      - label: "100 ×"
+        correct: true
+      - label: "500 ×"
+        correct: false
+    explanation: "Le préfixe « hecto » signifie toujours « 100 fois ». Par exemple, 1 hectolitre = 100 litres, 1 hectomètre = 100 mètres."
+
+  # --- 5 hl en litres — Q8b ---
+  - id: math_2023_28
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Combien de litres font 5 hectolitres ?"
+    choices:
+      - label: "5"
+        correct: false
+      - label: "10"
+        correct: false
+      - label: "100"
+        correct: false
+      - label: "500"
+        correct: true
+    explanation: "1 hectolitre = 100 litres, donc 5 hl = 5 × 100 = 500 litres."
+
+  # --- Boîtes dans caissette — Q11 ---
+  - id: math_2023_29
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Une caissette mesure 20 cm × 25 cm × 10 cm. Combien de petites boîtes cubiques de 5 cm de côté peut-on y placer au maximum ?"
+    choices:
+      - label: "20"
+        correct: false
+      - label: "30"
+        correct: false
+      - label: "40"
+        correct: true
+      - label: "50"
+        correct: false
+    explanation: "Le long de 20 cm : 4 cubes. Le long de 25 cm : 5 cubes. Le long de 10 cm : 2 cubes. Total : 4 × 5 × 2 = 40 boîtes."
+
+  # --- Fractions — Q12 ---
+  - id: math_2023_30
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quel est le résultat de 1/4 + 3/8 ?"
+    choices:
+      - label: "4/12"
+        correct: false
+      - label: "4/8"
+        correct: false
+      - label: "5/8"
+        correct: true
+      - label: "3/12"
+        correct: false
+    explanation: "1/4 = 2/8, donc 2/8 + 3/8 = 5/8."
+
+  - id: math_2023_31
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quel est le résultat de 1/2 − 1/6 ?"
+    choices:
+      - label: "0/4"
+        correct: false
+      - label: "1/3"
+        correct: true
+      - label: "2/8"
+        correct: false
+      - label: "1/4"
+        correct: false
+    explanation: "1/2 = 3/6, donc 3/6 − 1/6 = 2/6 = 1/3."
+
+  # --- Volume 1 m³ — Q18 ---
+  - id: math_2023_32
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Un pavé droit mesure 1 m × 2 m × ? m et a un volume de 1 m³. Quelle est la mesure manquante ?"
+    choices:
+      - label: "1 m"
+        correct: false
+      - label: "0,5 m"
+        correct: true
+      - label: "0,25 m"
+        correct: false
+      - label: "2 m"
+        correct: false
+    explanation: "Volume = longueur × largeur × hauteur. 1 × 2 × ? = 1 m³. Donc ? = 1 ÷ 2 = 0,5 m."
+
+  # ============================================
+  # CEB 2023 — NOMBRES ET OPÉRATIONS (Livret 8, suite)
+  # ============================================
+
+  # --- Écrire des nombres (Q5) ---
+  - id: math_2023_33
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Comment écrit-on en chiffres « 3 unités de mille et 9 unités » ?"
+    choices:
+      - label: "39"
+        correct: false
+      - label: "3 900"
+        correct: false
+      - label: "3 009"
+        correct: true
+      - label: "3 090"
+        correct: false
+    explanation: "3 unités de mille = 3 000. 9 unités = 9. Total : 3 000 + 9 = 3 009."
+
+  - id: math_2023_34
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Comment écrit-on en chiffres « 7 dizaines et 5 dixièmes » ?"
+    choices:
+      - label: "75"
+        correct: false
+      - label: "70,5"
+        correct: true
+      - label: "7,5"
+        correct: false
+      - label: "705"
+        correct: false
+    explanation: "7 dizaines = 70. 5 dixièmes = 0,5. Total : 70 + 0,5 = 70,5."
+
+  # --- Encadrement (Q6) ---
+  - id: math_2023_35
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Parmi les nombres suivants, lequel peut se placer entre 2,2 et 2,3 ?"
+    choices:
+      - label: "2,015"
+        correct: false
+      - label: "2,105"
+        correct: false
+      - label: "2,25"
+        correct: true
+      - label: "2"
+        correct: false
+    explanation: "2,25 est compris entre 2,2 et 2,3. Les autres sont en dehors de cet intervalle."
+
+  # --- Tables et chaises (Q7) ---
+  - id: math_2023_36
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quand on joint des tables : 1 table = 4 chaises, 2 tables = 6 chaises, 3 tables = 8 chaises. Combien de chaises peut-on placer si on joint 7 tables ?"
+    choices:
+      - label: "14 chaises"
+        correct: false
+      - label: "16 chaises"
+        correct: true
+      - label: "18 chaises"
+        correct: false
+      - label: "28 chaises"
+        correct: false
+    explanation: "La suite est 4, 6, 8... On ajoute 2 chaises par table supplémentaire. Formule : 2 × n + 2. Pour 7 tables : 2 × 7 + 2 = 16 chaises."
+
+  - id: math_2023_37
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quand on joint des tables : 1 table = 4 chaises, 2 tables = 6 chaises, 3 tables = 8 chaises. Combien de tables faut-il joindre pour placer 20 chaises ?"
+    choices:
+      - label: "8 tables"
+        correct: false
+      - label: "9 tables"
+        correct: true
+      - label: "10 tables"
+        correct: false
+      - label: "5 tables"
+        correct: false
+    explanation: "Formule : chaises = 2 × tables + 2. Donc 20 = 2 × tables + 2, soit tables = (20 − 2) ÷ 2 = 9 tables."
+
+  # --- Clés USB (Q8) ---
+  - id: math_2023_38
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 2
+    question: "Dominique a une clé USB de 32 Go remplie au 1/4 et une clé de 64 Go remplie à 1/2. Il transfère tout sur un disque dur de 250 Go. Combien de Go restent disponibles sur le disque dur ?"
+    choices:
+      - label: "202 Go"
+        correct: false
+      - label: "210 Go"
+        correct: true
+      - label: "218 Go"
+        correct: false
+      - label: "226 Go"
+        correct: false
+    explanation: "Clé 32 Go au 1/4 : 32 × 1/4 = 8 Go. Clé 64 Go à 1/2 : 64 × 1/2 = 32 Go. Total transféré : 8 + 32 = 40 Go. Reste : 250 − 40 = 210 Go."
+
+  # --- Classement fractions (Q9) ---
+  - id: math_2023_39
+    year: 2023
+    subject: mathematiques
+    type: ordering
+    points: 2
+    question: "Classe ces nombres dans l'ordre croissant : 1/2, 0,6, 5/3, 1/5, 1."
+    choices:
+      - label: "1/2"
+        correct: false
+      - label: "0,6"
+        correct: false
+      - label: "5/3"
+        correct: false
+      - label: "1/5"
+        correct: false
+      - label: "1"
+        correct: false
+    correctOrder: [3, 0, 1, 4, 2]
+    explanation: "1/5 = 0,2. 1/2 = 0,5. 0,6 = 0,6. 1 = 1. 5/3 ≈ 1,67. Ordre : 1/5 < 1/2 < 0,6 < 1 < 5/3."
+
+  # --- Centaines entières (Q11b) ---
+  - id: math_2023_40
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Combien y a-t-il de centaines entières dans 3 692,74 ?"
+    choices:
+      - label: "6"
+        correct: false
+      - label: "36"
+        correct: true
+      - label: "369"
+        correct: false
+      - label: "3 692"
+        correct: false
+    explanation: "3 692,74 ÷ 100 = 36,9274. Il y a donc 36 centaines entières dans 3 692,74."
+
+  # --- Agrafes (Q18) ---
+  - id: math_2023_41
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Une boîte contient 1 080 agrafes réparties en 12 barrettes identiques. Combien d'agrafes contient une barrette ?"
+    choices:
+      - label: "80"
+        correct: false
+      - label: "90"
+        correct: true
+      - label: "100"
+        correct: false
+      - label: "108"
+        correct: false
+    explanation: "1 080 ÷ 12 = 90 agrafes par barrette."
+
+  # --- Opération réciproque (Q19a) ---
+  - id: math_2023_42
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "64,7 + 43,3 = 108. Quelle est l'opération réciproque qui permet de vérifier ce résultat ?"
+    choices:
+      - label: "108 + 43,3"
+        correct: false
+      - label: "108 − 43,3"
+        correct: true
+      - label: "108 × 43,3"
+        correct: false
+      - label: "64,7 − 43,3"
+        correct: false
+    explanation: "L'opération réciproque de l'addition est la soustraction : 108 − 43,3 = 64,7 ✓."
+
+  # --- Multiplications dérivées (Q22) ---
+  - id: math_2023_43
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Si 21 × 43 = 903, quel est le résultat de 2,1 × 43 ?"
+    choices:
+      - label: "9,03"
+        correct: false
+      - label: "90,3"
+        correct: true
+      - label: "903"
+        correct: false
+      - label: "9 030"
+        correct: false
+    explanation: "2,1 = 21 ÷ 10. Donc 2,1 × 43 = (21 × 43) ÷ 10 = 903 ÷ 10 = 90,3."
+
+  # ============================================
+  # CEB 2023 — SOLIDES ET FIGURES (Livret 3)
+  # ============================================
+
+  # --- Somme des angles (Q9b) ---
+  - id: math_2023_44
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quelle est la somme des angles d'un parallélogramme ?"
+    choices:
+      - label: "180°"
+        correct: false
+      - label: "270°"
+        correct: false
+      - label: "360°"
+        correct: true
+      - label: "540°"
+        correct: false
+    explanation: "Tout quadrilatère (y compris le parallélogramme) a une somme d'angles de 360°."
+
+  - id: math_2023_45
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quelle est la somme des angles d'un triangle ?"
+    choices:
+      - label: "90°"
+        correct: false
+      - label: "180°"
+        correct: true
+      - label: "270°"
+        correct: false
+      - label: "360°"
+        correct: false
+    explanation: "La somme des angles de tout triangle est toujours égale à 180°."
+
+  # --- Bâtonnets et boules (Q15a) ---
+  - id: math_2023_46
+    year: 2023
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "On dispose de 12 bâtonnets (arêtes) et 8 boules de plasticine (sommets). Quel solide peut-on construire avec tout ce matériel ?"
+    choices:
+      - label: "Un tétraèdre (pyramide à base triangulaire)"
+        correct: false
+      - label: "Un cube"
+        correct: true
+      - label: "Un octaèdre"
+        correct: false
+      - label: "Un prisme pentagonal"
+        correct: false
+    explanation: "Le cube possède 12 arêtes et 8 sommets. Le tétraèdre a 6 arêtes/4 sommets. L'octaèdre a 12 arêtes/6 sommets. Le prisme pentagonal a 15 arêtes/10 sommets."
+
+  # ============================================
+  # CEB 2022 — MATHÉMATIQUES
+  # Livret 6 (Grandeurs), Livret 8 (Nombres), Livret 3 (Solides)
+  # ============================================
+
+  # ── Livret 6 : Grandeurs ───────────────────────────────────────────
+
+  - id: math_2022_01
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Entoure la représentation où la partie grisée vaut 3/8."
+    choices:
+      - label: "Une bande de 8 cases avec 3 cases grisées"
+        correct: true
+      - label: "Un quadrillage 8×8 avec une partie grisée"
+        correct: false
+      - label: "Un groupe d'hexagones dont certains sont coloriés"
+        correct: false
+      - label: "Un cercle avec un secteur colorié"
+        correct: false
+    explanation: "3/8 signifie 3 parts sur 8 parts égales. La bande divisée en 8 cases dont 3 sont grisées représente exactement 3/8."
+
+  - id: math_2022_02
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Calcule : 10 % de 600 = ?"
+    choices:
+      - label: "6"
+        correct: false
+      - label: "60"
+        correct: true
+      - label: "600"
+        correct: false
+      - label: "6 000"
+        correct: false
+    explanation: "10 % de 600 = 600 × 10 / 100 = 60."
+
+  - id: math_2022_03
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Calcule : 100 % de 600 = ?"
+    choices:
+      - label: "60"
+        correct: false
+      - label: "600"
+        correct: true
+      - label: "6 000"
+        correct: false
+      - label: "60 000"
+        correct: false
+    explanation: "100 % de 600 = 600. Prendre 100 % d'un nombre revient à prendre la totalité."
+
+  - id: math_2022_04
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Calcule : 150 % de 600 = ?"
+    choices:
+      - label: "300"
+        correct: false
+      - label: "600"
+        correct: false
+      - label: "900"
+        correct: true
+      - label: "1 200"
+        correct: false
+    explanation: "150 % de 600 = 600 × 150 / 100 = 900. C'est 100 % (600) + 50 % (300) = 900."
+
+  - id: math_2022_05
+    year: 2022
+    subject: mathematiques
+    type: grid
+    points: 3
+    question: "Associe chaque préfixe d'unité de mesure à sa signification."
+    gridColumns:
+      - "1 000 fois plus grande"
+      - "10 fois plus petite"
+      - "100 fois plus petite"
+    gridRows:
+      - label: "kilo"
+        correctColumns: [0]
+      - label: "déci"
+        correctColumns: [1]
+      - label: "centi"
+        correctColumns: [2]
+    explanation: "Kilo = 1 000 fois plus grand (1 km = 1 000 m). Déci = 10 fois plus petit (1 dm = 0,1 m). Centi = 100 fois plus petit (1 cm = 0,01 m)."
+
+  - id: math_2022_06
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "La longueur d'un autocar est d'environ..."
+    choices:
+      - label: "10 m"
+        correct: true
+      - label: "100 m"
+        correct: false
+      - label: "1 000 m"
+        correct: false
+    explanation: "Un autocar mesure environ 10 à 12 mètres. 100 m serait un terrain de football et 1 000 m = 1 km."
+
+  - id: math_2022_07
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "La durée d'un film au cinéma est d'environ..."
+    choices:
+      - label: "15 min"
+        correct: false
+      - label: "105 min"
+        correct: true
+      - label: "1 500 min"
+        correct: false
+    explanation: "Un film dure généralement entre 90 et 120 minutes, soit environ 105 minutes (1h45)."
+
+  - id: math_2022_08
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Un livret de quelques pages en papier A4 pèse environ..."
+    choices:
+      - label: "5 grammes"
+        correct: false
+      - label: "50 grammes"
+        correct: true
+      - label: "500 grammes"
+        correct: false
+    explanation: "Un livret de quelques pages pèse environ 50 grammes. 5 g c'est le poids d'une feuille, 500 g c'est un livre épais."
+
+  - id: math_2022_09
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "104 dm est équivalent à quelle mesure ?"
+    choices:
+      - label: "10,4 cm"
+        correct: false
+      - label: "10,4 mm"
+        correct: false
+      - label: "10,4 dam"
+        correct: false
+      - label: "10,4 m"
+        correct: true
+    explanation: "1 dm = 0,1 m, donc 104 dm = 104 × 0,1 m = 10,4 m."
+
+  - id: math_2022_10
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "104 dm² (décimètres carrés) est équivalent à quelle mesure ?"
+    choices:
+      - label: "10 400 cm²"
+        correct: true
+      - label: "10 400 mm²"
+        correct: false
+      - label: "10 400 dam²"
+        correct: false
+      - label: "10 400 m²"
+        correct: false
+    explanation: "1 dm² = 100 cm², donc 104 dm² = 104 × 100 = 10 400 cm²."
+
+  - id: math_2022_11
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "104 dm³ (décimètres cubes) est équivalent à quelle mesure ?"
+    choices:
+      - label: "104 cm³"
+        correct: false
+      - label: "1 040 cm³"
+        correct: false
+      - label: "10 400 cm³"
+        correct: false
+      - label: "104 000 cm³"
+        correct: true
+    explanation: "1 dm³ = 1 000 cm³, donc 104 dm³ = 104 × 1 000 = 104 000 cm³."
+
+  - id: math_2022_12
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Un gâteau doit rester 40 minutes dans le four. On le met dans le four à 08h56. À quelle heure devra-t-on le sortir du four ?"
+    choices:
+      - label: "09h26"
+        correct: false
+      - label: "09h36"
+        correct: true
+      - label: "09h46"
+        correct: false
+      - label: "09h56"
+        correct: false
+    explanation: "08h56 + 40 min = 08h56 + 4 min (pour arriver à 09h00) + 36 min = 09h36."
+
+  - id: math_2022_13
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Le jardinier repique les plants de fraisiers le 28 avril. Il récolte les premières fraises le 7 juin. Combien de jours se sont écoulés ?"
+    choices:
+      - label: "30 jours"
+        correct: false
+      - label: "40 jours"
+        correct: true
+      - label: "42 jours"
+        correct: false
+      - label: "50 jours"
+        correct: false
+    explanation: "Du 28 avril au 30 avril = 2 jours. Mai = 31 jours. Du 1er au 7 juin = 7 jours. Total = 2 + 31 + 7 = 40 jours."
+
+  - id: math_2022_14
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Le village de Bardange compte 640 habitants. Sa population augmente de 40 % pendant les vacances d'été. Combien de personnes résident dans ce village pendant les vacances ?"
+    choices:
+      - label: "680"
+        correct: false
+      - label: "256"
+        correct: false
+      - label: "896"
+        correct: true
+      - label: "960"
+        correct: false
+    explanation: "40 % de 640 = 256. Population totale = 640 + 256 = 896 personnes."
+
+  - id: math_2022_15
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Une boîte de sorbet contient 20 boules. Combien de boîtes faut-il acheter pour réaliser des coupes de 3 boules pour 25 personnes ?"
+    choices:
+      - label: "3 boîtes"
+        correct: false
+      - label: "4 boîtes"
+        correct: true
+      - label: "5 boîtes"
+        correct: false
+      - label: "6 boîtes"
+        correct: false
+    explanation: "Il faut 25 × 3 = 75 boules. 75 / 20 = 3,75. Il faut donc 4 boîtes."
+
+  # ── Livret 8 : Nombres et opérations ───────────────────────────────
+
+  - id: math_2022_16
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Sans effectuer l'opération 41 × 49, coche le produit le plus proche."
+    choices:
+      - label: "1 600"
+        correct: false
+      - label: "1 800"
+        correct: false
+      - label: "2 000"
+        correct: true
+      - label: "2 200"
+        correct: false
+    explanation: "41 × 49 est proche de 40 × 50 = 2 000. Le résultat exact est 2 009."
+
+  - id: math_2022_17
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Sans effectuer l'opération, entoure la réponse la plus proche de 32,4 × 9,9."
+    choices:
+      - label: "3,24"
+        correct: false
+      - label: "32,4"
+        correct: false
+      - label: "324"
+        correct: true
+      - label: "3 240"
+        correct: false
+    explanation: "32,4 × 9,9 est proche de 32,4 × 10 = 324."
+
+  - id: math_2022_18
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Sans effectuer l'opération, estime le résultat de 6 720 ÷ 9,9."
+    choices:
+      - label: "67,2"
+        correct: false
+      - label: "672"
+        correct: true
+      - label: "6 720"
+        correct: false
+      - label: "67 200"
+        correct: false
+    explanation: "6 720 ÷ 9,9 est proche de 6 720 ÷ 10 = 672."
+
+  - id: math_2022_19
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Dans le nombre 105 040,07 il y a trois zéros. Si on BARRE un zéro pour rendre le nombre le plus GRAND possible, quel zéro faut-il barrer ?"
+    choices:
+      - label: "Le zéro des dizaines de milliers"
+        correct: false
+      - label: "Le zéro des dizaines"
+        correct: false
+      - label: "Le zéro après la virgule (dixièmes)"
+        correct: true
+    explanation: "En barrant le zéro des dixièmes, on obtient 105 040,7 qui est le plus grand nombre possible."
+
+  - id: math_2022_20
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Dans le nombre 105 040,07 il y a trois zéros. Si on BARRE un zéro pour rendre le nombre le plus PETIT possible, quel zéro faut-il barrer ?"
+    choices:
+      - label: "Le zéro des dizaines de milliers"
+        correct: true
+      - label: "Le zéro des dizaines"
+        correct: false
+      - label: "Le zéro après la virgule (dixièmes)"
+        correct: false
+    explanation: "En barrant le zéro des dizaines de milliers, le nombre devient 15 040,07 qui est le plus petit possible."
+
+  - id: math_2022_21
+    year: 2022
+    subject: mathematiques
+    type: qcm_multiple
+    points: 1
+    question: "Voici une suite de nombres : 0, 12, 24, 36, 48, 60, 72, 84. Coche les TROIS propositions correctes. Tous ces nombres sont..."
+    choices:
+      - label: "diviseurs de 12"
+        correct: false
+      - label: "multiples de 12"
+        correct: true
+      - label: "premiers"
+        correct: false
+      - label: "impairs"
+        correct: false
+      - label: "pairs"
+        correct: true
+      - label: "entiers"
+        correct: true
+    explanation: "Ce sont des multiples de 12 (0×12, 1×12, 2×12...). Ils sont tous pairs et entiers."
+
+  - id: math_2022_22
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Voici un nombre écrit en toutes lettres : 'deux-cent-septante-trois millièmes'. Coche le même nombre écrit en chiffres."
+    choices:
+      - label: "0,00273"
+        correct: false
+      - label: "0,273"
+        correct: true
+      - label: "270,003"
+        correct: false
+      - label: "273,001"
+        correct: false
+      - label: "273 000"
+        correct: false
+    explanation: "Deux-cent-septante-trois millièmes = 273/1000 = 0,273."
+
+  - id: math_2022_23
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Parmi les nombres suivants, lequel peut se placer entre 6,01 et 6,5 ?"
+    choices:
+      - label: "6,66"
+        correct: false
+      - label: "6,06"
+        correct: true
+      - label: "6,6"
+        correct: false
+      - label: "6,006"
+        correct: false
+    explanation: "6,06 est le seul nombre compris entre 6,01 et 6,5."
+
+  - id: math_2022_24
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Parmi les nombres suivants, lequel peut se placer entre 6 et 6,01 ?"
+    choices:
+      - label: "6,66"
+        correct: false
+      - label: "6,06"
+        correct: false
+      - label: "6,6"
+        correct: false
+      - label: "6,006"
+        correct: true
+    explanation: "6,006 est le seul nombre compris entre 6 et 6,01."
+
+  - id: math_2022_25
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Parmi les nombres suivants, lequel peut se placer entre 6,5 et 6,650 ?"
+    choices:
+      - label: "6,66"
+        correct: false
+      - label: "6,06"
+        correct: false
+      - label: "6,6"
+        correct: true
+      - label: "6,006"
+        correct: false
+    explanation: "6,6 est le seul nombre compris entre 6,5 et 6,650."
+
+  - id: math_2022_26
+    year: 2022
+    subject: mathematiques
+    type: qcm_multiple
+    points: 2
+    question: "Quels sont les deux nombres qui se situent entre 2 et 3 ? Choisis parmi : 2/3, 3/2, 3,2, 2,32, 5/2."
+    choices:
+      - label: "2/3"
+        correct: false
+      - label: "3/2"
+        correct: false
+      - label: "3,2"
+        correct: false
+      - label: "2,32"
+        correct: true
+      - label: "5/2"
+        correct: true
+    explanation: "2/3 ≈ 0,67. 3/2 = 1,5. 3,2 > 3. 2,32 et 5/2 (= 2,5) sont entre 2 et 3."
+
+  - id: math_2022_27
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "2 640 ÷ 36 = 73 reste 12. Coche la seule opération qui permet de vérifier cette division."
+    choices:
+      - label: "(12 + 73) × 36"
+        correct: false
+      - label: "(2 640 ÷ 73) − 12"
+        correct: false
+      - label: "(73 × 36) + 12"
+        correct: true
+      - label: "73 × 36"
+        correct: false
+    explanation: "Vérification : dividende = (quotient × diviseur) + reste → 2 640 = (73 × 36) + 12."
+
+  - id: math_2022_28
+    year: 2022
+    subject: mathematiques
+    type: grid
+    points: 4
+    question: "Associe chaque situation de jeu de plateau à l'opération correspondante."
+    gridColumns:
+      - "? + 5 = 25"
+      - "? − 25 = 5"
+      - "5 + 25 = ?"
+      - "25 − 5 = ?"
+    gridRows:
+      - label: "Pion case 25, recule de 5 cases"
+        correctColumns: [3]
+      - label: "Arrive case 25, avait avancé de 5"
+        correctColumns: [0]
+      - label: "Arrive case 5, avance de 25"
+        correctColumns: [2]
+      - label: "Retourne case 5, recule de 25"
+        correctColumns: [1]
+    explanation: "Case 25 recule 5 → 25−5=?. Arrive 25 avancé 5 → ?+5=25. Case 5 avance 25 → 5+25=?. Retourne 5 reculé 25 → ?−25=5."
+
+  - id: math_2022_29
+    year: 2022
+    subject: mathematiques
+    type: qcm_multiple
+    points: 1
+    question: "Parmi les nombres suivants, entoure les trois multiples de 9 : 12, 36, 109, 270, 369, 1 900."
+    choices:
+      - label: "12"
+        correct: false
+      - label: "36"
+        correct: true
+      - label: "109"
+        correct: false
+      - label: "270"
+        correct: true
+      - label: "369"
+        correct: true
+      - label: "1 900"
+        correct: false
+    explanation: "36 = 9×4. 270 = 9×30. 369 = 9×41. Critère : la somme des chiffres est un multiple de 9."
+
+  - id: math_2022_30
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Parmi les nombres suivants, lequel n'est PAS un diviseur de 64 ? Nombres : 2, 4, 12, 16, 32, 64."
+    choices:
+      - label: "2"
+        correct: false
+      - label: "4"
+        correct: false
+      - label: "12"
+        correct: true
+      - label: "16"
+        correct: false
+      - label: "32"
+        correct: false
+      - label: "64"
+        correct: false
+    explanation: "64/12 = 5,333... donc 12 n'est pas un diviseur de 64. Tous les autres divisent 64 exactement."
+
+  - id: math_2022_31
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "On transforme le diviseur 4,5 en 45 (en le multipliant par 10). Pour que la division reste équivalente, on doit aussi transformer le dividende 13 698. Quel est le nouveau dividende ?"
+    choices:
+      - label: "1 369,8"
+        correct: false
+      - label: "13 698"
+        correct: false
+      - label: "136 980"
+        correct: true
+      - label: "1 369 800"
+        correct: false
+    explanation: "Si on multiplie le diviseur par 10, il faut aussi multiplier le dividende par 10 : 13 698 × 10 = 136 980."
+
+  - id: math_2022_32
+    year: 2022
+    subject: mathematiques
+    type: grid
+    points: 5
+    question: "Place le signe qui convient (<, = ou >) entre chaque paire de nombres."
+    gridColumns:
+      - "<"
+      - "="
+      - ">"
+    gridRows:
+      - label: "quarante-deux dixièmes ___ quatre unités et trois dixièmes"
+        correctColumns: [0]
+      - label: "235 dixièmes ___ 23,5"
+        correctColumns: [1]
+      - label: "4,20 ___ quatre vingtièmes"
+        correctColumns: [2]
+      - label: "0,125 ___ un huitième"
+        correctColumns: [1]
+      - label: "234/100 ___ 23,4"
+        correctColumns: [0]
+    explanation: "4,2 < 4,3. 23,5 = 23,5. 4,2 > 0,2 (4/20). 0,125 = 1/8. 2,34 < 23,4."
+
+  - id: math_2022_33
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Sous trois taches se trouve le même nombre. Coche la seule opération où la tache recouvre un nombre DIFFÉRENT.\n\n(1) 4 000 − 152 = ■\n(2) 4 000 − ■ = 152\n(3) ■ − 152 = 4 000\n(4) ■ + 152 = 4 000"
+    choices:
+      - label: "4 000 − 152 = ■"
+        correct: false
+      - label: "4 000 − ■ = 152"
+        correct: false
+      - label: "■ − 152 = 4 000"
+        correct: true
+      - label: "■ + 152 = 4 000"
+        correct: false
+    explanation: "Dans (1), (2) et (4) : ■ = 3 848. Dans (3) : ■ = 4 152. L'opération (3) cache un nombre différent."
+
+  # ── Livret 3 : Solides et figures ──────────────────────────────────
+
+  - id: math_2022_34
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Quel polygone peut-on construire avec trois réglettes de même longueur ?"
+    choices:
+      - label: "Un triangle isocèle"
+        correct: false
+      - label: "Un triangle équilatéral"
+        correct: true
+      - label: "Un triangle rectangle"
+        correct: false
+      - label: "Un triangle scalène"
+        correct: false
+    explanation: "Avec trois réglettes de même longueur, on forme un triangle dont les 3 côtés sont égaux : c'est un triangle équilatéral."
+
+  - id: math_2022_35
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "On observe un assemblage de réglettes formant un polygone à 5 côtés. Quel est le nom de ce polygone ?"
+    choices:
+      - label: "Un pentagone"
+        correct: true
+      - label: "Un hexagone"
+        correct: false
+      - label: "Un quadrilatère"
+        correct: false
+      - label: "Un octogone"
+        correct: false
+    explanation: "Un polygone à 5 côtés s'appelle un pentagone."
+
+  - id: math_2022_36
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "Un parallélogramme n'est pas un rectangle si..."
+    choices:
+      - label: "ses côtés opposés sont parallèles"
+        correct: false
+      - label: "il n'a pas d'angle droit"
+        correct: true
+      - label: "ses côtés opposés sont de même longueur"
+        correct: false
+      - label: "il a 4 côtés"
+        correct: false
+    explanation: "Un parallélogramme devient un rectangle quand il possède au moins un angle droit. Sans angle droit, il reste un parallélogramme."
+
+  - id: math_2022_37
+    year: 2022
+    subject: mathematiques
+    type: grid
+    points: 4
+    question: "Pour chaque description, identifie le polygone correspondant."
+    gridColumns:
+      - "Parallélogramme"
+      - "Losange"
+      - "Triangle isocèle"
+      - "Trapèze"
+    gridRows:
+      - label: "4 côtés parallèles deux à deux, 2 angles aigus et 2 angles obtus"
+        correctColumns: [0]
+      - label: "4 côtés de même longueur, 2 angles aigus et 2 angles obtus"
+        correctColumns: [1]
+      - label: "3 côtés dont 2 de même longueur"
+        correctColumns: [2]
+      - label: "4 côtés dont 2 et seulement 2 côtés sont parallèles"
+        correctColumns: [3]
+    explanation: "Parallélogramme : côtés // deux à deux. Losange : 4 côtés égaux. Triangle isocèle : 2 côtés égaux. Trapèze : exactement 2 côtés parallèles."
+
+  - id: math_2022_38
+    year: 2022
+    subject: mathematiques
+    type: qcm_single
+    points: 1
+    question: "En tournant autour d'un cube, sans y toucher, on peut compter 5 faces visibles. Combien de faces visibles peut-on compter en tournant autour d'un assemblage de 3 cubes posés en L ?"
+    choices:
+      - label: "11"
+        correct: false
+      - label: "13"
+        correct: true
+      - label: "15"
+        correct: false
+      - label: "17"
+        correct: false
+    explanation: "3 cubes × 5 faces visibles − 2 faces collées = 15 − 2 = 13 faces visibles."

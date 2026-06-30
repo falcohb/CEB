@@ -1,0 +1,94 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Sélection de mission{% endblock %}
+
+{% block body %}
+<div class="mb-10" data-controller="dashboard">
+    <div class="flex items-center gap-3 mb-1">
+        <div data-dashboard-target="bullet" class="w-1.5 h-1.5 bg-ceb-gold shadow-[0_0_6px_rgba(255,170,0,0.6)] rotate-45"></div>
+        <span class="font-mono text-[13px] uppercase text-ceb-gold/60 tracking-[0.2em]">Briefing de mission</span>
+    </div>
+    <h1 class="font-heading text-3xl font-bold uppercase tracking-[0.1em]">Sélectionne ta zone d'opération</h1>
+    <p data-dashboard-target="typewriter" class="text-white/40 font-heading text-base uppercase tracking-[0.15em] mt-1">Choisis une matière ou lance un mix tactique</p>
+</div>
+
+<form method="post" action="{{ path('quiz_start') }}">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-3 max-w-3xl mx-auto mb-8">
+        {% set subjectMeta = {
+            'mathematiques': {icon: '🧮', label: 'Mathématiques', code: 'MATH'},
+            'eveil_histoire_geo': {icon: '🌍', label: 'Éveil — Histoire/Géo', code: 'HIST'},
+            'sciences': {icon: '🔬', label: 'Sciences', code: 'SCI'}
+        } %}
+
+        {% for subject in subjects %}
+            {% set meta = subjectMeta[subject] %}
+            {% set p = progress[subject] ?? {total: 0, answered: 0, remaining: 0, percentage: 0, complete: false} %}
+            <label class="mission-card {{ p.complete ? 'opacity-50 pointer-events-none' : 'cursor-pointer' }}">
+                <input type="radio" name="subject" value="{{ subject }}" class="peer hidden" {{ p.complete ? 'disabled' : '' }}>
+                <div class="mission-panel tac-card p-5 flex items-center gap-4 transition-all">
+                    <div class="mission-indicator w-2.5 h-2.5 border border-white/15 rotate-45 shrink-0 transition-all"></div>
+                    <div class="flex-1">
+                        <div class="flex items-center gap-2">
+                            <span class="text-xl">{{ meta.icon }}</span>
+                            <h3 class="mission-label font-heading text-base font-semibold uppercase tracking-[0.1em] transition-colors">{{ meta.label }}</h3>
+                        </div>
+                        <div class="mt-2">
+                            <div class="power-gauge !h-1.5 !border-0" style="background: rgba(255,255,255,0.06)">
+                                <div class="power-gauge-fill !animate-none" style="width: {{ p.percentage }}%"></div>
+                            </div>
+                            <div class="flex justify-between items-center mt-1">
+                                <span class="font-mono text-[13px] text-white/40">{{ p.answered }}/{{ p.total }} maîtrisées</span>
+                                {% if p.complete %}
+                                    <span class="font-mono text-[13px] text-ceb-cyber font-bold uppercase">Complet</span>
+                                {% elseif p.remaining < 20 and p.remaining > 0 %}
+                                    <span class="font-mono text-[13px] text-ceb-gold/60">{{ p.remaining }} restantes</span>
+                                {% else %}
+                                    <span class="font-mono text-[13px] text-white/30">{{ p.percentage }}%</span>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                    <span class="font-mono text-[13px] text-white/40 tracking-wider">{{ meta.code }}</span>
+                </div>
+            </label>
+        {% endfor %}
+
+        {% set pm = progress['mixed'] ?? {total: 0, answered: 0, remaining: 0, percentage: 0, complete: false} %}
+        <label class="mission-card {{ pm.complete ? 'opacity-50 pointer-events-none' : 'cursor-pointer' }} md:col-span-2">
+            <input type="radio" name="subject" value="mixed" class="peer hidden" {{ pm.complete ? 'disabled' : '' }}>
+            <div class="mission-panel tac-card tac-corners tac-corners-gold p-5 flex items-center gap-4 transition-all">
+                <div class="mission-indicator w-2.5 h-2.5 border border-ceb-gold/30 rotate-45 shrink-0 transition-all"></div>
+                <div class="flex-1">
+                    <div class="flex items-center gap-2">
+                        <span class="text-xl">🎲</span>
+                        <h3 class="mission-label font-heading text-base font-semibold uppercase tracking-[0.1em] transition-colors">Mix tactique</h3>
+                    </div>
+                    <p class="text-sm text-white/50 font-mono mt-0.5">Questions de toutes les matières</p>
+                    <div class="mt-2">
+                        <div class="power-gauge !h-1.5 !border-0" style="background: rgba(255,255,255,0.06)">
+                            <div class="power-gauge-fill !animate-none" style="width: {{ pm.percentage }}%"></div>
+                        </div>
+                        <div class="flex justify-between items-center mt-1">
+                            <span class="font-mono text-[13px] text-white/40">{{ pm.answered }}/{{ pm.total }} maîtrisées</span>
+                            {% if pm.complete %}
+                                <span class="font-mono text-[13px] text-ceb-cyber font-bold uppercase">Complet</span>
+                            {% elseif pm.remaining < 20 and pm.remaining > 0 %}
+                                <span class="font-mono text-[13px] text-ceb-gold/60">{{ pm.remaining }} restantes</span>
+                            {% else %}
+                                <span class="font-mono text-[13px] text-white/30">{{ pm.percentage }}%</span>
+                            {% endif %}
+                        </div>
+                    </div>
+                </div>
+                <span class="font-mono text-[13px] text-white/40 tracking-wider">ALL</span>
+            </div>
+        </label>
+    </div>
+
+    <div class="text-center">
+        <button type="submit" class="tac-btn tac-btn-filled">
+            Déploiement
+        </button>
+    </div>
+</form>
+{% endblock %}

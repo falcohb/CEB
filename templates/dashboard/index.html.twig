@@ -1,0 +1,110 @@
+{% extends 'base.html.twig' %}
+
+{% block title %}Tableau de bord{% endblock %}
+
+{% block body %}
+{% if player is null %}
+    <div class="text-center py-20">
+        <div class="w-3 h-3 bg-ceb-danger shadow-[0_0_8px_rgba(255,59,59,0.6)] rotate-45 mx-auto mb-6"></div>
+        <p class="font-heading text-lg uppercase tracking-[0.15em] text-white/50 mb-4">Système non initialisé</p>
+        <p class="text-white/30 font-mono text-sm">Exécuter <code class="text-ceb-cyan px-2 py-1 border border-ceb-cyan/20 bg-ceb-cyan/5">php bin/console app:init-game</code></p>
+    </div>
+{% else %}
+<div data-controller="dashboard">
+    {# Welcome banner #}
+    <div class="mb-10">
+        <div class="flex items-center gap-3 mb-1">
+            <div data-dashboard-target="bullet" class="w-1.5 h-1.5 bg-ceb-cyber shadow-[0_0_6px_rgba(0,255,136,0.6)] rotate-45"></div>
+            <span class="font-mono text-[13px] uppercase text-ceb-cyber/60 tracking-[0.2em]">Opérateur en ligne</span>
+        </div>
+        <h1 class="font-heading text-3xl font-bold uppercase tracking-[0.08em]">
+            Salut <span class="text-ceb-cyan">{{ player.name }}</span>
+        </h1>
+        <p data-dashboard-target="typewriter" class="text-white/40 font-heading text-base uppercase tracking-[0.15em] mt-1">Prêt à conquérir le CEB ?</p>
+    </div>
+
+    {# XP Bar #}
+    <div class="tac-card tac-corners p-5 mb-8">
+        {% include '_partials/_xp_bar.html.twig' with {player: player, xpProgress: xpProgress} %}
+    </div>
+
+    {# Stats HUD grid #}
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-8">
+        <div class="tac-card p-4 text-center">
+            <div data-dashboard-target="counter" data-value="{{ player.level }}" class="font-mono text-3xl font-bold text-ceb-cyan">0</div>
+            <div class="font-heading text-[13px] uppercase tracking-[0.2em] text-white/50 mt-1">Niveau</div>
+        </div>
+        <div class="tac-card p-4 text-center">
+            <div data-dashboard-target="counter" data-value="{{ player.totalXp }}" class="font-mono text-3xl font-bold text-ceb-gold">0</div>
+            <div class="font-heading text-[13px] uppercase tracking-[0.2em] text-white/50 mt-1">XP Total</div>
+        </div>
+        <div class="tac-card p-4 text-center">
+            <div data-dashboard-target="counter" data-value="{{ player.bestStreak }}" class="font-mono text-3xl font-bold text-ceb-cyber">0</div>
+            <div class="font-heading text-[13px] uppercase tracking-[0.2em] text-white/50 mt-1">Meilleur streak</div>
+        </div>
+        <div class="tac-card p-4 text-center">
+            <div data-dashboard-target="counter" data-value="{{ player.totalSessions }}" class="font-mono text-3xl font-bold text-ceb-secondary-light">0</div>
+            <div class="font-heading text-[13px] uppercase tracking-[0.2em] text-white/50 mt-1">Sessions</div>
+        </div>
+    </div>
+
+    {# Launch quiz CTA #}
+    <div class="tac-card tac-corners tac-corners-gold p-8 text-center mb-8">
+        <div class="w-2 h-2 bg-ceb-gold shadow-[0_0_8px_rgba(255,170,0,0.6)] rotate-45 mx-auto mb-4"></div>
+        <h2 class="font-heading text-xl font-bold uppercase tracking-[0.15em] mb-2">Lancer une mission</h2>
+        <p class="text-white/50 text-base mb-6 font-mono">20 questions — XP — Badges — Gloire</p>
+        <a href="{{ path('quiz_start') }}" class="tac-btn tac-btn-gold">
+            Démarrer
+        </a>
+    </div>
+
+    {# Recent badges #}
+    {% if recentBadges is not empty %}
+    <div class="mb-8">
+        <div class="flex items-center gap-3 mb-4">
+            <div class="h-px flex-1 bg-gradient-to-r from-ceb-cyan/20 to-transparent"></div>
+            <h3 class="font-heading text-sm uppercase tracking-[0.2em] text-ceb-cyan">Badges récents</h3>
+            <div class="h-px flex-1 bg-gradient-to-l from-ceb-cyan/20 to-transparent"></div>
+        </div>
+        <div class="grid grid-cols-3 gap-3">
+            {% for badge in recentBadges %}
+                {% include '_partials/_badge_card.html.twig' with {badge: badge} %}
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+
+    {# Recent sessions #}
+    {% if recentSessions is not empty %}
+    <div>
+        <div class="flex items-center gap-3 mb-4">
+            <div class="h-px flex-1 bg-gradient-to-r from-ceb-cyan/20 to-transparent"></div>
+            <h3 class="font-heading text-sm uppercase tracking-[0.2em] text-ceb-cyan">Missions récentes</h3>
+            <div class="h-px flex-1 bg-gradient-to-l from-ceb-cyan/20 to-transparent"></div>
+        </div>
+        <div class="space-y-2">
+            {% for session in recentSessions %}
+            <a href="{{ path('quiz_results', {id: session.id}) }}"
+               class="tac-card flex items-center justify-between p-4 group hover:border-ceb-cyan/20">
+                <div class="flex items-center gap-3">
+                    <div class="w-1 h-1 bg-ceb-cyan/40 rotate-45 group-hover:bg-ceb-cyan transition-colors"></div>
+                    <span class="font-heading text-sm uppercase tracking-[0.1em]">{{ session.subject }}</span>
+                    <span class="text-white/40 text-sm font-mono">{{ session.completedAt|date('d/m/Y H:i') }}</span>
+                </div>
+                <div class="flex items-center gap-4">
+                    <span class="font-mono text-base font-bold {{ session.score >= 18 ? 'text-ceb-cyber' : (session.score >= 14 ? 'text-ceb-gold' : 'text-ceb-danger') }}">
+                        {{ session.score }}/{{ session.totalQuestions }}
+                    </span>
+                    <span class="font-mono text-sm text-ceb-gold">+{{ session.xpEarned }} XP</span>
+                    <span class="text-white/20 group-hover:text-ceb-cyan transition-colors text-sm font-heading uppercase tracking-wider">
+                        Détails &rarr;
+                    </span>
+                </div>
+            </a>
+            {% endfor %}
+        </div>
+    </div>
+    {% endif %}
+</div>
+{% endif %}
+{% endblock %}

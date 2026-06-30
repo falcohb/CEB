@@ -1,0 +1,1434 @@
+questions:
+  # ── CEB 2024 — Des traces du passé ──────────────────────────────
+  - id: eveil_2024_05
+    year: 2024
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "L'hypocauste est une trace du passé qui nous renseigne sur une technique que l'Humain utilisait pour..."
+    choices:
+      - label: "s'instruire"
+        correct: false
+      - label: "s'alimenter"
+        correct: false
+      - label: "se distraire"
+        correct: false
+      - label: "se loger"
+        correct: true
+    explanation: "L'hypocauste est un système de chauffage par le sol utilisé dans les villas romaines. C'est une technique liée à l'habitat (se loger)."
+
+  # ── CEB 2024 — Des paysages ─────────────────────────────────────
+  - id: eveil_2024_13
+    year: 2024
+    subject: eveil_histoire_geo
+    type: grid
+    points: 2
+    question: "La forêt est un milieu caractérisé par l'exubérance de sa végétation. Pour chaque proposition, indique s'il s'agit d'un atout ou d'une contrainte pour l'Humain."
+    gridColumns:
+      - "Atout"
+      - "Contrainte"
+    gridRows:
+      - label: "L'exubérance de sa végétation rend possible la préservation de nombreuses espèces animales et végétales"
+        correctColumns: [0]
+      - label: "L'exubérance de sa végétation rend possible la réduction des gaz à effets de serre"
+        correctColumns: [0]
+    explanation: "Les deux propositions sont des atouts : la forêt préserve la biodiversité et absorbe le CO₂."
+
+  # ── CEB 2023 — La tête dans les étoiles ─────────────────────────
+  - id: eveil_2023_08
+    year: 2023
+    subject: eveil_histoire_geo
+    type: grid
+    points: 2
+    question: "Place chaque personnage de l'histoire de l'astronomie dans le tableau. Ptolémée (vers 100-168, Haute-Égypte), Hubble (1889-1953, américain), Copernic (1473-1543, polonais)."
+    gridColumns:
+      - "Antiquité"
+      - "Temps modernes"
+      - "Époque contemporaine"
+    gridRows:
+      - label: "Ptolémée (Haute-Égypte)"
+        correctColumns: [0]
+      - label: "Copernic (Pologne)"
+        correctColumns: [1]
+      - label: "Hubble (États-Unis)"
+        correctColumns: [2]
+    explanation: "Ptolémée (vers 100-168) = Antiquité. Copernic (1473-1543) = Temps modernes. Hubble (1889-1953) = Époque contemporaine."
+
+  # ── CEB 2023 — Des cartes de Belgique ───────────────────────────
+  # ── CEB 2023 — Garde-robe du Manneken-Pis ───────────────────────
+  - id: eveil_2023_10
+    year: 2023
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Où se situe l'océan Atlantique ?"
+    choices:
+      - label: "Entre l'Amérique et l'Afrique/Europe"
+        correct: true
+      - label: "Entre l'Asie et l'Amérique"
+        correct: false
+      - label: "Au sud de l'Afrique"
+        correct: false
+      - label: "Au nord de l'Australie"
+        correct: false
+    explanation: "L'océan Atlantique se situe entre le continent américain à l'ouest et l'Europe/Afrique à l'est."
+
+  # ── CEB 2023 — La tête dans les étoiles (suite Q8) ─────────────
+  - id: eveil_2023_13
+    year: 2023
+    subject: eveil_histoire_geo
+    type: grid
+    points: 2
+    question: "Situe chaque personnage dans la bonne période historique."
+    gridColumns:
+      - "Moyen Âge"
+      - "Époque contemporaine"
+    gridRows:
+      - label: "Abu Mahmud Al-Khujandi, astronome perse (10e siècle)"
+        correctColumns: [0]
+      - label: "Georges Lemaître, astronome belge, théorie du Big Bang (1927)"
+        correctColumns: [1]
+    explanation: "Al-Khujandi (10e siècle) vivait au Moyen Âge. Georges Lemaître (1927) est de l'Époque contemporaine."
+
+  - id: eveil_2023_14
+    year: 2023
+    subject: eveil_histoire_geo
+    type: grid
+    points: 2
+    question: "Isaac Newton, astronome anglais, présente son télescope à la société royale d'astronomie en 1672. Situe ces évènements par rapport à cette date."
+    gridColumns:
+      - "Avant 1672"
+      - "Après 1672"
+    gridRows:
+      - label: "L'invention de l'imprimerie"
+        correctColumns: [0]
+      - label: "La signature du Traité de Rome"
+        correctColumns: [1]
+    explanation: "L'invention de l'imprimerie (Gutenberg, vers 1450) a eu lieu avant 1672. La signature du Traité de Rome (1957) a eu lieu après 1672."
+
+  - id: eveil_2023_15
+    year: 2023
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "La planète Neptune a été découverte en 1846. Parmi ces scientifiques, lequel vivait au moment de cette découverte ?"
+    choices:
+      - label: "Stephen Hawking (physicien américain, 20e et 21e siècles)"
+        correct: false
+      - label: "Angeline Stickney (mathématicienne américaine, 19e siècle)"
+        correct: true
+      - label: "Christiaan Huygens (astronome hollandais, 17e siècle)"
+        correct: false
+      - label: "Edmond Halley (astronome anglais, 17e et 18e siècles)"
+        correct: false
+      - label: "Nicole-Reine Étable (astronome française, 18e siècle)"
+        correct: false
+    explanation: "La découverte de Neptune (1846) se situe au 19e siècle. Seule Angeline Stickney, mathématicienne du 19e siècle, vivait à cette époque. Les autres avaient déjà vécu ou n'étaient pas encore nés."
+
+  # ── Questions générales ─────────────────────────────────────────
+  - id: eveil_2024_17
+    year: 2024
+    subject: eveil_histoire_geo
+    type: ordering
+    points: 2
+    question: "Replace ces événements historiques dans l'ordre chronologique."
+    choices:
+      - label: "La Révolution française (1789)"
+        correct: false
+      - label: "L'indépendance de la Belgique (1830)"
+        correct: false
+      - label: "La Première Guerre mondiale (1914)"
+        correct: false
+      - label: "La chute du mur de Berlin (1989)"
+        correct: false
+    correctOrder: [0, 1, 2, 3]
+    explanation: "Révolution française (1789) → Indépendance de la Belgique (1830) → Première Guerre mondiale (1914) → Chute du mur de Berlin (1989)."
+
+  - id: eveil_2024_18
+    year: 2024
+    subject: eveil_histoire_geo
+    type: true_false
+    points: 1
+    question: "La Belgique a trois régions : la Région wallonne, la Région flamande et la Région de Bruxelles-Capitale."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "C'est exact, la Belgique est divisée en trois régions."
+
+  - id: eveil_2025_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "En quelle année la Belgique est-elle devenue indépendante ?"
+    choices:
+      - label: "1789"
+        correct: false
+      - label: "1815"
+        correct: false
+      - label: "1830"
+        correct: true
+      - label: "1850"
+        correct: false
+    explanation: "La Belgique a proclamé son indépendance en 1830."
+
+  - id: eveil_2025_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: true_false
+    points: 1
+    question: "Le point le plus haut de Belgique est le Signal de Botrange."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "Le Signal de Botrange (694 m) dans les Hautes Fagnes est le point culminant de la Belgique."
+
+  - id: eveil_2025_03
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Dans l'hémisphère nord, lors de quel moment de l'année le jour est-il le plus long ?"
+    choices:
+      - label: "L'équinoxe d'automne"
+        correct: false
+      - label: "Le solstice d'hiver"
+        correct: false
+      - label: "L'équinoxe de printemps"
+        correct: false
+      - label: "Le solstice d'été"
+        correct: true
+    explanation: "Le solstice d'été (vers le 21 juin) est le jour le plus long de l'année dans l'hémisphère nord."
+
+  - id: eveil_2025_04
+    year: 2025
+    subject: eveil_histoire_geo
+    type: true_false
+    points: 1
+    question: "Lors du solstice d'été chez nous (Belgique), c'est l'hiver à Buenos Aires (hémisphère sud)."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "Les saisons sont inversées entre les hémisphères : quand c'est l'été dans l'hémisphère nord, c'est l'hiver dans l'hémisphère sud."
+
+  - id: eveil_2023_11
+    year: 2023
+    subject: eveil_histoire_geo
+    type: qcm_multiple
+    points: 2
+    question: "Quels pays sont voisins de la Belgique ? (Plusieurs réponses possibles)"
+    choices:
+      - label: "France"
+        correct: true
+      - label: "Allemagne"
+        correct: true
+      - label: "Pays-Bas"
+        correct: true
+      - label: "Luxembourg"
+        correct: true
+    explanation: "La Belgique est voisine de la France, de l'Allemagne, du Luxembourg et des Pays-Bas."
+
+  - id: eveil_2023_12
+    year: 2023
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quel cours d'eau traverse la ville de Bruxelles ?"
+    choices:
+      - label: "La Meuse"
+        correct: false
+      - label: "L'Escaut"
+        correct: false
+      - label: "La Senne"
+        correct: true
+      - label: "La Sambre"
+        correct: false
+    explanation: "La Senne est la rivière qui traverse Bruxelles, bien qu'elle soit aujourd'hui en grande partie voûtée."
+
+  # ── CEB 2025 — Des œuvres d'art célèbres ─────────────────────────
+  # ── CEB 2025 — Des milieux naturels ────────────────────────────────
+  - id: eveil_2025_09
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "L'Europe et l'Amérique sont séparées par un milieu naturel. C'est..."
+    choices:
+      - label: "une forêt"
+        correct: false
+      - label: "un océan"
+        correct: true
+      - label: "une mer"
+        correct: false
+      - label: "une chaîne de montagnes"
+        correct: false
+    explanation: "L'océan Atlantique sépare l'Europe et l'Amérique."
+
+  - id: eveil_2025_10
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Sur une photo de la piste de ski du Mont des Brumes, en province de Liège, quel milieu naturel est visible ?"
+    choices:
+      - label: "Mer"
+        correct: false
+      - label: "Désert"
+        correct: false
+      - label: "Montagne"
+        correct: true
+      - label: "Forêt"
+        correct: false
+    explanation: "Le Mont des Brumes est un relief montagneux dans les Hautes Fagnes en province de Liège, où l'on peut pratiquer le ski."
+
+  # ── CEB 2025 — L'architecture militaire ────────────────────────────
+  - id: eveil_2025_11
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Sébastien Le Prestre, marquis de Vauban, est né le 1er mai 1633 et mort le 30 mars 1707. Quelle est la période historique conventionnelle durant laquelle Vauban a vécu ?"
+    choices:
+      - label: "Préhistoire"
+        correct: false
+      - label: "Antiquité"
+        correct: false
+      - label: "Moyen Âge"
+        correct: false
+      - label: "Temps modernes"
+        correct: true
+      - label: "Époque contemporaine"
+        correct: false
+    explanation: "Vauban (1633-1707) a vécu durant les Temps modernes (période conventionnelle de 1453 à 1789)."
+
+  # ── CEB 2025 — Des paysages (Dinant) ───────────────────────────────
+  # ── CEB 2025 — Des paysages (Pays de Herve) ────────────────────────
+  # ── CEB 2025 — Les expositions universelles ────────────────────────
+  - id: eveil_2025_21
+    year: 2025
+    subject: eveil_histoire_geo
+    type: true_false
+    points: 1
+    question: "La première exposition universelle a eu lieu au Royaume-Uni en 1851."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "La première Exposition universelle s'est tenue à Londres (Royaume-Uni) en 1851, dans le Crystal Palace."
+
+  - id: eveil_2025_22
+    year: 2025
+    subject: eveil_histoire_geo
+    type: true_false
+    points: 1
+    question: "L'Atomium a été détruit après l'Expo 58 de Bruxelles."
+    choices:
+      - label: "Vrai"
+        correct: false
+      - label: "Faux"
+        correct: true
+    explanation: "L'Atomium n'a pas été détruit. Il est toujours debout à Bruxelles et est devenu un symbole de la ville."
+
+  # ============================================
+  # CEB 2022 — ÉVEIL FORMATION HISTORIQUE ET GÉOGRAPHIQUE
+  # Livret 5 — /60 pts
+  # ============================================
+
+  # ── Question 1 : Un manuel d'histoire ──────────────────────────────
+  - id: eveil_2022_01
+    year: 2022
+    subject: eveil_histoire_geo
+    type: grid
+    points: 3
+    question: "Voici la table des matières d'un manuel d'histoire. Associe chaque information à la page correcte."
+    gridColumns:
+      - "Page 25"
+      - "Page 11"
+      - "Page 26"
+    gridRows:
+      - label: "Le travail dans les champs au Moyen Âge"
+        correctColumns: [0]
+      - label: "Le début du travail des métaux dans nos régions"
+        correctColumns: [1]
+      - label: "La population urbaine au Moyen Âge"
+        correctColumns: [2]
+    explanation: "Dans la table des matières : 'Le paysan, homme de la terre' est à la page 25. 'Les débuts de la métallurgie' est à la page 11. 'Le bourgeois, homme de la ville' est à la page 26."
+
+  # ── Question 2a : Personnages historiques belges ────────────────────
+  - id: eveil_2022_02
+    year: 2022
+    subject: eveil_histoire_geo
+    type: grid
+    points: 3
+    question: "Associe chaque personnage historique belge à la description et à la période qui lui correspondent."
+    gridColumns:
+      - "Chef de tribu gauloise — Antiquité"
+      - "Empereur des Francs — Moyen Âge"
+      - "Premier Roi des Belges — Époque contemporaine"
+    gridRows:
+      - label: "Ambiorix"
+        correctColumns: [0]
+      - label: "Charlemagne"
+        correctColumns: [1]
+      - label: "Léopold Ier"
+        correctColumns: [2]
+    explanation: "Ambiorix était un chef de tribu gauloise (les Éburons) à l'Antiquité. Charlemagne était Empereur des Francs au Moyen Âge. Léopold Ier était le premier Roi des Belges à l'époque contemporaine."
+
+  # ── Question 2b : Timbres-poste et évènements ──────────────────────
+  - id: eveil_2022_03
+    year: 2022
+    subject: eveil_histoire_geo
+    type: grid
+    points: 2
+    question: "Pour chaque timbre-poste, associe-le à l'évènement historique correspondant."
+    gridColumns:
+      - "La signature du Traité de Rome"
+      - "La Première Guerre mondiale"
+    gridRows:
+      - label: "Timbre 1 : Création de la Communauté économique européenne en 1957"
+        correctColumns: [0]
+      - label: "Timbre 2 : Le repli des troupes belges de Liège sur Namur en 1914"
+        correctColumns: [1]
+    explanation: "Le timbre sur la CEE en 1957 correspond à la signature du Traité de Rome. Le timbre sur le repli en 1914 correspond à la Première Guerre mondiale."
+
+  # ── Question 2c : Solvay — évènements marquants ────────────────────
+  - id: eveil_2022_04
+    year: 2022
+    subject: eveil_histoire_geo
+    type: qcm_multiple
+    points: 1
+    question: "Ernest Solvay, chimiste belge, a vécu de 1838 à 1922. Coche tous les évènements marquants qui se sont déroulés durant sa vie."
+    choices:
+      - label: "Indépendance de la Belgique (1830)"
+        correct: false
+      - label: "Première Guerre mondiale (1914-1918)"
+        correct: true
+      - label: "Seconde Guerre mondiale (1940-1945)"
+        correct: false
+      - label: "Signature du Traité de Rome (1957)"
+        correct: false
+    explanation: "Solvay a vécu de 1838 à 1922. Seule la Première Guerre mondiale (1914-1918) s'est déroulée durant sa vie."
+
+  # ── Question 2c : Annie Cordy — évènements marquants ───────────────
+  - id: eveil_2022_05
+    year: 2022
+    subject: eveil_histoire_geo
+    type: qcm_multiple
+    points: 1
+    question: "Annie Cordy, chanteuse et comédienne belge, a vécu de 1928 à 2020. Coche tous les évènements marquants qui se sont déroulés durant sa vie."
+    choices:
+      - label: "Indépendance de la Belgique (1830)"
+        correct: false
+      - label: "Première Guerre mondiale (1914-1918)"
+        correct: false
+      - label: "Seconde Guerre mondiale (1940-1945)"
+        correct: true
+      - label: "Signature du Traité de Rome (1957)"
+        correct: true
+      - label: "Premier homme dans l'espace (1961)"
+        correct: true
+    explanation: "Annie Cordy a vécu de 1928 à 2020. La Seconde Guerre mondiale, la signature du Traité de Rome et le premier homme dans l'espace se sont tous déroulés durant sa vie."
+
+  # ── Question 3 : Modes de vie ──────────────────────────────────────
+  - id: eveil_2022_06
+    year: 2022
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Voici un tableau de synthèse : fin des famines, constructions en matériaux durs, urbanisation, électricité, révolution industrielle, essor des sciences, bourgeoisie, patrons, ouvriers, premiers droits sociaux. De quelle période s'agit-il ?"
+    choices:
+      - label: "Au temps des premiers agriculteurs"
+        correct: false
+      - label: "Au temps des Gallo-Romains"
+        correct: false
+      - label: "Au temps du développement des villes"
+        correct: false
+      - label: "Au temps des sociétés industrielles"
+        correct: true
+    explanation: "La révolution industrielle, l'électricité, l'urbanisation, la bourgeoisie et les ouvriers sont des caractéristiques du temps des sociétés industrielles."
+
+  # ── Question 4b : Période des châteaux ─────────────────────────────
+  - id: eveil_2022_07
+    year: 2022
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Les châteaux de Lavaux-Sainte-Anne (1244) et de Rochefort (1155) ont été construits durant une même période historique. Laquelle ?"
+    choices:
+      - label: "L'Antiquité"
+        correct: false
+      - label: "Le Moyen Âge"
+        correct: true
+      - label: "Les Temps modernes"
+        correct: false
+      - label: "La Période contemporaine"
+        correct: false
+    explanation: "Les dates 1155 et 1244 se situent toutes deux au Moyen Âge (du 5e au 15e siècle)."
+
+  - id: eveil_2022_15
+    year: 2022
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Marco Polo, marchand italien, est né en 1254. Marco Polo est né au..."
+    choices:
+      - label: "12e siècle"
+        correct: false
+      - label: "13e siècle"
+        correct: true
+      - label: "14e siècle"
+        correct: false
+      - label: "15e siècle"
+        correct: false
+    explanation: "1254 se situe au 13e siècle (1201-1300)."
+
+  # ── Question 7c : Magellan ─────────────────────────────────────────
+  - id: eveil_2022_16
+    year: 2022
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Fernand de Magellan découvre un passage entre l'Atlantique et le Pacifique en 1520. C'est au..."
+    choices:
+      - label: "14e siècle"
+        correct: false
+      - label: "15e siècle"
+        correct: false
+      - label: "16e siècle"
+        correct: true
+      - label: "17e siècle"
+        correct: false
+    explanation: "1520 se situe au 16e siècle (1501-1600)."
+
+  # ── Question 9b : Caractéristique d'un désert ──────────────────────
+  - id: eveil_2022_18
+    year: 2022
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quelle est la caractéristique principale d'un désert ?"
+    choices:
+      - label: "Pentes fortes et relief accidenté"
+        correct: false
+      - label: "Vaste terrain couvert d'arbres"
+        correct: false
+      - label: "Rareté des précipitations"
+        correct: true
+      - label: "Altitude nulle (0 mètre)"
+        correct: false
+    explanation: "La caractéristique principale d'un désert est la rareté des précipitations (moins de 250 mm par an)."
+
+  # ── Question 9c : Montagne — atouts et contraintes ─────────────────
+  - id: eveil_2022_19
+    year: 2022
+    subject: eveil_histoire_geo
+    type: grid
+    points: 4
+    question: "La montagne est un milieu caractérisé par de fortes pentes. Pour chaque proposition, indique s'il s'agit d'un atout ou d'une contrainte."
+    gridColumns:
+      - "Atout"
+      - "Contrainte"
+    gridRows:
+      - label: "Les pentes rendent les routes très sinueuses et très étroites."
+        correctColumns: [1]
+      - label: "Les pentes rendent possible la production d'hydroélectricité."
+        correctColumns: [0]
+      - label: "Les pentes et le froid provoquent des glissements de terrain."
+        correctColumns: [1]
+      - label: "Les pentes et l'altitude permettent la pratique de certaines activités sportives."
+        correctColumns: [0]
+    explanation: "Routes sinueuses = contrainte. Hydroélectricité = atout. Glissements de terrain = contrainte. Sports (ski, escalade) = atout."
+
+  - id: eveil_2022_24
+    year: 2022
+    subject: eveil_histoire_geo
+    type: grid
+    points: 5
+    question: "Observe les cartes des attractions touristiques naturelles en Wallonie et de la Belgique politique. Pour chaque affirmation, coche la proposition correcte."
+    gridColumns:
+      - "Vrai"
+      - "Faux"
+      - "On ne peut pas le dire"
+    gridRows:
+      - label: "La province du Brabant wallon compte le plus d'attractions naturelles."
+        correctColumns: [1]
+      - label: "Il y a au moins sept attractions naturelles en province de Liège."
+        correctColumns: [0]
+      - label: "Il n'y a pas d'attraction naturelle en Région de Bruxelles-Capitale."
+        correctColumns: [2]
+      - label: "C'est dans la province de Namur qu'il y a le plus d'attractions naturelles."
+        correctColumns: [1]
+      - label: "La province de Hainaut compte plus d'attractions naturelles que la province de Luxembourg."
+        correctColumns: [1]
+    explanation: "Le Brabant wallon a peu d'attractions (FAUX). Liège en a plus de 7 (VRAI). La carte ne couvre pas Bruxelles (on ne peut pas le dire). Namur n'en a pas le plus (FAUX). Le Hainaut en a moins que le Luxembourg (FAUX)."
+
+  # ── Seconde Guerre mondiale — questions complémentaires ──────────
+  - id: eveil_ww2_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "En quelle année la Seconde Guerre mondiale a-t-elle commencé ?"
+    choices:
+      - label: "1935"
+        correct: false
+      - label: "1939"
+        correct: true
+      - label: "1942"
+        correct: false
+      - label: "1945"
+        correct: false
+    explanation: "La Seconde Guerre mondiale a commencé le 1er septembre 1939 avec l'invasion de la Pologne par l'Allemagne nazie."
+
+  - id: eveil_ww2_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Combien de temps environ la Belgique a-t-elle été occupée par l'Allemagne durant la Seconde Guerre mondiale ?"
+    choices:
+      - label: "1 an"
+        correct: false
+      - label: "2 ans"
+        correct: false
+      - label: "4 ans"
+        correct: true
+      - label: "6 ans"
+        correct: false
+    explanation: "La Belgique a été occupée de mai 1940 à septembre 1944, soit environ 4 ans."
+
+  - id: eveil_ww2_03
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Pendant l'occupation, les Belges devaient utiliser des « timbres de ravitaillement ». À quoi servaient-ils ?"
+    choices:
+      - label: "À envoyer du courrier gratuitement"
+        correct: false
+      - label: "À obtenir une quantité limitée de nourriture et de produits"
+        correct: true
+      - label: "À payer moins cher dans les magasins"
+        correct: false
+      - label: "À voyager librement en train"
+        correct: false
+    explanation: "Pendant la guerre, la nourriture était rationnée. Chaque famille recevait des timbres qui donnaient droit à une quantité limitée de pain, beurre, viande, etc."
+
+  - id: eveil_ww2_04
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quel pays a principalement libéré la Belgique en septembre 1944 ?"
+    choices:
+      - label: "La France"
+        correct: false
+      - label: "Les États-Unis"
+        correct: false
+      - label: "Le Royaume-Uni"
+        correct: true
+      - label: "La Russie"
+        correct: false
+    explanation: "Ce sont principalement les troupes britanniques et canadiennes qui ont libéré la Belgique en septembre 1944, avec le soutien des forces américaines dans les Ardennes."
+
+  - id: eveil_ww2_05
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quelle grande bataille s'est déroulée dans les Ardennes belges durant l'hiver 1944-1945 ?"
+    choices:
+      - label: "La bataille de Dunkerque"
+        correct: false
+      - label: "La bataille de Stalingrad"
+        correct: false
+      - label: "La bataille des Ardennes"
+        correct: true
+      - label: "La bataille de Normandie"
+        correct: false
+    explanation: "La bataille des Ardennes (décembre 1944 – janvier 1945) fut la dernière grande offensive allemande. Elle a causé d'importantes destructions dans des villes comme Bastogne et La Roche-en-Ardenne."
+
+  # ── Construction européenne — questions complémentaires ──────────
+  - id: eveil_eu_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Combien de pays ont fondé la Communauté économique européenne (CEE) en signant le Traité de Rome en 1957 ?"
+    choices:
+      - label: "4"
+        correct: false
+      - label: "6"
+        correct: true
+      - label: "10"
+        correct: false
+      - label: "12"
+        correct: false
+    explanation: "Les 6 pays fondateurs sont la Belgique, la France, l'Allemagne, l'Italie, le Luxembourg et les Pays-Bas."
+
+  - id: eveil_eu_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Combien d'étoiles figurent sur le drapeau de l'Union européenne ?"
+    choices:
+      - label: "6, comme les pays fondateurs"
+        correct: false
+      - label: "12, symbole d'unité et d'harmonie"
+        correct: true
+      - label: "15, comme les premiers pays membres"
+        correct: false
+      - label: "27, une par pays membre"
+        correct: false
+    explanation: "Le drapeau européen comporte 12 étoiles dorées disposées en cercle sur fond bleu. Ce nombre ne change pas quand de nouveaux pays rejoignent l'Union : il symbolise l'unité et l'harmonie."
+
+  - id: eveil_eu_03
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Comment s'appelle la monnaie commune utilisée dans une grande partie des pays de l'Union européenne ?"
+    choices:
+      - label: "Le franc"
+        correct: false
+      - label: "Le dollar"
+        correct: false
+      - label: "L'euro"
+        correct: true
+      - label: "La livre"
+        correct: false
+    explanation: "L'euro est la monnaie commune de la zone euro. Les pièces et billets en euros sont utilisés depuis le 1er janvier 2002. La Belgique fait partie de la zone euro."
+
+  - id: eveil_eu_04
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quelle ville est considérée comme la capitale de l'Union européenne, où siègent la Commission européenne et le Conseil ?"
+    choices:
+      - label: "Paris"
+        correct: false
+      - label: "Berlin"
+        correct: false
+      - label: "Bruxelles"
+        correct: true
+      - label: "Luxembourg"
+        correct: false
+    explanation: "Bruxelles, en Belgique, accueille les principales institutions européennes : la Commission européenne et le Conseil de l'Union européenne. Le Parlement européen siège à Strasbourg et à Bruxelles."
+
+  - id: eveil_eu_05
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Combien de pays font partie de l'Union européenne en 2025 ?"
+    choices:
+      - label: "12"
+        correct: false
+      - label: "20"
+        correct: false
+      - label: "27"
+        correct: true
+      - label: "30"
+        correct: false
+    explanation: "L'Union européenne compte 27 pays membres depuis le départ du Royaume-Uni en 2020 (Brexit). La Belgique en est membre fondateur."
+
+  # ── Rois des Belges — questions complémentaires ─────────────────
+  - id: eveil_rois_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Qui fut le premier Roi des Belges, monté sur le trône en 1831 après l'indépendance de la Belgique ?"
+    choices:
+      - label: "Albert Ier"
+        correct: false
+      - label: "Léopold Ier"
+        correct: true
+      - label: "Philippe"
+        correct: false
+      - label: "Baudouin Ier"
+        correct: false
+    explanation: "Léopold Ier, prince allemand d'origine, est devenu le premier Roi des Belges le 21 juillet 1831. Cette date est aujourd'hui la fête nationale belge."
+
+  - id: eveil_rois_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Comment s'appelle le roi des Belges actuel ?"
+    choices:
+      - label: "Albert II"
+        correct: false
+      - label: "Baudouin"
+        correct: false
+      - label: "Léopold III"
+        correct: false
+      - label: "Philippe"
+        correct: true
+    explanation: "Philippe est le septième Roi des Belges. Il a prêté serment le 21 juillet 2013, après l'abdication de son père Albert II."
+
+  - id: eveil_rois_03
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quel roi des Belges a été surnommé « le Roi Chevalier » parce qu'il est resté aux côtés de ses soldats pendant la Première Guerre mondiale ?"
+    choices:
+      - label: "Léopold II"
+        correct: false
+      - label: "Albert Ier"
+        correct: true
+      - label: "Baudouin Ier"
+        correct: false
+      - label: "Léopold III"
+        correct: false
+    explanation: "Albert Ier a commandé l'armée belge pendant toute la guerre 14-18. Il est resté sur le front, ce qui lui a valu le surnom de « Roi Chevalier »."
+
+  - id: eveil_rois_04
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Combien de rois la Belgique a-t-elle eus depuis son indépendance en 1830 ?"
+    choices:
+      - label: "4"
+        correct: false
+      - label: "5"
+        correct: false
+      - label: "7"
+        correct: true
+      - label: "9"
+        correct: false
+    explanation: "Les sept Rois des Belges sont : Léopold Ier, Léopold II, Albert Ier, Léopold III, Baudouin Ier, Albert II et Philippe."
+
+  - id: eveil_rois_05
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Pourquoi la fête nationale belge est-elle célébrée le 21 juillet ?"
+    choices:
+      - label: "C'est la date de la fin de la Première Guerre mondiale"
+        correct: false
+      - label: "C'est la date où Léopold Ier a prêté serment comme premier Roi des Belges"
+        correct: true
+      - label: "C'est la date de la signature du Traité de Rome"
+        correct: false
+      - label: "C'est la date de la révolution belge de 1830"
+        correct: false
+    explanation: "Le 21 juillet 1831, Léopold Ier a prêté serment sur la Constitution à Bruxelles, devenant ainsi le premier Roi des Belges. C'est cette date qui est commémorée chaque année."
+
+  # ── Histoire de la Belgique au 20e siècle — questions complémentaires ──
+  - id: eveil_be20_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "En quelle année les femmes belges ont-elles obtenu le droit de vote pour les élections législatives ?"
+    choices:
+      - label: "1919"
+        correct: false
+      - label: "1930"
+        correct: false
+      - label: "1948"
+        correct: true
+      - label: "1960"
+        correct: false
+    explanation: "Les femmes belges ont obtenu le droit de vote pour les élections législatives en 1948. Avant cela, seuls les hommes pouvaient voter pour le Parlement."
+
+  - id: eveil_be20_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "En quelle année le Congo belge est-il devenu un pays indépendant ?"
+    choices:
+      - label: "1945"
+        correct: false
+      - label: "1957"
+        correct: false
+      - label: "1960"
+        correct: true
+      - label: "1975"
+        correct: false
+    explanation: "Le Congo belge est devenu indépendant le 30 juin 1960, sous le nom de République du Congo. La Belgique avait colonisé ce territoire depuis la fin du 19e siècle."
+
+  - id: eveil_be20_03
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "En 1993, la Belgique est devenue officiellement un État fédéral. Qu'est-ce que cela signifie ?"
+    choices:
+      - label: "Le roi a tous les pouvoirs"
+        correct: false
+      - label: "Les régions et communautés ont reçu leurs propres compétences et parlements"
+        correct: true
+      - label: "La Belgique a rejoint l'Union européenne"
+        correct: false
+      - label: "La Belgique n'a plus de gouvernement central"
+        correct: false
+    explanation: "Depuis 1993, la Belgique est un État fédéral composé de régions (Wallonne, Flamande, Bruxelles-Capitale) et de communautés (française, flamande, germanophone), chacune ayant son propre parlement et gouvernement."
+
+  - id: eveil_be20_04
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Après la Seconde Guerre mondiale, des milliers de travailleurs italiens sont venus en Belgique. Dans quel secteur travaillaient-ils principalement ?"
+    choices:
+      - label: "L'agriculture"
+        correct: false
+      - label: "Les mines de charbon"
+        correct: true
+      - label: "La construction automobile"
+        correct: false
+      - label: "La pêche"
+        correct: false
+    explanation: "La Belgique a signé un accord avec l'Italie en 1946 pour recruter des travailleurs dans les mines de charbon. Des milliers de familles italiennes se sont installées en Wallonie et dans le Limbourg."
+
+  - id: eveil_be20_05
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "La Belgique compte trois communautés. Lesquelles ?"
+    choices:
+      - label: "La Communauté wallonne, flamande et bruxelloise"
+        correct: false
+      - label: "La Communauté française, flamande et germanophone"
+        correct: true
+      - label: "La Communauté française, néerlandaise et luxembourgeoise"
+        correct: false
+      - label: "La Communauté du Nord, du Sud et du Centre"
+        correct: false
+    explanation: "Les trois communautés sont la Communauté française, la Communauté flamande et la Communauté germanophone. Elles sont responsables notamment de l'enseignement et de la culture."
+
+  # ── Les continents et les océans — questions complémentaires ──────
+  - id: eveil_cont_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Combien de continents la Terre compte-t-elle ?"
+    choices:
+      - label: "4"
+        correct: false
+      - label: "5"
+        correct: false
+      - label: "6"
+        correct: true
+      - label: "8"
+        correct: false
+    explanation: "La Terre compte 6 continents : l'Afrique, l'Amérique, l'Antarctique, l'Asie, l'Europe et l'Océanie."
+
+  - id: eveil_cont_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Sur quel continent se trouve la Belgique ?"
+    choices:
+      - label: "L'Asie"
+        correct: false
+      - label: "L'Europe"
+        correct: true
+      - label: "L'Afrique"
+        correct: false
+      - label: "L'Amérique"
+        correct: false
+    explanation: "La Belgique est un pays situé en Europe, plus précisément en Europe de l'Ouest."
+
+  - id: eveil_cont_03
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quel est le plus grand continent du monde ?"
+    choices:
+      - label: "L'Afrique"
+        correct: false
+      - label: "L'Amérique"
+        correct: false
+      - label: "L'Asie"
+        correct: true
+      - label: "L'Europe"
+        correct: false
+    explanation: "L'Asie est le plus grand continent, tant par sa superficie que par sa population (Chine, Inde...)."
+
+  - id: eveil_cont_04
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quel continent, presque entièrement recouvert de glace, est situé tout autour du pôle Sud ?"
+    choices:
+      - label: "L'Océanie"
+        correct: false
+      - label: "L'Antarctique"
+        correct: true
+      - label: "L'Amérique"
+        correct: false
+      - label: "L'Asie"
+        correct: false
+    explanation: "L'Antarctique entoure le pôle Sud. C'est le continent le plus froid de la planète, recouvert d'une épaisse couche de glace."
+
+  - id: eveil_cont_05
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_multiple
+    points: 2
+    question: "Parmi ces propositions, lesquelles sont des continents ? (Plusieurs réponses possibles)"
+    choices:
+      - label: "L'Afrique"
+        correct: true
+      - label: "L'Atlantique"
+        correct: false
+      - label: "L'Océanie"
+        correct: true
+      - label: "Le Groenland"
+        correct: false
+      - label: "L'Amérique"
+        correct: true
+    explanation: "L'Afrique, l'Océanie et l'Amérique sont des continents. L'Atlantique est un océan et le Groenland est une grande île (rattachée à l'Amérique)."
+
+  - id: eveil_cont_06
+    year: 2025
+    subject: eveil_histoire_geo
+    type: ordering
+    points: 2
+    question: "Classe ces continents du plus grand au plus petit (par superficie)."
+    choices:
+      - label: "L'Asie"
+        correct: false
+      - label: "L'Amérique"
+        correct: false
+      - label: "L'Afrique"
+        correct: false
+      - label: "L'Antarctique"
+        correct: false
+      - label: "L'Europe"
+        correct: false
+      - label: "L'Océanie"
+        correct: false
+    correctOrder: [0, 1, 2, 3, 4, 5]
+    explanation: "Du plus grand au plus petit : Asie → Amérique → Afrique → Antarctique → Europe → Océanie. L'Amérique (du Nord + du Sud réunies) arrive en 2e position, devant l'Afrique."
+
+  - id: eveil_oce_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quel est le plus grand océan du monde ?"
+    choices:
+      - label: "L'océan Atlantique"
+        correct: false
+      - label: "L'océan Indien"
+        correct: false
+      - label: "L'océan Pacifique"
+        correct: true
+      - label: "L'océan Arctique"
+        correct: false
+    explanation: "L'océan Pacifique est le plus vaste et le plus profond des océans. Il sépare l'Amérique de l'Asie et de l'Océanie."
+
+  - id: eveil_oce_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_multiple
+    points: 2
+    question: "Parmi ces propositions, lesquelles sont des océans ? (Plusieurs réponses possibles)"
+    choices:
+      - label: "L'océan Atlantique"
+        correct: true
+      - label: "La mer Méditerranée"
+        correct: false
+      - label: "L'océan Indien"
+        correct: true
+      - label: "L'océan Arctique"
+        correct: true
+      - label: "La mer du Nord"
+        correct: false
+    explanation: "Les océans sont l'Atlantique, l'Indien et l'Arctique (avec le Pacifique et l'Austral, cela fait 5 océans). La Méditerranée et la mer du Nord sont des mers, plus petites qu'un océan."
+
+  # ── L'équateur et les tropiques — questions complémentaires ───────
+  - id: eveil_equ_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Comment s'appelle la ligne imaginaire qui fait le tour de la Terre à égale distance des deux pôles ?"
+    choices:
+      - label: "Le méridien de Greenwich"
+        correct: false
+      - label: "L'équateur"
+        correct: true
+      - label: "Le tropique du Cancer"
+        correct: false
+      - label: "Le cercle polaire"
+        correct: false
+    explanation: "L'équateur est la ligne imaginaire située à égale distance du pôle Nord et du pôle Sud. C'est la latitude 0°."
+
+  - id: eveil_equ_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: true_false
+    points: 1
+    question: "L'équateur partage la Terre en deux parties : l'hémisphère nord et l'hémisphère sud."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "C'est exact : l'équateur sépare la Terre en hémisphère nord (où se trouve la Belgique) et hémisphère sud."
+
+  - id: eveil_trop_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Comment s'appelle le tropique situé dans l'hémisphère nord, au-dessus de l'équateur ?"
+    choices:
+      - label: "Le tropique du Capricorne"
+        correct: false
+      - label: "Le tropique du Cancer"
+        correct: true
+      - label: "Le cercle polaire arctique"
+        correct: false
+      - label: "Le méridien de Greenwich"
+        correct: false
+    explanation: "Le tropique du Cancer se trouve dans l'hémisphère nord. Le tropique du Capricorne, lui, est dans l'hémisphère sud."
+
+  - id: eveil_trop_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Comment s'appelle le tropique situé dans l'hémisphère sud, en dessous de l'équateur ?"
+    choices:
+      - label: "Le tropique du Cancer"
+        correct: false
+      - label: "Le tropique du Capricorne"
+        correct: true
+      - label: "L'équateur"
+        correct: false
+      - label: "Le cercle polaire antarctique"
+        correct: false
+    explanation: "Le tropique du Capricorne se trouve dans l'hémisphère sud. Le tropique du Cancer, lui, est dans l'hémisphère nord."
+
+  - id: eveil_trop_03
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quel climat trouve-t-on généralement dans la zone située entre les deux tropiques, autour de l'équateur ?"
+    choices:
+      - label: "Un climat polaire (très froid)"
+        correct: false
+      - label: "Un climat tempéré (comme en Belgique)"
+        correct: false
+      - label: "Un climat chaud"
+        correct: true
+      - label: "Un climat désertique sans aucune pluie"
+        correct: false
+    explanation: "La zone comprise entre le tropique du Cancer et le tropique du Capricorne reçoit beaucoup de soleil toute l'année : c'est la zone chaude (ou tropicale)."
+
+  - id: eveil_trop_grid
+    year: 2025
+    subject: eveil_histoire_geo
+    type: grid
+    points: 3
+    question: "Situe chaque ligne imaginaire sur le globe terrestre."
+    gridColumns:
+      - "Hémisphère nord"
+      - "Hémisphère sud"
+      - "À égale distance des deux pôles"
+    gridRows:
+      - label: "Le tropique du Cancer"
+        correctColumns: [0]
+      - label: "Le tropique du Capricorne"
+        correctColumns: [1]
+      - label: "L'équateur"
+        correctColumns: [2]
+    explanation: "Le tropique du Cancer est dans l'hémisphère nord, le tropique du Capricorne dans l'hémisphère sud, et l'équateur se situe à égale distance des deux pôles."
+
+  # ── Les méridiens et les parallèles — questions complémentaires ───
+  - id: eveil_merid_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Comment s'appelle le méridien de référence, celui qui correspond à la longitude 0° ?"
+    choices:
+      - label: "L'équateur"
+        correct: false
+      - label: "Le méridien de Greenwich"
+        correct: true
+      - label: "Le tropique du Cancer"
+        correct: false
+      - label: "Le méridien de Paris"
+        correct: false
+    explanation: "Le méridien de Greenwich (qui passe par la ville de Greenwich, à Londres) est le méridien de référence : c'est la longitude 0°."
+
+  - id: eveil_merid_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: true_false
+    points: 1
+    question: "Les méridiens sont des lignes imaginaires qui relient le pôle Nord au pôle Sud."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "C'est exact : les méridiens vont d'un pôle à l'autre. Les parallèles, eux, font le tour de la Terre horizontalement, comme l'équateur."
+
+  - id: eveil_merid_03
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Le méridien de Greenwich passe notamment par quel pays ?"
+    choices:
+      - label: "La Chine"
+        correct: false
+      - label: "Le Brésil"
+        correct: false
+      - label: "Le Royaume-Uni"
+        correct: true
+      - label: "L'Australie"
+        correct: false
+    explanation: "Le méridien de Greenwich tient son nom de la ville de Greenwich, située à Londres, au Royaume-Uni, où il a été fixé comme référence."
+
+  - id: eveil_merid_04
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Comment appelle-t-on les lignes imaginaires horizontales, parallèles à l'équateur ?"
+    choices:
+      - label: "Les méridiens"
+        correct: false
+      - label: "Les parallèles"
+        correct: true
+      - label: "Les continents"
+        correct: false
+      - label: "Les pôles"
+        correct: false
+    explanation: "Les parallèles sont les lignes horizontales parallèles à l'équateur (comme les tropiques). Les méridiens, eux, sont les lignes verticales qui relient les deux pôles."
+
+  # ── Les 6 continents : modèle belge vs anglo-saxon ────────────────
+  - id: eveil_cont_07
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "En Belgique (et dans les pays francophones), on compte 6 continents. Pourquoi l'Amérique n'y compte-t-elle que pour un seul continent ?"
+    choices:
+      - label: "Parce que l'Amérique du Nord et l'Amérique du Sud sont reliées par l'isthme de Panama"
+        correct: true
+      - label: "Parce que l'Amérique est le plus petit continent du monde"
+        correct: false
+      - label: "Parce que l'Amérique ne compte qu'un seul pays"
+        correct: false
+      - label: "Parce que l'Amérique est entièrement recouverte de glace"
+        correct: false
+    explanation: "Dans le modèle à 6 continents (utilisé en Belgique), l'Amérique du Nord et l'Amérique du Sud forment un seul continent car elles sont reliées par une bande de terre, l'isthme de Panama. Dans le modèle anglo-saxon à 7 continents, on les sépare."
+
+  - id: eveil_cont_08
+    year: 2025
+    subject: eveil_histoire_geo
+    type: true_false
+    points: 1
+    question: "Dans le modèle anglo-saxon, on compte 7 continents parce que l'Amérique du Nord et l'Amérique du Sud sont comptées séparément."
+    choices:
+      - label: "Vrai"
+        correct: true
+      - label: "Faux"
+        correct: false
+    explanation: "C'est exact. La différence entre le modèle à 6 continents (belge/francophone) et celui à 7 continents (anglo-saxon) vient du fait que ce dernier sépare l'Amérique du Nord et l'Amérique du Sud."
+
+  # ── CEB 2025 — Les expositions universelles (suite) ───────────────
+  - id: eveil_expo_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: true_false
+    points: 1
+    question: "L'Exposition universelle a été organisée au moins une fois sur chaque continent."
+    choices:
+      - label: "Vrai"
+        correct: false
+      - label: "Faux"
+        correct: true
+    explanation: "C'est faux : plusieurs continents n'ont jamais accueilli d'Exposition universelle, notamment l'Afrique, l'Amérique du Sud et l'Antarctique. Seules l'Europe, l'Amérique du Nord, l'Asie et l'Océanie en ont déjà organisé."
+
+  - id: eveil_expo_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quel continent a accueilli le plus souvent l'Exposition universelle ?"
+    choices:
+      - label: "L'Asie"
+        correct: false
+      - label: "L'Amérique"
+        correct: false
+      - label: "L'Europe"
+        correct: true
+      - label: "L'Océanie"
+        correct: false
+    explanation: "C'est l'Europe qui a accueilli le plus souvent l'Exposition universelle (Londres, Paris à plusieurs reprises, Bruxelles en 1958, Milan en 2015...)."
+
+  # ── Les grandes périodes de l'histoire ────────────────────────────
+  - id: eveil_periodes_01
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Combien de grandes périodes historiques conventionnelles distingue-t-on habituellement (de la plus ancienne à la plus récente) ?"
+    choices:
+      - label: "3"
+        correct: false
+      - label: "5"
+        correct: true
+      - label: "7"
+        correct: false
+      - label: "10"
+        correct: false
+    explanation: "On distingue 5 grandes périodes : la Préhistoire, l'Antiquité, le Moyen Âge, les Temps modernes et l'Époque (ou Période) contemporaine."
+
+  - id: eveil_periodes_02
+    year: 2025
+    subject: eveil_histoire_geo
+    type: ordering
+    points: 2
+    question: "Classe les grandes périodes de l'histoire, de la plus ancienne à la plus récente."
+    choices:
+      - label: "La Préhistoire"
+        correct: false
+      - label: "L'Antiquité"
+        correct: false
+      - label: "Le Moyen Âge"
+        correct: false
+      - label: "Les Temps modernes"
+        correct: false
+      - label: "L'Époque contemporaine"
+        correct: false
+    correctOrder: [0, 1, 2, 3, 4]
+    explanation: "L'ordre est : Préhistoire → Antiquité → Moyen Âge → Temps modernes → Époque contemporaine."
+
+  - id: eveil_periodes_03
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quelle invention marque, par convention, la fin de la Préhistoire et le début de l'Antiquité ?"
+    choices:
+      - label: "L'invention de la roue"
+        correct: false
+      - label: "L'invention de l'écriture"
+        correct: true
+      - label: "L'invention de l'imprimerie"
+        correct: false
+      - label: "L'invention du feu"
+        correct: false
+    explanation: "La Préhistoire (« avant l'histoire écrite ») se termine avec l'apparition de l'écriture, vers 3500 av. J.-C. : c'est le début de l'Antiquité."
+
+  - id: eveil_periodes_04
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quel évènement marque, dans nos régions, le passage de l'Antiquité au Moyen Âge ?"
+    choices:
+      - label: "La chute de l'Empire romain d'Occident (en 476)"
+        correct: true
+      - label: "La découverte de l'Amérique (en 1492)"
+        correct: false
+      - label: "La Révolution française (en 1789)"
+        correct: false
+      - label: "L'indépendance de la Belgique (en 1830)"
+        correct: false
+    explanation: "La chute de l'Empire romain d'Occident, en 476, marque conventionnellement la fin de l'Antiquité et le début du Moyen Âge."
+
+  - id: eveil_periodes_05
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quel évènement marque, par convention, le passage du Moyen Âge aux Temps modernes ?"
+    choices:
+      - label: "Le couronnement de Charlemagne (en 800)"
+        correct: false
+      - label: "La découverte de l'Amérique par Christophe Colomb (en 1492)"
+        correct: true
+      - label: "La Première Guerre mondiale (en 1914)"
+        correct: false
+      - label: "La construction des premiers châteaux forts"
+        correct: false
+    explanation: "La fin du Moyen Âge correspond à la fin du 15e siècle, souvent marquée par la découverte de l'Amérique en 1492 (ou la prise de Constantinople en 1453). C'est le début des Temps modernes."
+
+  - id: eveil_periodes_06
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Quel évènement marque, par convention, le début de l'Époque contemporaine ?"
+    choices:
+      - label: "La découverte de l'Amérique (en 1492)"
+        correct: false
+      - label: "La Révolution française (en 1789)"
+        correct: true
+      - label: "La chute du mur de Berlin (en 1989)"
+        correct: false
+      - label: "L'invention de l'imprimerie (vers 1450)"
+        correct: false
+    explanation: "La Révolution française (1789) marque conventionnellement la fin des Temps modernes et le début de l'Époque contemporaine, la période dans laquelle nous vivons encore aujourd'hui."
+
+  # ── CEB 2025 — Période d'un évènement marquant ────────────────────
+  - id: eveil_periodes_07
+    year: 2025
+    subject: eveil_histoire_geo
+    type: qcm_single
+    points: 1
+    question: "Durant quelle période historique s'est déroulé le premier vol d'un homme dans l'espace (Youri Gagarine, 1961) ?"
+    choices:
+      - label: "Les Temps modernes"
+        correct: false
+      - label: "Le Moyen Âge"
+        correct: false
+      - label: "L'Époque contemporaine"
+        correct: true
+      - label: "L'Antiquité"
+        correct: false
+    explanation: "1961 se situe au 20e siècle, donc durant l'Époque contemporaine (et non les Temps modernes, qui se terminent en 1789)."
+
+  - id: eveil_periodes_grid
+    year: 2025
+    subject: eveil_histoire_geo
+    type: grid
+    points: 4
+    question: "Classe chaque évènement dans la bonne période historique."
+    gridColumns:
+      - "Antiquité"
+      - "Moyen Âge"
+      - "Temps modernes"
+      - "Époque contemporaine"
+    gridRows:
+      - label: "Jules César conquiert la Gaule (−57)"
+        correctColumns: [0]
+      - label: "La construction des châteaux forts par les seigneurs"
+        correctColumns: [1]
+      - label: "Christophe Colomb découvre l'Amérique (1492)"
+        correctColumns: [2]
+      - label: "L'indépendance de la Belgique (1830)"
+        correctColumns: [3]
+    explanation: "La conquête de la Gaule (−57) = Antiquité. Les châteaux forts = Moyen Âge. La découverte de l'Amérique (1492) = Temps modernes. L'indépendance de la Belgique (1830) = Époque contemporaine."
